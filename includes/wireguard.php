@@ -95,6 +95,8 @@ function DisplayWireGuardConfig()
     if (sizeof($conf) >0) {
         $wg_penabled = true;
     }
+    $wg_psk = trim((string)VpnFile::run(['wireguard', 'read', 'wg-psk.key']));
+    $wg_pskenabled = ($conf['PresharedKey'] ?? '') !== '';
 
     // fetch service status
     exec('ip link show wg0 2>/dev/null', $wgstatus, $wg_return);
@@ -151,6 +153,8 @@ function DisplayWireGuardConfig()
             "wg_pendpoint",
             "wg_pallowedips",
             "wg_pkeepalive",
+            "wg_psk",
+            "wg_pskenabled",
             "configs",
             "conf_default",
             "log"
@@ -376,8 +380,7 @@ function SaveWireGuardConfig($status)
         }
     }
     foreach (['wg-peer', 'wg-server'] as $field) {
-        if (isset($_POST[$field]) && $_POST[$field] !== '' &&
-            !preg_match('/^[A-Za-z0-9+\/]{42}[AEIMQUYcgkosw048]=$/D', $_POST[$field])) {
+        if (isset($_POST[$field]) && $_POST[$field] !== '' && !isWireGuardKey($_POST[$field])) {
             $status->addMessage('Invalid value for public key', 'danger');
             $good_input = false;
         }
@@ -441,6 +444,17 @@ function SaveWireGuardConfig($status)
         }
     }
 
+    // Pre-shared key, written to both sides of the tunnel
+    $wg_psk = '';
+    $wg_pskenabled = ($_POST['wg_penabled'] ?? '') == 1 && ($_POST['wg_pskenabled'] ?? '') == 1;
+    if ($good_input && $wg_pskenabled) {
+        $wg_psk = getWireGuardPsk();
+        if ($wg_psk === '') {
+            $status->addMessage('Unable to generate a pre-shared key', 'danger');
+            $good_input = false;
+        }
+    }
+
     // Save settings
     if ($good_input) {
         // server (wg0.conf)
@@ -459,6 +473,9 @@ function SaveWireGuardConfig($status)
             $config[] = '';
             $config[] = '[Peer]';
             $config[] = 'PublicKey = '.$_POST['wg-peer'];
+            if ($wg_psk !== '') {
+                $config[] = 'PresharedKey = '.$wg_psk;
+            }
             $config[] = 'AllowedIPs = '.$_POST['wg_pallowedips'];
             if ($_POST['wg_pkeepalive'] !== '') {
                 $config[] = 'PersistentKeepalive = '.trim($_POST['wg_pkeepalive']);
@@ -484,6 +501,9 @@ function SaveWireGuardConfig($status)
             $config[] = '';
             $config[] = '[Peer]';
             $config[] = 'PublicKey = '.$_POST['wg-server'];
+            if ($wg_psk !== '') {
+                $config[] = 'PresharedKey = '.$wg_psk;
+            }
             $config[] = 'AllowedIPs = '.$_POST['wg_pallowedips'];
             $config[] = 'Endpoint = '.$_POST['wg_pendpoint'];
             if ($_POST['wg_pkeepalive'] !== '') {
@@ -497,6 +517,9 @@ function SaveWireGuardConfig($status)
             $ok = VpnFile::run(['wireguard', 'remove-keys', 'wg-peer']) !== null &&
                 VpnFile::run(['wireguard', 'remove', 'client']) !== null && $ok;
         }
+        if (!$wg_pskenabled) {
+            $ok = VpnFile::run(['wireguard', 'remove-psk']) !== null && $ok;
+        }
 
         if ($ok) {
             $status->addMessage('WireGuard configuration updated successfully', 'success');
@@ -504,6 +527,31 @@ function SaveWireGuardConfig($status)
             $status->addMessage('WireGuard configuration failed to be updated: '.VpnFile::$lastError, 'danger');
         }
     }
+}
+
+/**
+ * Returns the WireGuard pre-shared key, generating one if none exists
+ *
+ * @return string the base64 key, or an empty string on failure
+ */
+function getWireGuardPsk()
+{
+    $psk = trim((string)VpnFile::run(['wireguard', 'read', 'wg-psk.key']));
+    if (!isWireGuardKey($psk)) {
+        $psk = trim((string)VpnFile::run(['wireguard', 'genpsk']));
+    }
+    return isWireGuardKey($psk) ? $psk : '';
+}
+
+/**
+ * Tells whether a value is a base64 encoded 32 byte WireGuard key
+ *
+ * @param  string $value
+ * @return boolean
+ */
+function isWireGuardKey($value)
+{
+    return (bool)preg_match('/^[A-Za-z0-9+\/]{42}[AEIMQUYcgkosw048]=$/D', $value);
 }
 
 /**

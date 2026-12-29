@@ -49,9 +49,13 @@ chmod 440 /etc/sudoers.d/090_Firewall
 grep -rhoE "(exec|shell_exec|system|passthru)\((\"|')sudo [^\"'\$]*(\"|')" --include=*.php . |
     grep -v -E '^\./(dist|vendor)/' |
     sed -E "s/^[a-z_]+\(.sudo //; s/.$//; s/ *$//" | sort -u |
-    grep -v -x -E '|/bin/systemctl (start|stop)|rm|touch|systemctl stop|mv /tmp/.env|/usr/local/sbin/raspap-net.sh link|/usr/local/sbin/raspap-vnstat.sh add' > /tmp/cmds.txt
+    grep -v -x -E '|/bin/systemctl (start|stop)|rm|touch|systemctl|systemctl stop|mv /tmp/.env|/usr/local/sbin/raspap-net.sh link|/usr/local/sbin/raspap-vnstat.sh add' > /tmp/cmds.txt
 printf '%s\n' '/bin/systemctl stop raspap-network-activity@*.service' '/usr/local/sbin/raspap-api-key.sh set' \
     '/usr/local/sbin/raspap-net.sh link wlan0 up' '/usr/local/sbin/raspap-vnstat.sh add wlan0' \
+    'systemctl reload dnsmasq.service' 'systemctl restart dnsmasq.service' \
+    '/usr/local/sbin/raspap-vpn-file.sh wireguard genpsk' '/usr/local/sbin/raspap-vpn-file.sh wireguard remove-psk' \
+    '/usr/local/sbin/raspap-webaccess.sh allow 10.3.141.0/24' '/usr/local/sbin/raspap-webaccess.sh clear' \
+    '/usr/local/sbin/raspap-hotspot-schedule.sh enable' '/usr/local/sbin/raspap-hotspot-schedule.sh disable' \
     '/usr/local/sbin/raspap-firewall.sh apply' '/usr/local/sbin/raspap-firewall.sh vpn-hosts' >> /tmp/cmds.txt
 refused=""
 while IFS= read -r cmd; do

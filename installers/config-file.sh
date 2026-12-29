@@ -75,6 +75,7 @@ check_dnsmasq() {
             key = line; sub(/=.*/, "", key)
             value = line; if (index(line, "=")) { sub(/^[^=]*=/, "", value) } else { value = "" }
             if (key ~ /^(interface|bind-dynamic|bind-interfaces|server|no-resolv|domain-needed|bogus-priv|dhcp-range|dhcp-option|dhcp-host|dhcp-ignore|log-dhcp|log-queries)$/) { next }
+            if (key == "port" && value == "0") { next }
             if (key == "conf-dir" && value == "/etc/dnsmasq.d") { next }
             if (key == "conf-file" && value == adblock "domains.txt") { next }
             if (key == "addn-hosts" && (value == adblock "hostnames.txt" || value == adblock "custom.txt")) { next }

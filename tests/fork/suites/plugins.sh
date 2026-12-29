@@ -62,7 +62,7 @@ out=$(pi "Unknown plugin")
 c "a name that is not in the list is refused" 'echo "$out" | grep -q "not in the plugin list"'
 o2=$(ph install "../../etc"); rc=$?
 c "a path as name is refused by the helper (rc $rc)" '[ $rc = 2 ] && echo "$o2" | grep -q "not in the plugin list"'
-c "PluginInstaller has no shell commands of its own, only the helper" '! grep -qE "shell_exec|[^_]exec\(|system\(|passthru|getPluginArchive|unzip" "$W/src/RaspAP/Plugins/PluginInstaller.php" && grep -q "\[.sudo., \$this->helperScriptPath, .install., \$name\]" "$W/src/RaspAP/Plugins/PluginInstaller.php"'
+c "PluginInstaller has no shell commands of its own, only the helper" '! grep -qE "shell_exec|[^_]exec\(|system\(|passthru|getPluginArchive|unzip" "$W/src/RaspAP/Plugins/PluginInstaller.php" && grep -q "\[.sudo., \$this->helperScriptPath, \$action, \$name\]" "$W/src/RaspAP/Plugins/PluginInstaller.php"'
 c "the plugins page shows the 6 plugins as not available" '(cd "$W" && php -r "require \"includes/config.php\"; require \"includes/autoload.php\"; \$p = RaspAP\\Plugins\\PluginInstaller::getInstance(); echo \$p->getHTMLPluginsTable(\$p->getUserPlugins());" 2>&1) | grep -c "disabled" | grep -qx 6'
 c "plugins.js shows the install error as text, not as HTML" 'grep -q "readonly></textarea>.).val(String(errorMessage))" "$W/app/js/ajax/plugins.js" && ! grep -q "+ errorMessage +" "$W/app/js/ajax/plugins.js"'
 c "do_plugin_install.php and plugins.js use only the name" 'grep -q plugin_name "$W/ajax/plugins/do_plugin_install.php" && ! grep -qE "plugin_uri|install_path|plugin_version" "$W/ajax/plugins/do_plugin_install.php" && ! grep -qE "plugin_uri|install_path" "$W/app/js/ajax/plugins.js"'
@@ -218,6 +218,37 @@ c "plugin: no ntp.conf gives 1 (not false, which == 0 and restarted ntpd)" '[ "$
 mv /etc/ntpsec/ntp.conf.away /etc/ntpsec/ntp.conf
 c "plugin: the callers compare the result with === 0" '[ "$(grep -c "if (\$return === 0)" "$S/plugins-available/NTPServer/NTPServer.php")" = 2 ] && ! grep -q "\$return == 0" "$S/plugins-available/NTPServer/NTPServer.php"'
 c "the bundled plugin has no /tmp files, no unserialize and no direct sudo commands" '! grep -vE "^\s*(\*|//)" "$S/plugins-available/NTPServer/NTPServer.php" | grep -qE "/tmp/|unserialize|sudo /bin|sudo /usr/bin"'
+
+echo "== uninstall by name (PluginInstaller as www-data)"
+pu() {
+    (cd "$W" && sudo -u www-data php -r 'require "includes/config.php"; require "includes/autoload.php";
+        try { var_export(\RaspAP\Plugins\PluginInstaller::getInstance()->uninstallPlugin($argv[1])); }
+        catch (Exception $e) { echo "EXC: ".$e->getMessage(); }' -- "$1" 2>&1)
+}
+ph uninstall Firewall > /dev/null 2>&1
+ph install Firewall > /dev/null
+/usr/local/sbin/raspap-firewall.sh remove > /dev/null 2>&1
+printf 'firewall-enable = 1\nssh-enable = 1\n' > /etc/raspap/networking/firewall.conf
+/usr/local/sbin/raspap-firewall.sh apply > /dev/null 2>&1
+c "before: sudo rules, JavaScript, link and iptables rules exist" '[ -f /etc/sudoers.d/090_Firewall ] && [ -f "$W/app/js/plugins/Firewall.js" ] && [ -L "$W/plugins/Firewall" ] && iptables -S INPUT | grep -q RASPAP_FW_INPUT'
+out=$(pu 'RaspAP\Plugins\Firewall')
+c "Firewall uninstalled: $out" '[ "$out" = true ] && [ ! -e /etc/sudoers.d/090_Firewall ] && [ ! -e "$W/app/js/plugins/Firewall.js" ] && [ ! -L "$W/plugins/Firewall" ]'
+c "the iptables rules of the plugin are removed, policy ACCEPT" '! iptables -S | grep -q RASPAP_FW && iptables -S INPUT | grep -qx -- "-P INPUT ACCEPT"'
+c "the bundled files and the settings stay" '[ -f "$W/plugins-available/Firewall/Firewall.php" ] && [ -f /etc/raspap/networking/firewall.conf ]'
+c "the sudo rules of RaspAP stay" '[ -f /etc/sudoers.d/090_raspap ]'
+out=$(pu 'RaspAP\Plugins\Firewall')
+c "a second uninstall: not installed" 'echo "$out" | grep -q "is not installed"'
+for n in ../raspap raspap "Firewall/../../x" ""; do
+    out=$(ph uninstall "$n"); rc=$?
+    c "uninstall refused: \"$n\" (rc $rc)" '[ $rc != 0 ] && [ -f /etc/sudoers.d/090_raspap ]'
+done
+out=$(pu 'RaspAP\Plugins\Nope')
+c "an unknown namespace is refused" 'echo "$out" | grep -q "not found in the plugin list"'
+mkdir -p "$W/plugins/DynDNS/sub" /tmp/keep; echo x > /tmp/keep/f; ln -s /tmp/keep "$W/plugins/DynDNS/link"; chown -hR www-data "$W/plugins/DynDNS"
+out=$(pu 'RaspAP\Plugins\DynDNS')
+c "a copied plugin directory is removed, a link in it is not followed: $out" '[ "$out" = true ] && [ ! -e "$W/plugins/DynDNS" ] && [ -f /tmp/keep/f ]'
+out=$(pi Firewall)
+c "Firewall can be installed again: $out" '[ "$out" = true ] && [ -L "$W/plugins/Firewall" ]'
 
 echo "== installer: helpers of the plugins"
 systemctl() { :; }

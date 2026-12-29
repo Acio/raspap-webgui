@@ -35,6 +35,12 @@ class MobileDataHandler implements NetworkHandler
             'router_pw' => $post["apn-pw-mobile"] ?? ''
         ];
 
+        foreach ($cfg as $value) {
+            if (!is_string($value) || preg_match('/[\x00-\x1f\x7f]/', $value)) {
+                return new JsonResponse(1, ['Invalid mobile data settings']);
+            }
+        }
+
         if (!file_exists($this->cfgFile)) {
             return new JsonResponse(1, ['Missing config file: ' . $this->cfgFile]);
         }
@@ -78,5 +84,3 @@ class MobileDataHandler implements NetworkHandler
         }
     }
 }
-
-

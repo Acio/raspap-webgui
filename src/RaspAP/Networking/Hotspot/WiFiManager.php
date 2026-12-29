@@ -510,7 +510,7 @@ class WiFiManager
      */
     public function reinitializeWPA($force)
     {
-        $iface = $_SESSION['wifi_client_interface'];
+        $iface = escapeshellarg($_SESSION['wifi_client_interface']);
         if ($force == true) {
             // removes the old socket in /var/run/wpa_supplicant/ and starts wpa_supplicant
             $result = WiFiHelper::run(['start', $iface, 'force']);

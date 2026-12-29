@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: raspap\n"
 "Report-Msgid-Bugs-To: Bill Zimmerman <billzimmerman@gmail.com>\n"
-"POT-Creation-Date: 2026-11-11 23:37+0000\n"
+"POT-Creation-Date: 2026-12-20 16:21+0000\n"
 "PO-Revision-Date: 2026-07-05 23:45\n"
 "Last-Translator: \n"
 "Language-Team: Italian\n"
@@ -17,274 +17,40 @@ msgstr ""
 "X-Crowdin-File: /master/locale/messages.pot\n"
 "X-Crowdin-File-ID: 12\n"
 
-#: ../includes/login.php:71
-msgid "The new password must have at least 8 characters"
-msgstr ""
+#: ../app/lib/signprint.php:18
+msgid "Printable Wi-Fi sign"
+msgstr "Cartello Wi-Fi stampabile"
 
-#: ../includes/login.php:74
-msgid "New passwords do not match"
-msgstr ""
+#: ../app/lib/signprint.php:35
+msgid "Wi-Fi Connect"
+msgstr "Wi-Fi Connect"
 
-#: ../includes/login.php:82
-msgid "Failed to save the new password"
-msgstr ""
+#: ../app/lib/signprint.php:52
+msgid "To connect with your phone or tablet, scan the QR code above with your camera app."
+msgstr "Per collegarsi con il telefono o il tablet, scansionare il codice QR qui sopra con l'app della fotocamera."
 
-#: ../includes/networking.php:52 ../includes/networking.php:55
-msgid "not configured"
-msgstr "non configurato"
+#: ../app/lib/signprint.php:53
+msgid "For other devices, use the login credentials below."
+msgstr "Per altri dispositivi, utilizzare le credenziali di accesso riportate di seguito."
 
-#: ../includes/networking.php:137
-#, php-format
-msgid "Attempting to enable routing between %s and %s interfaces"
-msgstr "Tentativo di abilitare il routing tra le interfacce %s e %s"
+#: ../app/lib/signprint.php:63
+msgid "Network"
+msgstr "Rete"
 
-#: ../includes/networking.php:147
-#, php-format
-msgid "Attempting to restart routing between %s and %s interfaces"
-msgstr "Tentativo di riavviare il routing tra le interfacce %s e %s"
-
-#: ../includes/networking.php:151
-#, php-format
-msgid "Attempting to disable routing between %s and %s interfaces"
-msgstr "Tentativo di disabilitare il routing tra le interfacce %s e %s"
-
-#: ../includes/networking.php:253
-#, php-format
-msgid "DHCP configuration for %s enabled"
-msgstr "Configurazione DHCP per %s abilitata"
-
-#: ../includes/networking.php:260
-#, php-format
-msgid "DHCP configuration for %s added"
-msgstr "Aggiunta la configurazione DHCP per %s"
-
-#: ../includes/networking.php:266
-#, php-format
-msgid "DHCP configuration for %s updated"
-msgstr "Configurazione DHCP per %s aggiornata"
-
-#: ../includes/networking.php:272
-#, php-format
-msgid "No default DHCP configuration exists for the %s interface"
-msgstr "Non esiste una configurazione DHCP predefinita per l'interfaccia %s."
-
-#: ../includes/networking.php:273
-#, php-format
-msgid "Configure a static IP and DHCP for this interface in DHCP Server settings"
-msgstr "Configurare un IP statico e un DHCP per questa interfaccia nelle impostazioni del server DHCP."
-
-#: ../includes/networking.php:307
-#, php-format
-msgid "DHCP configuration for %s removed"
-msgstr ""
-
-#: ../includes/networking.php:309
-#, php-format
-msgid "Failed to remove DHCP configuration for %s"
-msgstr ""
-
-#: ../includes/networking.php:333
-#, php-format
-msgid "Dnsmasq configuration for %s added"
-msgstr ""
-
-#: ../includes/networking.php:352
-#, php-format
-msgid "Dnsmasq configuration for %s removed"
-msgstr ""
-
-#: ../includes/networking.php:354
-#, php-format
-msgid "Failed to remove dnsmasq configuration for %s"
-msgstr ""
-
-#: ../includes/system.php:71
-#, php-format
-msgid "Changing log limit size to %s KB"
-msgstr "Modifica della dimensione limite del registro a %s KB"
-
-#: ../includes/system.php:90
-#, php-format
-msgid "Changing alert close timeout to %s ms"
-msgstr "Modifica del timeout di chiusura degli avvisi a %s ms"
-
-#: ../includes/configure_client.php:60
-#: ../templates/wifi_stations/network.php:45 ../templates/wifi_stations.php:75
-#, php-format
-msgid "%s is also the hotspot of this device."
-msgstr ""
-
-#: ../includes/configure_client.php:66
-#, php-format
-msgid "%s is the hotspot of this device."
-msgstr ""
-
-#: ../includes/configure_client.php:178
-#, php-format
-msgid "%s has no passphrase that NetworkManager can use. Enter the passphrase and click Update."
-msgstr ""
-
-#: ../includes/provider.php:73
-msgid "No VPN provider is configured"
-msgstr ""
-
-#: ../includes/provider.php:77
-#, php-format
-msgid "Expected %s binary not found at: %s"
-msgstr "Il binario %s atteso non è stato trovato in: %s"
-
-#: ../includes/provider.php:78
-#, php-format
-msgid "Visit the <a href=\"%s\" target=\"_blank\">installation instructions</a> for %s's Linux CLI."
-msgstr "Visitate le <a href=\"%s\" target=\"_blank\">istruzioni per l'installazione</a> della CLI Linux di %s."
-
-#: ../includes/provider.php:82
-#, php-format
-msgid "Unable to execute %s binary found at: %s"
-msgstr "Impossibile eseguire il binario %s trovato all'indirizzo: %s"
-
-#: ../includes/provider.php:83
-msgid "Check that binary is executable and permissions exist in raspap.sudoers"
-msgstr "Verificare che il binario sia eseguibile e che i permessi esistano in raspap.sudoers"
-
-#: ../includes/provider.php:128
-#, php-format
-msgid "Attempting to connect to %s"
-msgstr "Tentativo di connessione a %s"
-
-#: ../includes/provider.php:331
-msgid "Select a country..."
-msgstr "Selezionare un paese..."
-
-#: ../includes/provider.php:400
-#, php-format
-msgid "Account information not available from %s's Linux CLI."
-msgstr "Informazioni sull'account non disponibili dalla CLI Linux di %s."
-
-#: ../includes/footer.php:6
-#, php-format
-msgid "Created by the <a href=\"%s\" target=\"_blank\" rel=\"noopener\">%s</a>"
-msgstr "Creato dal <a href=\"%s\" target=\"_blank\" rel=\"noopener\">%s</a>"
-
-#: ../includes/footer.php:6
-msgid "RaspAP Team"
-msgstr "Il team RaspAP"
-
-#: ../includes/footer.php:9
-msgid "Get Insiders"
-msgstr ""
-
-#: ../includes/footer.php:17
-msgid "Session Expired"
-msgstr "Sessione scaduta"
-
-#: ../includes/footer.php:20
-msgid "Your session has expired. Please login to continue."
-msgstr "La sessione è scaduta. Effettuare il login per continuare."
-
-#: ../includes/footer.php:23 ../templates/login.php:61
-#: ../templates/admin.php:18
-msgid "Login"
-msgstr "Accesso"
-
-#: ../includes/restapi.php:61
-#, php-format
-msgid "RestAPI docs are accessible <a href=\"%s\" target=\"_blank\">here %s</a>"
-msgstr "I documenti di RestAPI sono accessibili <a href=\"%s\" target=\"_blank\">qui %s</a>"
-
-#: ../includes/functions.php:1131
-#, php-format
-msgid "Too many failed logins. Try again in %d minute."
-msgid_plural "Too many failed logins. Try again in %d minutes."
-msgstr[0] ""
-msgstr[1] ""
-
-#: ../includes/functions.php:1242
-#: ../plugins-available/Captive/templates/main.php:51
-#: ../plugins-available/Tailscale/templates/main.php:71
-#: ../templates/wifi_stations/network.php:48 ../templates/provider.php:36
-#: ../templates/restapi.php:46
-msgid "Status"
-msgstr "Stato"
-
-#: ../includes/functions.php:1244 ../src/RaspAP/UI/Sidebar.php:19
-#: ../templates/hostapd.php:14
-msgid "Hotspot"
-msgstr "Hotspot"
-
-#: ../includes/functions.php:1247
-msgid "Mem Use"
-msgstr "Uso della memoria"
-
-#: ../includes/functions.php:1250
-msgid "CPU"
-msgstr "CPU"
-
-#: ../includes/functions.php:1319
-msgid "Open the login page"
-msgstr ""
-
-#: ../includes/functions.php:1322
-msgid "The uplink network needs a login (captive portal). The VPN tunnel can not connect until the login."
-msgstr ""
-
-#: ../includes/functions.php:1324
-msgid "Allow the login for 5 minutes"
-msgstr ""
-
-#: ../includes/functions.php:1326
-msgid "The uplink network needs a login (captive portal). On a device that is connected to the hotspot, open a website that starts with http://. The login page of the network then opens. After the login, the VPN tunnel connects again."
-msgstr ""
-
-#: ../includes/functions.php:1330
-#, php-format
-msgid "The login is allowed until %s."
-msgstr ""
-
-#: ../includes/functions.php:1332
-msgid "End the login now"
-msgstr ""
-
-#: ../includes/dashboard.php:74
-#, php-format
-msgid "%d WLAN %s"
-msgstr "%d WLAN %s"
-
-#: ../includes/dashboard.php:80
-#, php-format
-msgid "%d LAN %s"
-msgstr "%d LAN %s"
-
-#: ../includes/dashboard.php:92
-#, php-format
-msgid "%d VPN"
-msgid_plural "%d VPNs"
-msgstr[0] ""
-msgstr[1] ""
-
-#: ../includes/dashboard.php:93
-msgid "VPN"
-msgstr "VPN"
-
-#: ../includes/adblock.php:31
-msgid "Invalid custom IP address found on line "
-msgstr "Indirizzo IP personalizzato non valido trovato sulla linea "
-
-#: ../includes/adblock.php:35
-msgid "Invalid custom host found on line "
-msgstr "Host personalizzato non valido trovato sulla linea "
-
-#: ../src/RaspAP/Plugins/PluginInstaller.php:592
-msgid "Installed"
-msgstr "Installato"
-
-#: ../src/RaspAP/Plugins/PluginInstaller.php:596
-msgid "Details"
-msgstr "Dettagli"
+#: ../app/lib/signprint.php:65 ../templates/login.php:54
+#: ../templates/openvpn/general.php:34 ../templates/admin/login.php:21
+#: ../templates/networking/mobile.php:21
+msgid "Password"
+msgstr "Password"
 
 #: ../src/RaspAP/UI/Sidebar.php:18 ../templates/dashboard.php:8
 msgid "Dashboard"
 msgstr "Cruscotto"
+
+#: ../src/RaspAP/UI/Sidebar.php:19 ../includes/functions.php:1256
+#: ../templates/hostapd.php:14
+msgid "Hotspot"
+msgstr "Hotspot"
 
 #: ../src/RaspAP/UI/Sidebar.php:22 ../templates/dhcp.php:14
 msgid "DHCP Server"
@@ -294,8 +60,8 @@ msgstr "Server DHCP"
 msgid "Ad Blocking"
 msgstr "Blocco degli annunci"
 
-#: ../src/RaspAP/UI/Sidebar.php:28 ../templates/networking.php:8
-#: ../templates/dashboard.php:24 ../templates/dashboard.php:25
+#: ../src/RaspAP/UI/Sidebar.php:28 ../templates/dashboard.php:24
+#: ../templates/dashboard.php:25 ../templates/networking.php:8
 msgid "Networking"
 msgstr "Collegamento in rete"
 
@@ -319,8 +85,8 @@ msgstr "Utilizzo dei dati"
 msgid "RestAPI"
 msgstr "RestAPI"
 
-#: ../src/RaspAP/UI/Sidebar.php:49 ../templates/system.php:7
-#: ../templates/dashboard.php:44 ../templates/dashboard.php:45
+#: ../src/RaspAP/UI/Sidebar.php:49 ../templates/dashboard.php:44
+#: ../templates/dashboard.php:45 ../templates/system.php:7
 msgid "System"
 msgstr "Sistema"
 
@@ -341,6 +107,23 @@ msgid "client"
 msgid_plural "clients"
 msgstr[0] "cliente"
 msgstr[1] "clienti"
+
+#: ../src/RaspAP/Plugins/PluginInstaller.php:737
+msgid "Installed"
+msgstr "Installato"
+
+#: ../src/RaspAP/Plugins/PluginInstaller.php:741
+msgid "Details"
+msgstr "Dettagli"
+
+#: ../src/RaspAP/Networking/VpnConflict.php:37
+msgid "WireGuard and OpenVPN are both set to send all traffic through their tunnel. Use only one of them at a time."
+msgstr ""
+
+#: ../src/RaspAP/Networking/VpnConflict.php:45
+#, php-format
+msgid "Both connect to the same server (%s), so one tunnel runs through the other."
+msgstr ""
 
 #: ../src/RaspAP/Networking/NetDeviceHandler.php:44
 msgid "Unknown device"
@@ -369,14 +152,69 @@ msgstr ""
 msgid "Settings changed for device %s. Changes will take effect after reconnecting the device."
 msgstr ""
 
-#: ../src/RaspAP/Networking/VpnConflict.php:37
-msgid "WireGuard and OpenVPN are both set to send all traffic through their tunnel. Use only one of them at a time."
-msgstr ""
+#: ../src/RaspAP/Networking/Hotspot/WiFiManager.php:565
+msgid "Signal strength"
+msgstr "Potenza del segnale"
 
-#: ../src/RaspAP/Networking/VpnConflict.php:45
-#, php-format
-msgid "Both connect to the same server (%s), so one tunnel runs through the other."
-msgstr ""
+#: ../src/RaspAP/Networking/Hotspot/HotspotSchedule.php:47
+msgid "Mon"
+msgstr "lun"
+
+#: ../src/RaspAP/Networking/Hotspot/HotspotSchedule.php:48
+msgid "Tue"
+msgstr "mar"
+
+#: ../src/RaspAP/Networking/Hotspot/HotspotSchedule.php:49
+msgid "Wed"
+msgstr "mer"
+
+#: ../src/RaspAP/Networking/Hotspot/HotspotSchedule.php:50
+msgid "Thu"
+msgstr "gio"
+
+#: ../src/RaspAP/Networking/Hotspot/HotspotSchedule.php:51
+msgid "Fri"
+msgstr "ven"
+
+#: ../src/RaspAP/Networking/Hotspot/HotspotSchedule.php:52
+msgid "Sat"
+msgstr "sab"
+
+#: ../src/RaspAP/Networking/Hotspot/HotspotSchedule.php:53
+msgid "Sun"
+msgstr "dom"
+
+#: ../src/RaspAP/Networking/Hotspot/HotspotSchedule.php:72
+msgid "Enter the off and on times of the hotspot schedule as HH:MM"
+msgstr "Inserire gli orari di spegnimento e accensione della pianificazione dell'hotspot nel formato HH:MM"
+
+#: ../src/RaspAP/Networking/Hotspot/HotspotSchedule.php:76
+msgid "The off and on times of the hotspot schedule must be different"
+msgstr "Gli orari di spegnimento e accensione della pianificazione dell'hotspot devono essere diversi"
+
+#: ../src/RaspAP/Networking/Hotspot/HotspotSchedule.php:81
+msgid "Invalid day in the hotspot schedule"
+msgstr "Giorno non valido nella pianificazione dell'hotspot"
+
+#: ../src/RaspAP/Networking/Hotspot/HotspotSchedule.php:86
+msgid "Select at least one day for the hotspot schedule"
+msgstr "Selezionare almeno un giorno per la pianificazione dell'hotspot"
+
+#: ../src/RaspAP/Networking/Hotspot/HotspotSchedule.php:155
+msgid "Unable to save the hotspot schedule"
+msgstr "Impossibile salvare la pianificazione dell'hotspot"
+
+#: ../src/RaspAP/Networking/Hotspot/HotspotSchedule.php:160
+msgid "Unable to apply the hotspot schedule"
+msgstr "Impossibile applicare la pianificazione dell'hotspot"
+
+#: ../src/RaspAP/Networking/Hotspot/HotspotSchedule.php:164
+msgid "Hotspot schedule saved"
+msgstr "Pianificazione dell'hotspot salvata"
+
+#: ../src/RaspAP/Networking/Hotspot/HotspotSchedule.php:166
+msgid "Hotspot schedule turned off"
+msgstr "Pianificazione dell'hotspot disattivata"
 
 #: ../src/RaspAP/Networking/Hotspot/HotspotService.php:111
 msgid "WPA and WPA2"
@@ -402,6 +240,18 @@ msgstr "Abilitato (per i client supportati)"
 msgid "Required (for supported clients)"
 msgstr "Richiesto (per i clienti supportati)"
 
+#: ../src/RaspAP/Networking/Hotspot/DnsmasqManager.php:327
+msgid "A DNS server for the DHCP clients is required when the dnsmasq DNS server is disabled"
+msgstr "È necessario un server DNS per i client DHCP quando il server DNS di dnsmasq è disattivato"
+
+#: ../src/RaspAP/Networking/Hotspot/DnsmasqManager.php:335
+msgid "Invalid MAC address: "
+msgstr "Indirizzo MAC non valido: "
+
+#: ../src/RaspAP/Networking/Hotspot/DnsmasqManager.php:338
+msgid "Duplicate IP address entered: "
+msgstr "È stato inserito un indirizzo IP duplicato: "
+
 #: ../src/RaspAP/Networking/Hotspot/HostapdManager.php:40
 msgid "Verbose debugging"
 msgstr "Debug verboso"
@@ -422,10 +272,6 @@ msgstr "Notifica"
 msgid "Warning"
 msgstr "Avvertenze"
 
-#: ../src/RaspAP/Networking/Hotspot/WiFiManager.php:565
-msgid "Signal strength"
-msgstr "Potenza del segnale"
-
 #: ../src/RaspAP/Networking/Hotspot/DhcpcdManager.php:128
 #, php-format
 msgid "DHCP configuration for %s enabled."
@@ -441,6 +287,7 @@ msgid "Metric value configured for the %s interface."
 msgstr "Valore metrico configurato per l'interfaccia %s."
 
 #: ../src/RaspAP/Networking/Hotspot/DhcpcdManager.php:228
+#: ../includes/dhcp.php:142 ../includes/networking.php:129
 msgid "Invalid interface name."
 msgstr "Nome dell'interfaccia non valido."
 
@@ -481,13 +328,387 @@ msgstr "Valore metrico non valido, non è un numero."
 msgid "DHCP configuration for %s updated."
 msgstr "Configurazione DHCP per %s aggiornata."
 
-#: ../src/RaspAP/Networking/Hotspot/DnsmasqManager.php:293
-msgid "Invalid MAC address: "
-msgstr "Indirizzo MAC non valido: "
+#: ../plugins-available/Tailscale/Tailscale.php:53
+msgid "Tailscale VPN"
+msgstr "Tailscale VPN"
 
-#: ../src/RaspAP/Networking/Hotspot/DnsmasqManager.php:296
-msgid "Duplicate IP address entered: "
-msgstr "È stato inserito un indirizzo IP duplicato: "
+#: ../plugins-available/Tailscale/Tailscale.php:238
+#, php-format
+msgid "Expected tailscale binary not found at: %s"
+msgstr "Il binario tailscale atteso non è stato trovato in: %s"
+
+#: ../plugins-available/Tailscale/Tailscale.php:239
+#, php-format
+msgid "Visit the <a href=\"%s\" target=\"_blank\">installation instructions</a> or reinstall the Tailscale plugin."
+msgstr "Visitare le <a href=\"%s\" target=\"_blank\">istruzioni di installazione</a> o reinstallare il plugin Tailscale."
+
+#: ../plugins-available/Tailscale/Tailscale.php:251
+msgid "A Tailscale VPN exit node extension for RaspAP"
+msgstr "Un'estensione del nodo di uscita VPN Tailscale per RaspAP"
+
+#: ../plugins-available/Tailscale/Tailscale.php:252
+#: ../plugins-available/Wireshark/Wireshark.php:185
+#: ../plugins-available/Captive/Captive.php:133
+msgid "Bill Z"
+msgstr "Bill Z"
+
+#: ../plugins-available/Tailscale/Tailscale.php:395
+#: ../plugins-available/Tailscale/templates/main.php:44
+msgid "Start Tailscale"
+msgstr "Avvio di Tailscale"
+
+#: ../plugins-available/Tailscale/Tailscale.php:398
+#: ../plugins-available/Tailscale/templates/main.php:4
+#: ../plugins-available/Captive/templates/tabs/clientlist.php:6
+#: ../templates/dashboard.php:12 ../templates/dhcp/summary.php:9
+#: ../templates/networking/devices.php:4 ../templates/networking/general.php:4
+#: ../templates/system/basic.php:63
+msgid "Refresh"
+msgstr "Aggiornare"
+
+#: ../plugins-available/Tailscale/Tailscale.php:401
+#, php-format
+msgid "Unable to retrieve Tailscale login. Choose <strong>%s</strong> to continue."
+msgstr "Impossibile recuperare il login di Tailscale. Scegliere <strong>%s</strong> per continuare."
+
+#: ../plugins-available/Tailscale/Tailscale.php:781
+msgid "Not connected: Login required."
+msgstr "Non connesso: È richiesto l'accesso."
+
+#: ../plugins-available/Tailscale/templates/main.php:7
+msgid "Back"
+msgstr "Indietro"
+
+#: ../plugins-available/Tailscale/templates/main.php:10
+#: ../plugins-available/Tailscale/templates/main.php:13
+msgid "Next"
+msgstr "Avanti"
+
+#: ../plugins-available/Tailscale/templates/main.php:16
+#: ../plugins-available/Wireshark/templates/main.php:3
+#: ../plugins-available/Captive/templates/main.php:3 ../templates/openvpn.php:3
+#: ../templates/adblock.php:3 ../templates/provider.php:3
+#: ../templates/hostapd.php:3 ../templates/dhcp.php:3
+#: ../templates/wireguard.php:3 ../templates/restapi.php:3
+#: ../templates/admin/general.php:2 ../templates/networking/wlanrouting.php:3
+#: ../templates/networking/mobile.php:29 ../templates/system/theme.php:56
+#: ../templates/system/advanced.php:46 ../templates/system/language.php:11
+msgid "Save settings"
+msgstr "Salva le impostazioni"
+
+#: ../plugins-available/Tailscale/templates/main.php:19
+msgid "Revoke Exit Node"
+msgstr "Revoca del nodo di uscita"
+
+#: ../plugins-available/Tailscale/templates/main.php:22
+#: ../templates/admin/general.php:4
+msgid "Logout"
+msgstr "Disconnessione"
+
+#: ../plugins-available/Tailscale/templates/main.php:25
+msgid "Stop Using Exit Node"
+msgstr "Smettere di usare il nodo di uscita"
+
+#: ../plugins-available/Tailscale/templates/main.php:48
+msgid "Stop Tailscale"
+msgstr "Arresto della scala delle code"
+
+#: ../plugins-available/Tailscale/templates/main.php:70
+#: ../plugins-available/Wireshark/templates/main.php:45
+#: ../templates/provider.php:35 ../templates/wireguard.php:46
+#: ../templates/restapi.php:45
+msgid "Settings"
+msgstr "Impostazioni"
+
+#: ../plugins-available/Tailscale/templates/main.php:71
+#: ../plugins-available/Captive/templates/main.php:51
+#: ../includes/functions.php:1254 ../templates/provider.php:36
+#: ../templates/restapi.php:46 ../templates/wifi_stations/network.php:48
+msgid "Status"
+msgstr "Stato"
+
+#: ../plugins-available/Tailscale/templates/main.php:72
+#: ../plugins-available/Tailscale/templates/tabs/about.php:3
+#: ../plugins-available/Wireshark/templates/main.php:47
+#: ../plugins-available/Wireshark/templates/tabs/about.php:3
+#: ../plugins-available/Captive/templates/main.php:53
+#: ../plugins-available/Captive/templates/tabs/about.php:3
+#: ../templates/about.php:21
+msgid "About"
+msgstr "Circa"
+
+#: ../plugins-available/Tailscale/templates/main.php:89
+#: ../plugins-available/Wireshark/templates/main.php:69
+msgid "Information provided by "
+msgstr "Informazioni fornite da "
+
+#: ../plugins-available/Tailscale/templates/dialogs/active.php:1
+msgid "Exit node activated"
+msgstr "Nodo di uscita attivato"
+
+#: ../plugins-available/Tailscale/templates/dialogs/active.php:4
+#, php-format
+msgid "The device <code>%s</code> is connected with the address <code>%s</code> and offers an <strong>exit node</strong>."
+msgstr "Il dispositivo <code>%s</code> è collegato con l'indirizzo <code>%s</code> e offre un <strong>nodo di uscita</strong>."
+
+#: ../plugins-available/Tailscale/templates/dialogs/active.php:13
+#, php-format
+msgid "See the %s on how to use this exit node with your devices."
+msgstr "Consultare il sito %s per sapere come utilizzare questo nodo di uscita con i propri dispositivi."
+
+#: ../plugins-available/Tailscale/templates/dialogs/exit.php:1
+msgid "Configure new exit node"
+msgstr "Configurare il nuovo nodo di uscita"
+
+#: ../plugins-available/Tailscale/templates/dialogs/exit.php:3
+#, php-format
+msgid "For security reasons, you must opt in to enable exit node functionality. The first step is to advertise <code>%s</code> as an exit node in your tailnet. In the next step, you'll allow this device to be an exit node."
+msgstr "Per motivi di sicurezza, è necessario effettuare l'opt-in per abilitare la funzionalità del nodo di uscita. Il primo passo è pubblicizzare <code>%s</code> come nodo di uscita nella tailnet. Nel passo successivo, si consentirà a questo dispositivo di essere un nodo di uscita."
+
+#: ../plugins-available/Tailscale/templates/dialogs/exit.php:10
+#, php-format
+msgid "Advertise <code>%s</code> as an exit node"
+msgstr "Pubblicizzare <code>%s</code> come nodo di uscita"
+
+#: ../plugins-available/Tailscale/templates/dialogs/exit.php:12
+msgid "This effectively configures Tailscale  as a VPN to mask your real location, access region-restricted content, or enhance privacy when connecting from untrusted networks."
+msgstr "In questo modo Tailscale viene configurato come una VPN per mascherare la vostra posizione reale, accedere a contenuti con restrizioni regionali o migliorare la privacy quando vi connettete da reti non affidabili."
+
+#: ../plugins-available/Tailscale/templates/dialogs/exit.php:16
+msgid "This option lets Tailscale know your device is ready to route traffic."
+msgstr "Questa opzione consente a Tailscale di sapere che il dispositivo è pronto a instradare il traffico."
+
+#: ../plugins-available/Tailscale/templates/dialogs/exit.php:23
+msgid "Enable optimized UDP throughput"
+msgstr "Abilita il throughput UDP ottimizzato"
+
+#: ../plugins-available/Tailscale/templates/dialogs/exit.php:25
+msgid "Recommended for Tailscale exit nodes with Linux 6.2 or later kernels, this uses UDP generic receive offload (GRO) forwarding to reduce CPU overhead."
+msgstr "Consigliato per i nodi di uscita Tailscale con kernel Linux 6.2 o successivi, utilizza l'inoltro UDP generic receive offload (GRO) per ridurre l'overhead della CPU."
+
+#: ../plugins-available/Tailscale/templates/dialogs/exit.php:29
+msgid "This option enables transport layer offloads for better performance."
+msgstr "Questa opzione abilita l'offload del livello di trasporto per migliorare le prestazioni."
+
+#: ../plugins-available/Tailscale/templates/dialogs/exit.php:36
+#: ../plugins-available/Tailscale/templates/dialogs/config.php:39
+msgid "Choose <strong>Next</strong> to continue."
+msgstr "Scegliere <strong>Avanti</strong> per continuare."
+
+#: ../plugins-available/Tailscale/templates/dialogs/approve.php:1
+msgid "Allow exit node"
+msgstr "Consentire il nodo di uscita"
+
+#: ../plugins-available/Tailscale/templates/dialogs/approve.php:3
+#, php-format
+msgid "The device <code>%s</code> is pending approval as an exit node."
+msgstr "Il dispositivo <code>%s</code> è in attesa di approvazione come nodo di uscita."
+
+#: ../plugins-available/Tailscale/templates/dialogs/approve.php:7
+#: ../plugins-available/Tailscale/templates/dialogs/subnet.php:7
+msgid "Open Tailscale Machines"
+msgstr "Macchine a coda aperta"
+
+#: ../plugins-available/Tailscale/templates/dialogs/approve.php:12
+#, php-format
+msgid "Locate the <code>%s</code> <strong>Exit Node</strong> badge in the machines list."
+msgstr "Individuare il badge <code>%s</code> <strong>Nodo di uscita</strong> nell'elenco delle macchine."
+
+#: ../plugins-available/Tailscale/templates/dialogs/approve.php:13
+#, php-format
+msgid "From the %s icon menu of the exit node, open the %s panel."
+msgstr "Dal menu dell'icona %s del nodo di uscita, aprire il pannello %s."
+
+#: ../plugins-available/Tailscale/templates/dialogs/approve.php:13
+#: ../plugins-available/Tailscale/templates/dialogs/subnet.php:13
+msgid "Edit route settings"
+msgstr "Modifica delle impostazioni del percorso"
+
+#: ../plugins-available/Tailscale/templates/dialogs/approve.php:14
+msgid "Enable the <strong>Use as exit node</strong> option."
+msgstr "Abilitare l'opzione <strong>Usa come nodo di uscita</strong>."
+
+#: ../plugins-available/Tailscale/templates/dialogs/approve.php:19
+#: ../plugins-available/Tailscale/templates/dialogs/subnet.php:19
+msgid "Choose <strong>Next</strong> when you've completed these steps."
+msgstr "Una volta completati questi passaggi, scegliere <strong>Avanti</strong>."
+
+#: ../plugins-available/Tailscale/templates/dialogs/select.php:1
+msgid "Select an exit node"
+msgstr "Selezionare un nodo di uscita"
+
+#: ../plugins-available/Tailscale/templates/dialogs/select.php:6
+#, php-format
+msgid "To use <code>%s</code> as a VPN gateway, configure Tailscale to use an exit node. Tailscale's suggested node is indicated with a star."
+msgstr "Per utilizzare <code>%s</code> come gateway VPN, configurare Tailscale per utilizzare un nodo di uscita. Il nodo suggerito da Tailscale è indicato con una stella."
+
+#: ../plugins-available/Tailscale/templates/dialogs/select.php:11
+#, php-format
+msgid "Advertise a <strong>subnet route</strong> for the active <code>%s</code> AP interface"
+msgstr "Pubblicizza una <strong>rotta di sottorete</strong> per l'interfaccia <code>%s</code> interfaccia AP attiva"
+
+#: ../plugins-available/Tailscale/templates/dialogs/select.php:13
+msgid "Subnet routes let you extend your Tailscale network (known as a tailnet) to include devices that don't or can't run the Tailscale client."
+msgstr "Le rotte di sottorete consentono di estendere la rete Tailscale (nota come tailnet) per includere dispositivi che non eseguono o non possono eseguire il client Tailscale."
+
+#: ../plugins-available/Tailscale/templates/dialogs/select.php:17
+msgid "A subnet route acts as a gateway between your tailnet and a physical subnet. The subnet of the active AP interface is preconfigured below; edit if necessary."
+msgstr "Una rotta di sottorete funge da gateway tra la tailnet e una sottorete fisica. La sottorete dell'interfaccia AP attiva è preconfigurata di seguito; modificarla se necessario."
+
+#: ../plugins-available/Tailscale/templates/dialogs/select.php:25
+msgid "Route LAN traffic through the exit node."
+msgstr "Instradare il traffico LAN attraverso il nodo di uscita."
+
+#: ../plugins-available/Tailscale/templates/dialogs/select.php:28
+msgid "This will direct all LAN traffic to go through your exit node only."
+msgstr "In questo modo tutto il traffico LAN passerà solo attraverso il nodo di uscita."
+
+#: ../plugins-available/Tailscale/templates/dialogs/select.php:35
+msgid "Use Tailscale DNS settings (default)."
+msgstr "Usa le impostazioni DNS di Tailscale (impostazione predefinita)."
+
+#: ../plugins-available/Tailscale/templates/dialogs/select.php:38
+msgid "Uncheck to use local DNS. This sets <code>--accept-dns=false</code>."
+msgstr "Deselezionare per utilizzare il DNS locale. Questo imposta <code>--accept-dns=false</code>."
+
+#: ../plugins-available/Tailscale/templates/dialogs/select.php:45
+msgid "Do not use Tailscale subnets (default on Linux)."
+msgstr "Non utilizzare le sottoreti Tailscale (default su Linux)."
+
+#: ../plugins-available/Tailscale/templates/dialogs/select.php:48
+msgid "If subnet routes exist for your tailnet, you can route your device's traffic to a subnet router. Enabling this sets <code>--accept-routes=true</code>."
+msgstr "Se esistono rotte di sottorete per la tailnet, è possibile instradare il traffico del dispositivo verso un router di sottorete. Abilitando questa opzione, si imposta <code>--accept-routes=true</code>."
+
+#: ../plugins-available/Tailscale/templates/dialogs/select.php:55
+msgid "If keys expire for a device, connections to/from the given endpoint will stop working."
+msgstr "Se le chiavi scadono per un dispositivo, le connessioni da/verso l'endpoint indicato smetteranno di funzionare."
+
+#: ../plugins-available/Tailscale/templates/dialogs/select.php:58
+msgid "This option uses <code>--force-reauth</code> to renew the keys for this device."
+msgstr "Questa opzione utilizza <code>--force-reauth</code> per rinnovare le chiavi di questo dispositivo."
+
+#: ../plugins-available/Tailscale/templates/dialogs/select.php:63
+#, php-format
+msgid "Choose <strong>Next</strong> to configure <code>%s</code> to use the selected exit node with these options."
+msgstr "Scegliere <strong>Avanti</strong> per configurare <code>%s</code> per utilizzare il nodo di uscita selezionato con queste opzioni."
+
+#: ../plugins-available/Tailscale/templates/dialogs/select.php:66
+msgid "No exit nodes found on your tailnet. Choose <strong>Back</strong> to continue."
+msgstr "Non sono stati trovati nodi di uscita nella tailnet. Scegliere <strong>Indietro</strong> per continuare."
+
+#: ../plugins-available/Tailscale/templates/dialogs/using.php:1
+msgid "Using exit node"
+msgstr "Utilizzo del nodo di uscita"
+
+#: ../plugins-available/Tailscale/templates/dialogs/using.php:5
+#, php-format
+msgid "The device <code>%s</code> is configured to use exit node <code>%s</code>. It has the Tailscale MagicDNS address <code>%s</code>."
+msgstr "Il dispositivo <code>%s</code> è configurato per utilizzare il nodo di uscita <code>%s</code>. Dispone dell'indirizzo Tailscale MagicDNS <code>%s</code>."
+
+#: ../plugins-available/Tailscale/templates/dialogs/subnet.php:1
+msgid "Approve subnet route"
+msgstr "Approvare il percorso della sottorete"
+
+#: ../plugins-available/Tailscale/templates/dialogs/subnet.php:3
+#, php-format
+msgid "The device <code>%s</code> is advertising a subnet route. For security reasons, you must opt in to enable this."
+msgstr "Il dispositivo <code>%s</code> pubblicizza un percorso di sottorete. Per motivi di sicurezza, è necessario effettuare l'accesso per abilitare questa opzione."
+
+#: ../plugins-available/Tailscale/templates/dialogs/subnet.php:12
+#, php-format
+msgid "Locate the <code>%s</code> <strong>Subnets</strong> badge in the machines list."
+msgstr "Individuare il badge <code>%s</code> Nell'elenco delle macchine è presente il badge <strong>Subnet</strong>."
+
+#: ../plugins-available/Tailscale/templates/dialogs/subnet.php:13
+#, php-format
+msgid "From the %s icon menu of the device, open the %s panel."
+msgstr "Dal menu dell'icona %s del dispositivo, aprire il pannello %s."
+
+#: ../plugins-available/Tailscale/templates/dialogs/subnet.php:14
+msgid "Check the IP range box that corresponds to the subnet route you want to advertise, then select <strong>Save</strong>."
+msgstr "Selezionare la casella dell'intervallo IP corrispondente alla rotta di sottorete che si desidera pubblicizzare, quindi selezionare <strong>Salva</strong>."
+
+#: ../plugins-available/Tailscale/templates/dialogs/config.php:1
+msgid "Configure device"
+msgstr "Configurare il dispositivo"
+
+#: ../plugins-available/Tailscale/templates/dialogs/config.php:4
+#, php-format
+msgid "The device <code>%s</code> is connected to your tailnet with the address <code>%s</code>."
+msgstr "Il dispositivo <code>%s</code> è collegato alla tailnet con l'indirizzo <code>%s</code>."
+
+#: ../plugins-available/Tailscale/templates/dialogs/config.php:8
+msgid "By default, Tailscale only routes traffic between the devices on which it's been installed. You can also route all your public internet traffic by configuring a device on your network as an <strong>exit node</strong>"
+msgstr "Per impostazione predefinita, Tailscale instrada il traffico solo tra i dispositivi su cui è stato installato. È anche possibile instradare tutto il traffico Internet pubblico configurando un dispositivo della rete come <strong>nodo di uscita</strong>."
+
+#: ../plugins-available/Tailscale/templates/dialogs/config.php:10
+msgid "When you route all traffic through an exit node, you're effectively using default routes (0.0.0.0/0, ::/0), similar to how you would if you were using a typical VPN."
+msgstr "Quando si instrada tutto il traffico attraverso un nodo di uscita, si utilizzano effettivamente le rotte predefinite (0.0.0.0/0, ::/0), in modo simile a come si farebbe con una tipica VPN."
+
+#: ../plugins-available/Tailscale/templates/dialogs/config.php:14
+msgid "You have the option of configuring this device as an exit node, or using another exit node in your tailnet."
+msgstr "È possibile configurare questo dispositivo come nodo di uscita o utilizzare un altro nodo di uscita nella tailnet."
+
+#: ../plugins-available/Tailscale/templates/dialogs/config.php:21
+msgid "Select an existing exit node on your tailnet"
+msgstr "Selezionare un nodo di uscita esistente nella tailnet"
+
+#: ../plugins-available/Tailscale/templates/dialogs/config.php:23
+msgid "This is a typical configuration if you're using this device as a VPN travel router, for example."
+msgstr "Questa è una configurazione tipica se si utilizza il dispositivo come router VPN da viaggio, ad esempio."
+
+#: ../plugins-available/Tailscale/templates/dialogs/config.php:30
+msgid "Configure this device as a new exit node"
+msgstr "Configurare questo dispositivo come un nuovo nodo di uscita"
+
+#: ../plugins-available/Tailscale/templates/dialogs/config.php:32
+msgid "By configuring this device as an exit node, public internet traffic from devices connected in your tailnet  will be routed through it."
+msgstr "Configurando questo dispositivo come nodo di uscita, il traffico Internet pubblico proveniente dai dispositivi collegati alla tailnet verrà instradato attraverso di esso."
+
+#: ../plugins-available/Tailscale/templates/dialogs/auth.php:1
+msgid "Login to Tailscale"
+msgstr "Accesso a Tailscale"
+
+#: ../plugins-available/Tailscale/templates/dialogs/auth.php:2
+#, php-format
+msgid "To connect device %s to your tailnet, choose %s."
+msgstr "Per collegare il dispositivo %s alla rete di coda, scegliere %s."
+
+#: ../plugins-available/Tailscale/templates/dialogs/auth.php:2
+#: ../plugins-available/Tailscale/templates/dialogs/auth.php:4
+msgid "Open Tailscale Login"
+msgstr "Accesso aperto a Tailscale"
+
+#: ../plugins-available/Tailscale/templates/dialogs/auth.php:7
+msgid "After logging in, choose <strong>Next</strong> to continue."
+msgstr "Dopo aver effettuato l'accesso, scegliere <strong>Avanti</strong> per continuare."
+
+#: ../plugins-available/Tailscale/templates/tabs/basic.php:2
+#: ../plugins-available/Wireshark/templates/tabs/basic.php:2
+#: ../plugins-available/Captive/templates/tabs/basic.php:5
+#: ../templates/admin/general.php:14 ../templates/hostapd/basic.php:2
+msgid "Basic settings"
+msgstr "Impostazioni di base"
+
+#: ../plugins-available/Tailscale/templates/tabs/about.php:5
+#: ../plugins-available/Wireshark/templates/tabs/about.php:5
+#: ../plugins-available/Captive/templates/tabs/about.php:5
+msgid "was created by"
+msgstr "è stato creato da"
+
+#: ../plugins-available/Tailscale/templates/tabs/about.php:8
+#: ../plugins-available/Wireshark/templates/tabs/about.php:8
+#: ../plugins-available/Captive/templates/tabs/about.php:8
+msgid "Plugin description"
+msgstr "Descrizione del plugin"
+
+#: ../plugins-available/Tailscale/templates/tabs/status.php:3
+msgid "Tailnet status"
+msgstr "Stato della rete di coda"
+
+#: ../plugins-available/Tailscale/templates/tabs/status.php:4
+msgid "Current <code>tailnet</code> status is displayed below."
+msgstr "Lo stato attuale <code>del retino</code> è visualizzato di seguito."
 
 #: ../plugins-available/Wireshark/Wireshark.php:48
 msgid "Wireshark"
@@ -522,12 +743,6 @@ msgstr "Visitare le <a href=\"%s\" target=\"_blank\">istruzioni di installazione
 msgid "A Wireshark (TShark) CLI packet capture for RaspAP"
 msgstr "Acquisizione dei pacchetti della CLI di Wireshark (TShark) per RaspAP"
 
-#: ../plugins-available/Wireshark/Wireshark.php:185
-#: ../plugins-available/Captive/Captive.php:133
-#: ../plugins-available/Tailscale/Tailscale.php:252
-msgid "Bill Z"
-msgstr "Bill Z"
-
 #: ../plugins-available/Wireshark/Wireshark.php:244
 msgid "TShark settings saved successfully"
 msgstr "Impostazioni di TShark salvate con successo"
@@ -551,34 +766,80 @@ msgstr "Il file \"%s\" è stato cancellato con successo"
 msgid "Failed to delete file \"%s\""
 msgstr "Impossibile cancellare il file \"%s\"."
 
-#: ../plugins-available/Wireshark/templates/tabs/about.php:3
-#: ../plugins-available/Wireshark/templates/main.php:47
-#: ../plugins-available/Captive/templates/tabs/about.php:3
-#: ../plugins-available/Captive/templates/main.php:53
-#: ../plugins-available/Tailscale/templates/tabs/about.php:3
-#: ../plugins-available/Tailscale/templates/main.php:72
-#: ../templates/about.php:21
-msgid "About"
-msgstr "Circa"
+#: ../plugins-available/Wireshark/templates/main.php:20
+msgid "Start capture"
+msgstr "Avvio della cattura"
 
-#: ../plugins-available/Wireshark/templates/tabs/about.php:5
-#: ../plugins-available/Captive/templates/tabs/about.php:5
-#: ../plugins-available/Tailscale/templates/tabs/about.php:5
-msgid "was created by"
-msgstr "è stato creato da"
+#: ../plugins-available/Wireshark/templates/main.php:24
+msgid "Stop capture"
+msgstr "Interrompere la cattura"
 
-#: ../plugins-available/Wireshark/templates/tabs/about.php:8
-#: ../plugins-available/Captive/templates/tabs/about.php:8
-#: ../plugins-available/Tailscale/templates/tabs/about.php:8
-msgid "Plugin description"
-msgstr "Descrizione del plugin"
+#: ../plugins-available/Wireshark/templates/main.php:46
+#: ../plugins-available/Wireshark/templates/tabs/capture.php:3
+msgid "Capture files"
+msgstr "Acquisizione dei file"
 
-#: ../plugins-available/Wireshark/templates/tabs/basic.php:2
-#: ../plugins-available/Captive/templates/tabs/basic.php:5
-#: ../plugins-available/Tailscale/templates/tabs/basic.php:2
-#: ../templates/admin/general.php:14 ../templates/hostapd/basic.php:2
-msgid "Basic settings"
-msgstr "Impostazioni di base"
+#: ../plugins-available/Wireshark/templates/tabs/capture.php:4
+msgid "Capture files generated by <code>tshark</code> are displayed below."
+msgstr "I file di cattura generati da <code>tshark</code> sono visualizzati di seguito."
+
+#: ../plugins-available/Wireshark/templates/tabs/capture.php:10
+msgid "No capture files found in /tmp directory"
+msgstr "Nessun file di cattura trovato nella directory /tmp"
+
+#: ../plugins-available/Wireshark/templates/tabs/capture.php:17
+msgid "Filename"
+msgstr "Nome del file"
+
+#: ../plugins-available/Wireshark/templates/tabs/capture.php:18
+msgid "Size"
+msgstr "Dimensione"
+
+#: ../plugins-available/Wireshark/templates/tabs/capture.php:19
+msgid "Modified"
+msgstr "Modificato"
+
+#: ../plugins-available/Wireshark/templates/tabs/capture.php:20
+msgid "Actions"
+msgstr "Azioni"
+
+#: ../plugins-available/Wireshark/templates/tabs/capture.php:38
+msgid "Download file"
+msgstr "Scarica il file"
+
+#: ../plugins-available/Wireshark/templates/tabs/capture.php:47
+msgid "Delete file"
+msgstr "Cancellare il file"
+
+#: ../plugins-available/Wireshark/templates/tabs/capture.php:64
+#, php-format
+msgid "Total: %d file(s), %s"
+msgstr "Totale: %d file, %s"
+
+#: ../plugins-available/Wireshark/templates/tabs/capture.php:80
+msgid "Confirm deletion"
+msgstr "Confermare l'eliminazione"
+
+#: ../plugins-available/Wireshark/templates/tabs/capture.php:85
+msgid "Are you sure you want to delete this file?"
+msgstr "Siete sicuri di voler eliminare questo file?"
+
+#: ../plugins-available/Wireshark/templates/tabs/capture.php:89
+#: ../plugins-available/Captive/templates/main.php:99
+#: ../templates/openvpn.php:79 ../templates/openvpn.php:97
+#: ../templates/admin.php:90 ../templates/admin.php:119
+#: ../templates/system.php:56 ../templates/system.php:74
+#: ../templates/system.php:109 ../templates/system.php:256
+#: ../templates/system.php:295 ../templates/about.php:58
+#: ../templates/wireguard.php:82 ../templates/wireguard.php:100
+msgid "Cancel"
+msgstr "Annullamento"
+
+#: ../plugins-available/Wireshark/templates/tabs/capture.php:91
+#: ../templates/openvpn.php:80 ../templates/wireguard.php:83
+#: ../templates/wifi_stations/network.php:115
+msgid "Delete"
+msgstr "Cancellare"
 
 #: ../plugins-available/Wireshark/templates/tabs/basic.php:8
 msgid "Capture interface"
@@ -689,7 +950,7 @@ msgid "HTTP/HTTPS"
 msgstr "HTTP/HTTPS"
 
 #: ../plugins-available/Wireshark/templates/tabs/basic.php:120
-#: ../templates/wg/general.php:133
+#: ../templates/wg/general.php:131
 msgid "DNS"
 msgstr "DNS"
 
@@ -704,107 +965,6 @@ msgstr "SSH"
 #: ../plugins-available/Wireshark/templates/tabs/basic.php:129
 msgid "Exclude SSH"
 msgstr "Escludere SSH"
-
-#: ../plugins-available/Wireshark/templates/tabs/capture.php:3
-#: ../plugins-available/Wireshark/templates/main.php:46
-msgid "Capture files"
-msgstr "Acquisizione dei file"
-
-#: ../plugins-available/Wireshark/templates/tabs/capture.php:4
-msgid "Capture files generated by <code>tshark</code> are displayed below."
-msgstr "I file di cattura generati da <code>tshark</code> sono visualizzati di seguito."
-
-#: ../plugins-available/Wireshark/templates/tabs/capture.php:10
-msgid "No capture files found in /tmp directory"
-msgstr "Nessun file di cattura trovato nella directory /tmp"
-
-#: ../plugins-available/Wireshark/templates/tabs/capture.php:17
-msgid "Filename"
-msgstr "Nome del file"
-
-#: ../plugins-available/Wireshark/templates/tabs/capture.php:18
-msgid "Size"
-msgstr "Dimensione"
-
-#: ../plugins-available/Wireshark/templates/tabs/capture.php:19
-msgid "Modified"
-msgstr "Modificato"
-
-#: ../plugins-available/Wireshark/templates/tabs/capture.php:20
-msgid "Actions"
-msgstr "Azioni"
-
-#: ../plugins-available/Wireshark/templates/tabs/capture.php:38
-msgid "Download file"
-msgstr "Scarica il file"
-
-#: ../plugins-available/Wireshark/templates/tabs/capture.php:47
-msgid "Delete file"
-msgstr "Cancellare il file"
-
-#: ../plugins-available/Wireshark/templates/tabs/capture.php:64
-#, php-format
-msgid "Total: %d file(s), %s"
-msgstr "Totale: %d file, %s"
-
-#: ../plugins-available/Wireshark/templates/tabs/capture.php:80
-msgid "Confirm deletion"
-msgstr "Confermare l'eliminazione"
-
-#: ../plugins-available/Wireshark/templates/tabs/capture.php:85
-msgid "Are you sure you want to delete this file?"
-msgstr "Siete sicuri di voler eliminare questo file?"
-
-#: ../plugins-available/Wireshark/templates/tabs/capture.php:89
-#: ../plugins-available/Captive/templates/main.php:99
-#: ../templates/wireguard.php:82 ../templates/wireguard.php:100
-#: ../templates/openvpn.php:79 ../templates/openvpn.php:97
-#: ../templates/about.php:58 ../templates/admin.php:90
-#: ../templates/admin.php:119 ../templates/system.php:56
-#: ../templates/system.php:74 ../templates/system.php:109
-#: ../templates/system.php:253
-msgid "Cancel"
-msgstr "Annullamento"
-
-#: ../plugins-available/Wireshark/templates/tabs/capture.php:91
-#: ../templates/wireguard.php:83 ../templates/wifi_stations/network.php:115
-#: ../templates/openvpn.php:80
-msgid "Delete"
-msgstr "Cancellare"
-
-#: ../plugins-available/Wireshark/templates/main.php:3
-#: ../plugins-available/Captive/templates/main.php:3
-#: ../plugins-available/Tailscale/templates/main.php:16
-#: ../templates/wireguard.php:3 ../templates/dhcp.php:3
-#: ../templates/openvpn.php:3 ../templates/hostapd.php:3
-#: ../templates/provider.php:3 ../templates/restapi.php:3
-#: ../templates/admin/general.php:2 ../templates/adblock.php:3
-#: ../templates/networking/mobile.php:29
-#: ../templates/networking/wlanrouting.php:3
-#: ../templates/system/language.php:11 ../templates/system/theme.php:56
-#: ../templates/system/advanced.php:39
-msgid "Save settings"
-msgstr "Salva le impostazioni"
-
-#: ../plugins-available/Wireshark/templates/main.php:20
-msgid "Start capture"
-msgstr "Avvio della cattura"
-
-#: ../plugins-available/Wireshark/templates/main.php:24
-msgid "Stop capture"
-msgstr "Interrompere la cattura"
-
-#: ../plugins-available/Wireshark/templates/main.php:45
-#: ../plugins-available/Tailscale/templates/main.php:70
-#: ../templates/wireguard.php:46 ../templates/provider.php:35
-#: ../templates/restapi.php:45
-msgid "Settings"
-msgstr "Impostazioni"
-
-#: ../plugins-available/Wireshark/templates/main.php:69
-#: ../plugins-available/Tailscale/templates/main.php:89
-msgid "Information provided by "
-msgstr "Informazioni fornite da "
 
 #: ../plugins-available/Captive/Captive.php:71
 #: ../plugins-available/Captive/Captive.php:131
@@ -847,8 +1007,199 @@ msgstr "Impostazioni del portale salvate con successo"
 msgid "Failed to execute ndsctl."
 msgstr "Fallita l'esecuzione di ndsctl."
 
+#: ../plugins-available/Captive/templates/main.php:22
+msgid "Stop portal"
+msgstr "Portale Stop"
+
+#: ../plugins-available/Captive/templates/main.php:26
+msgid "Start portal"
+msgstr "Avviare il portale"
+
+#: ../plugins-available/Captive/templates/main.php:48 ../templates/admin.php:20
+#: ../templates/hostapd.php:52 ../templates/system.php:17
+msgid "Basic"
+msgstr "Base"
+
+#: ../plugins-available/Captive/templates/main.php:49
+msgid "Clients"
+msgstr "Clienti"
+
+#: ../plugins-available/Captive/templates/main.php:50
+#: ../templates/hostapd.php:54 ../templates/system.php:20
+#: ../templates/dhcp.php:52
+msgid "Advanced"
+msgstr "Avanzato"
+
+#: ../plugins-available/Captive/templates/main.php:52
+#: ../plugins-available/Captive/templates/tabs/clientlist.php:4
+msgid "Active clients"
+msgstr "Clienti attivi"
+
+#: ../plugins-available/Captive/templates/main.php:79
+msgid "Information provided by nodogsplash"
+msgstr "Informazioni fornite da nodogsplash"
+
+#: ../plugins-available/Captive/templates/main.php:90
+msgid "Stop portal service"
+msgstr "Arresto del servizio del portale"
+
+#: ../plugins-available/Captive/templates/main.php:90
+msgid "Start portal service"
+msgstr "Avviare il servizio del portale"
+
+#: ../plugins-available/Captive/templates/main.php:95
+msgid "Changing the portal service will momentarily disrupt client traffic. Choose <strong>Proceed</strong> to continue."
+msgstr "La modifica del servizio del portale interromperà momentaneamente il traffico dei client. Scegliere <strong>Procedere</strong> per continuare."
+
+#: ../plugins-available/Captive/templates/main.php:100
+msgid "Proceed"
+msgstr "Procedere"
+
+#: ../plugins-available/Captive/templates/tabs/advanced.php:5
+#: ../templates/hostapd/advanced.php:2 ../templates/system/advanced.php:3
+msgid "Advanced settings"
+msgstr "Impostazioni avanzate"
+
+#: ../plugins-available/Captive/templates/tabs/advanced.php:9
+msgid "Gateway IP range"
+msgstr "Intervallo IP del gateway"
+
+#: ../plugins-available/Captive/templates/tabs/advanced.php:11
+msgid "IP range to manage in CIDR notation. Leave empty for all addresses"
+msgstr "Intervallo IP da gestire in notazione CIDR. Lasciare vuoto per tutti gli indirizzi"
+
+#: ../plugins-available/Captive/templates/tabs/advanced.php:15
+msgid "Default: 0.0.0.0/0 (all addresses)"
+msgstr "Predefinito: 0.0.0.0/0 (tutti gli indirizzi)"
+
+#: ../plugins-available/Captive/templates/tabs/advanced.php:21
+msgid "Debug level"
+msgstr "Livello di debug"
+
+#: ../plugins-available/Captive/templates/tabs/advanced.php:23
+msgid "Amount of logging detail reported by the nodogsplash.service"
+msgstr "Quantità di dettagli di registrazione riportati dal servizio nodogsplash.service"
+
+#: ../plugins-available/Captive/templates/tabs/advanced.php:26
+msgid "0 - Errors only"
+msgstr "0 - Solo errori"
+
+#: ../plugins-available/Captive/templates/tabs/advanced.php:29
+msgid "1 - Errors, warnings, infos"
+msgstr "1 - Errori, avvertenze, informazioni"
+
+#: ../plugins-available/Captive/templates/tabs/advanced.php:32
+msgid "2 - Errors, warnings, infos, verbose"
+msgstr "2 - Errori, avvertenze, informazioni, verboso"
+
+#: ../plugins-available/Captive/templates/tabs/advanced.php:35
+msgid "3 - Errors, warnings, infos, verbose, debug"
+msgstr "3 - Errori, avvisi, informazioni, verbose, debug"
+
+#: ../plugins-available/Captive/templates/tabs/advanced.php:41
+msgid "Firewall settings"
+msgstr "Impostazioni del firewall"
+
+#: ../plugins-available/Captive/templates/tabs/advanced.php:49
+msgid "Allow all traffic for authenticated users"
+msgstr "Consentire tutto il traffico per gli utenti autenticati"
+
+#: ../plugins-available/Captive/templates/tabs/advanced.php:52
+msgid "When enabled, authenticated users have unrestricted access"
+msgstr "Quando è abilitato, gli utenti autenticati hanno accesso illimitato."
+
+#: ../plugins-available/Captive/templates/tabs/advanced.php:63
+msgid "Allow DNS for pre-authenticated users"
+msgstr "Consentire il DNS per gli utenti pre-autenticati"
+
+#: ../plugins-available/Captive/templates/tabs/advanced.php:66
+msgid "Required for clients to resolve domain names before authentication"
+msgstr "Richiesto ai client per risolvere i nomi di dominio prima dell'autenticazione."
+
+#: ../plugins-available/Captive/templates/tabs/basic.php:9
+msgid "Gateway interface"
+msgstr "Interfaccia gateway"
+
+#: ../plugins-available/Captive/templates/tabs/basic.php:10
+msgid "Interface to be managed by the portal"
+msgstr "Interfaccia gestita dal portale"
+
+#: ../plugins-available/Captive/templates/tabs/basic.php:12
+msgid "Defaults to the active AP interface, typically <code>wlan0</code>"
+msgstr "L'impostazione predefinita è l'interfaccia AP attiva, in genere <code>wlan0</code>."
+
+#: ../plugins-available/Captive/templates/tabs/basic.php:16
+msgid "Gateway name"
+msgstr "Nome del gateway"
+
+#: ../plugins-available/Captive/templates/tabs/basic.php:18
+msgid "Name of your gateway (available as $gatewayname variable)"
+msgstr "Nome del gateway (disponibile come variabile $gatewayname)"
+
+#: ../plugins-available/Captive/templates/tabs/basic.php:27
+msgid "Gateway address"
+msgstr "Indirizzo del gateway"
+
+#: ../plugins-available/Captive/templates/tabs/basic.php:29
+msgid "IP address of the router. Leave empty for auto-detection"
+msgstr "Indirizzo IP del router. Lasciare vuoto per il rilevamento automatico"
+
+#: ../plugins-available/Captive/templates/tabs/basic.php:33
+msgid "Auto-detected from gateway interface if not specified"
+msgstr "Rilevato automaticamente dall'interfaccia del gateway se non specificato"
+
+#: ../plugins-available/Captive/templates/tabs/basic.php:37
+msgid "Gateway port"
+msgstr "Porta gateway"
+
+#: ../plugins-available/Captive/templates/tabs/basic.php:39
+msgid "Port for Nodogsplash HTTP server"
+msgstr "Porta per il server HTTP di Nodogsplash"
+
+#: ../plugins-available/Captive/templates/tabs/clientlist.php:17
+msgid "Client"
+msgstr "Cliente"
+
+#: ../plugins-available/Captive/templates/tabs/clientlist.php:21
+msgid "IP"
+msgstr "IP"
+
+#: ../plugins-available/Captive/templates/tabs/clientlist.php:22
+msgid "Token"
+msgstr "Token"
+
+#: ../plugins-available/Captive/templates/tabs/clientlist.php:23
+#: ../templates/networking/diagnostics.php:34 ../templates/wg/peers.php:91
+msgid "Download"
+msgstr "Scaricare"
+
+#: ../plugins-available/Captive/templates/tabs/clientlist.php:24
+#: ../templates/networking/diagnostics.php:40
+msgid "Upload"
+msgstr "Caricare"
+
+#: ../plugins-available/Captive/templates/tabs/clientlist.php:25
+msgid "Last activity"
+msgstr "Ultima attività"
+
+#: ../plugins-available/Captive/templates/tabs/clientlist.php:26
+msgid "Session start"
+msgstr "Inizio della sessione"
+
+#: ../plugins-available/Captive/templates/tabs/clientlist.php:27
+msgid "Session end"
+msgstr "Fine della sessione"
+
+#: ../plugins-available/Captive/templates/tabs/clientlist.php:35
+msgid "Deauthenticate"
+msgstr "Revoca l'autenticazione"
+
+#: ../plugins-available/Captive/templates/tabs/clientlist.php:44
+msgid "No active clients connected."
+msgstr "Nessun cliente attivo connesso."
+
 #: ../plugins-available/Captive/templates/tabs/clients.php:5
-#: ../templates/openvpn/general.php:2 ../templates/openvpn.php:45
+#: ../templates/openvpn.php:45 ../templates/openvpn/general.php:2
 #: ../templates/configure_client.php:21
 msgid "Client settings"
 msgstr "Impostazioni del cliente"
@@ -950,62 +1301,6 @@ msgstr "Indirizzi MAC separati da virgola che aggirano completamente l'autentica
 msgid "These devices are not subject to authentication or firewall rules"
 msgstr "Questi dispositivi non sono soggetti all'autenticazione o alle regole del firewall."
 
-#: ../plugins-available/Captive/templates/tabs/clientlist.php:4
-#: ../plugins-available/Captive/templates/main.php:52
-msgid "Active clients"
-msgstr "Clienti attivi"
-
-#: ../plugins-available/Captive/templates/tabs/clientlist.php:6
-#: ../plugins-available/Tailscale/templates/main.php:4
-#: ../plugins-available/Tailscale/Tailscale.php:425
-#: ../templates/dhcp/summary.php:9 ../templates/dashboard.php:12
-#: ../templates/networking/devices.php:4 ../templates/networking/general.php:4
-#: ../templates/system/basic.php:63
-msgid "Refresh"
-msgstr "Aggiornare"
-
-#: ../plugins-available/Captive/templates/tabs/clientlist.php:17
-msgid "Client"
-msgstr "Cliente"
-
-#: ../plugins-available/Captive/templates/tabs/clientlist.php:21
-msgid "IP"
-msgstr "IP"
-
-#: ../plugins-available/Captive/templates/tabs/clientlist.php:22
-msgid "Token"
-msgstr "Token"
-
-#: ../plugins-available/Captive/templates/tabs/clientlist.php:23
-#: ../templates/wg/peers.php:73 ../templates/networking/diagnostics.php:34
-msgid "Download"
-msgstr "Scaricare"
-
-#: ../plugins-available/Captive/templates/tabs/clientlist.php:24
-#: ../templates/networking/diagnostics.php:40
-msgid "Upload"
-msgstr "Caricare"
-
-#: ../plugins-available/Captive/templates/tabs/clientlist.php:25
-msgid "Last activity"
-msgstr "Ultima attività"
-
-#: ../plugins-available/Captive/templates/tabs/clientlist.php:26
-msgid "Session start"
-msgstr "Inizio della sessione"
-
-#: ../plugins-available/Captive/templates/tabs/clientlist.php:27
-msgid "Session end"
-msgstr "Fine della sessione"
-
-#: ../plugins-available/Captive/templates/tabs/clientlist.php:35
-msgid "Deauthenticate"
-msgstr "Revoca l'autenticazione"
-
-#: ../plugins-available/Captive/templates/tabs/clientlist.php:44
-msgid "No active clients connected."
-msgstr "Nessun cliente attivo connesso."
-
 #: ../plugins-available/Captive/templates/tabs/status.php:3
 msgid "Portal status"
 msgstr "Stato del portale"
@@ -1014,839 +1309,512 @@ msgstr "Stato del portale"
 msgid "Current <code>nodogsplash</code> status is displayed below."
 msgstr "Lo stato attuale di <code>nodogsplash</code> è visualizzato di seguito."
 
-#: ../plugins-available/Captive/templates/tabs/advanced.php:5
-#: ../templates/system/advanced.php:3 ../templates/hostapd/advanced.php:2
-msgid "Advanced settings"
-msgstr "Impostazioni avanzate"
+#: ../includes/adblock.php:31
+msgid "Invalid custom IP address found on line "
+msgstr "Indirizzo IP personalizzato non valido trovato sulla linea "
 
-#: ../plugins-available/Captive/templates/tabs/advanced.php:9
-msgid "Gateway IP range"
-msgstr "Intervallo IP del gateway"
+#: ../includes/adblock.php:35
+msgid "Invalid custom host found on line "
+msgstr "Host personalizzato non valido trovato sulla linea "
 
-#: ../plugins-available/Captive/templates/tabs/advanced.php:11
-msgid "IP range to manage in CIDR notation. Leave empty for all addresses"
-msgstr "Intervallo IP da gestire in notazione CIDR. Lasciare vuoto per tutti gli indirizzi"
+#: ../includes/login.php:45
+msgid "Login failed"
+msgstr "Accesso non riuscito"
 
-#: ../plugins-available/Captive/templates/tabs/advanced.php:15
-msgid "Default: 0.0.0.0/0 (all addresses)"
-msgstr "Predefinito: 0.0.0.0/0 (tutti gli indirizzi)"
+#: ../includes/login.php:71
+msgid "The new password must have at least 8 characters"
+msgstr "La nuova password deve contenere almeno 8 caratteri"
 
-#: ../plugins-available/Captive/templates/tabs/advanced.php:21
-msgid "Debug level"
-msgstr "Livello di debug"
+#: ../includes/login.php:74 ../includes/admin.php:26
+msgid "New passwords do not match"
+msgstr "Le nuove password non corrispondono"
 
-#: ../plugins-available/Captive/templates/tabs/advanced.php:23
-msgid "Amount of logging detail reported by the nodogsplash.service"
-msgstr "Quantità di dettagli di registrazione riportati dal servizio nodogsplash.service"
+#: ../includes/login.php:82
+msgid "Failed to save the new password"
+msgstr "Impossibile salvare la nuova password"
 
-#: ../plugins-available/Captive/templates/tabs/advanced.php:26
-msgid "0 - Errors only"
-msgstr "0 - Solo errori"
+#: ../includes/admin.php:21
+msgid "Settings cannot be changed in limited privilege user mode"
+msgstr ""
 
-#: ../plugins-available/Captive/templates/tabs/advanced.php:29
-msgid "1 - Errors, warnings, infos"
-msgstr "1 - Errori, avvertenze, informazioni"
+#: ../includes/admin.php:31
+msgid "Old password does not match"
+msgstr "La vecchia password non corrisponde"
 
-#: ../plugins-available/Captive/templates/tabs/advanced.php:32
-msgid "2 - Errors, warnings, infos, verbose"
-msgstr "2 - Errori, avvertenze, informazioni, verboso"
+#: ../includes/admin.php:39
+msgid "Username must not be empty"
+msgstr "Il nome utente non può essere vuoto"
 
-#: ../plugins-available/Captive/templates/tabs/advanced.php:35
-msgid "3 - Errors, warnings, infos, verbose, debug"
-msgstr "3 - Errori, avvisi, informazioni, verbose, debug"
+#: ../includes/admin.php:59
+msgid "Admin login failed. Please try again."
+msgstr "Accesso amministratore non riuscito. Riprova."
 
-#: ../plugins-available/Captive/templates/tabs/advanced.php:41
-msgid "Firewall settings"
-msgstr "Impostazioni del firewall"
+#: ../includes/admin.php:71
+msgid "Limited privilege user mode enabled"
+msgstr "Modalità utente con privilegi limitati attivata"
 
-#: ../plugins-available/Captive/templates/tabs/advanced.php:49
-msgid "Allow all traffic for authenticated users"
-msgstr "Consentire tutto il traffico per gli utenti autenticati"
+#: ../includes/admin.php:73
+msgid "Failed to enable limited privilege user mode"
+msgstr "Impossibile attivare la modalità utente con privilegi limitati"
 
-#: ../plugins-available/Captive/templates/tabs/advanced.php:52
-msgid "When enabled, authenticated users have unrestricted access"
-msgstr "Quando è abilitato, gli utenti autenticati hanno accesso illimitato."
+#: ../includes/provider.php:73
+msgid "No VPN provider is configured"
+msgstr ""
 
-#: ../plugins-available/Captive/templates/tabs/advanced.php:63
-msgid "Allow DNS for pre-authenticated users"
-msgstr "Consentire il DNS per gli utenti pre-autenticati"
-
-#: ../plugins-available/Captive/templates/tabs/advanced.php:66
-msgid "Required for clients to resolve domain names before authentication"
-msgstr "Richiesto ai client per risolvere i nomi di dominio prima dell'autenticazione."
-
-#: ../plugins-available/Captive/templates/tabs/basic.php:9
-msgid "Gateway interface"
-msgstr "Interfaccia gateway"
-
-#: ../plugins-available/Captive/templates/tabs/basic.php:10
-msgid "Interface to be managed by the portal"
-msgstr "Interfaccia gestita dal portale"
-
-#: ../plugins-available/Captive/templates/tabs/basic.php:12
-msgid "Defaults to the active AP interface, typically <code>wlan0</code>"
-msgstr "L'impostazione predefinita è l'interfaccia AP attiva, in genere <code>wlan0</code>."
-
-#: ../plugins-available/Captive/templates/tabs/basic.php:16
-msgid "Gateway name"
-msgstr "Nome del gateway"
-
-#: ../plugins-available/Captive/templates/tabs/basic.php:18
-msgid "Name of your gateway (available as $gatewayname variable)"
-msgstr "Nome del gateway (disponibile come variabile $gatewayname)"
-
-#: ../plugins-available/Captive/templates/tabs/basic.php:27
-msgid "Gateway address"
-msgstr "Indirizzo del gateway"
-
-#: ../plugins-available/Captive/templates/tabs/basic.php:29
-msgid "IP address of the router. Leave empty for auto-detection"
-msgstr "Indirizzo IP del router. Lasciare vuoto per il rilevamento automatico"
-
-#: ../plugins-available/Captive/templates/tabs/basic.php:33
-msgid "Auto-detected from gateway interface if not specified"
-msgstr "Rilevato automaticamente dall'interfaccia del gateway se non specificato"
-
-#: ../plugins-available/Captive/templates/tabs/basic.php:37
-msgid "Gateway port"
-msgstr "Porta gateway"
-
-#: ../plugins-available/Captive/templates/tabs/basic.php:39
-msgid "Port for Nodogsplash HTTP server"
-msgstr "Porta per il server HTTP di Nodogsplash"
-
-#: ../plugins-available/Captive/templates/main.php:22
-msgid "Stop portal"
-msgstr "Portale Stop"
-
-#: ../plugins-available/Captive/templates/main.php:26
-msgid "Start portal"
-msgstr "Avviare il portale"
-
-#: ../plugins-available/Captive/templates/main.php:48
-#: ../templates/hostapd.php:52 ../templates/admin.php:20
-#: ../templates/system.php:17
-msgid "Basic"
-msgstr "Base"
-
-#: ../plugins-available/Captive/templates/main.php:49
-msgid "Clients"
-msgstr "Clienti"
-
-#: ../plugins-available/Captive/templates/main.php:50 ../templates/dhcp.php:52
-#: ../templates/hostapd.php:54 ../templates/system.php:20
-msgid "Advanced"
-msgstr "Avanzato"
-
-#: ../plugins-available/Captive/templates/main.php:79
-msgid "Information provided by nodogsplash"
-msgstr "Informazioni fornite da nodogsplash"
-
-#: ../plugins-available/Captive/templates/main.php:90
-msgid "Stop portal service"
-msgstr "Arresto del servizio del portale"
-
-#: ../plugins-available/Captive/templates/main.php:90
-msgid "Start portal service"
-msgstr "Avviare il servizio del portale"
-
-#: ../plugins-available/Captive/templates/main.php:95
-msgid "Changing the portal service will momentarily disrupt client traffic. Choose <strong>Proceed</strong> to continue."
-msgstr "La modifica del servizio del portale interromperà momentaneamente il traffico dei client. Scegliere <strong>Procedere</strong> per continuare."
-
-#: ../plugins-available/Captive/templates/main.php:100
-msgid "Proceed"
-msgstr "Procedere"
-
-#: ../plugins-available/Tailscale/templates/dialogs/auth.php:1
-msgid "Login to Tailscale"
-msgstr "Accesso a Tailscale"
-
-#: ../plugins-available/Tailscale/templates/dialogs/auth.php:2
+#: ../includes/provider.php:77
 #, php-format
-msgid "To connect device %s to your tailnet, choose %s."
-msgstr "Per collegare il dispositivo %s alla rete di coda, scegliere %s."
+msgid "Expected %s binary not found at: %s"
+msgstr "Il binario %s atteso non è stato trovato in: %s"
 
-#: ../plugins-available/Tailscale/templates/dialogs/auth.php:2
-#: ../plugins-available/Tailscale/templates/dialogs/auth.php:4
-msgid "Open Tailscale Login"
-msgstr "Accesso aperto a Tailscale"
-
-#: ../plugins-available/Tailscale/templates/dialogs/auth.php:7
-msgid "After logging in, choose <strong>Next</strong> to continue."
-msgstr "Dopo aver effettuato l'accesso, scegliere <strong>Avanti</strong> per continuare."
-
-#: ../plugins-available/Tailscale/templates/dialogs/config.php:1
-msgid "Configure device"
-msgstr "Configurare il dispositivo"
-
-#: ../plugins-available/Tailscale/templates/dialogs/config.php:4
+#: ../includes/provider.php:78
 #, php-format
-msgid "The device <code>%s</code> is connected to your tailnet with the address <code>%s</code>."
-msgstr "Il dispositivo <code>%s</code> è collegato alla tailnet con l'indirizzo <code>%s</code>."
+msgid "Visit the <a href=\"%s\" target=\"_blank\">installation instructions</a> for %s's Linux CLI."
+msgstr "Visitate le <a href=\"%s\" target=\"_blank\">istruzioni per l'installazione</a> della CLI Linux di %s."
 
-#: ../plugins-available/Tailscale/templates/dialogs/config.php:8
-msgid "By default, Tailscale only routes traffic between the devices on which it's been installed. You can also route all your public internet traffic by configuring a device on your network as an <strong>exit node</strong>"
-msgstr "Per impostazione predefinita, Tailscale instrada il traffico solo tra i dispositivi su cui è stato installato. È anche possibile instradare tutto il traffico Internet pubblico configurando un dispositivo della rete come <strong>nodo di uscita</strong>."
-
-#: ../plugins-available/Tailscale/templates/dialogs/config.php:10
-msgid "When you route all traffic through an exit node, you're effectively using default routes (0.0.0.0/0, ::/0), similar to how you would if you were using a typical VPN."
-msgstr "Quando si instrada tutto il traffico attraverso un nodo di uscita, si utilizzano effettivamente le rotte predefinite (0.0.0.0/0, ::/0), in modo simile a come si farebbe con una tipica VPN."
-
-#: ../plugins-available/Tailscale/templates/dialogs/config.php:14
-msgid "You have the option of configuring this device as an exit node, or using another exit node in your tailnet."
-msgstr "È possibile configurare questo dispositivo come nodo di uscita o utilizzare un altro nodo di uscita nella tailnet."
-
-#: ../plugins-available/Tailscale/templates/dialogs/config.php:21
-msgid "Select an existing exit node on your tailnet"
-msgstr "Selezionare un nodo di uscita esistente nella tailnet"
-
-#: ../plugins-available/Tailscale/templates/dialogs/config.php:23
-msgid "This is a typical configuration if you're using this device as a VPN travel router, for example."
-msgstr "Questa è una configurazione tipica se si utilizza il dispositivo come router VPN da viaggio, ad esempio."
-
-#: ../plugins-available/Tailscale/templates/dialogs/config.php:30
-msgid "Configure this device as a new exit node"
-msgstr "Configurare questo dispositivo come un nuovo nodo di uscita"
-
-#: ../plugins-available/Tailscale/templates/dialogs/config.php:32
-msgid "By configuring this device as an exit node, public internet traffic from devices connected in your tailnet  will be routed through it."
-msgstr "Configurando questo dispositivo come nodo di uscita, il traffico Internet pubblico proveniente dai dispositivi collegati alla tailnet verrà instradato attraverso di esso."
-
-#: ../plugins-available/Tailscale/templates/dialogs/config.php:39
-#: ../plugins-available/Tailscale/templates/dialogs/exit.php:36
-msgid "Choose <strong>Next</strong> to continue."
-msgstr "Scegliere <strong>Avanti</strong> per continuare."
-
-#: ../plugins-available/Tailscale/templates/dialogs/subnet.php:1
-msgid "Approve subnet route"
-msgstr "Approvare il percorso della sottorete"
-
-#: ../plugins-available/Tailscale/templates/dialogs/subnet.php:3
+#: ../includes/provider.php:82
 #, php-format
-msgid "The device <code>%s</code> is advertising a subnet route. For security reasons, you must opt in to enable this."
-msgstr "Il dispositivo <code>%s</code> pubblicizza un percorso di sottorete. Per motivi di sicurezza, è necessario effettuare l'accesso per abilitare questa opzione."
+msgid "Unable to execute %s binary found at: %s"
+msgstr "Impossibile eseguire il binario %s trovato all'indirizzo: %s"
 
-#: ../plugins-available/Tailscale/templates/dialogs/subnet.php:7
-#: ../plugins-available/Tailscale/templates/dialogs/approve.php:7
-msgid "Open Tailscale Machines"
-msgstr "Macchine a coda aperta"
+#: ../includes/provider.php:83
+msgid "Check that binary is executable and permissions exist in raspap.sudoers"
+msgstr "Verificare che il binario sia eseguibile e che i permessi esistano in raspap.sudoers"
 
-#: ../plugins-available/Tailscale/templates/dialogs/subnet.php:12
+#: ../includes/provider.php:128
 #, php-format
-msgid "Locate the <code>%s</code> <strong>Subnets</strong> badge in the machines list."
-msgstr "Individuare il badge <code>%s</code> Nell'elenco delle macchine è presente il badge <strong>Subnet</strong>."
+msgid "Attempting to connect to %s"
+msgstr "Tentativo di connessione a %s"
 
-#: ../plugins-available/Tailscale/templates/dialogs/subnet.php:13
+#: ../includes/provider.php:331
+msgid "Select a country..."
+msgstr "Selezionare un paese..."
+
+#: ../includes/provider.php:400
 #, php-format
-msgid "From the %s icon menu of the device, open the %s panel."
-msgstr "Dal menu dell'icona %s del dispositivo, aprire il pannello %s."
+msgid "Account information not available from %s's Linux CLI."
+msgstr "Informazioni sull'account non disponibili dalla CLI Linux di %s."
 
-#: ../plugins-available/Tailscale/templates/dialogs/subnet.php:13
-#: ../plugins-available/Tailscale/templates/dialogs/approve.php:13
-msgid "Edit route settings"
-msgstr "Modifica delle impostazioni del percorso"
-
-#: ../plugins-available/Tailscale/templates/dialogs/subnet.php:14
-msgid "Check the IP range box that corresponds to the subnet route you want to advertise, then select <strong>Save</strong>."
-msgstr "Selezionare la casella dell'intervallo IP corrispondente alla rotta di sottorete che si desidera pubblicizzare, quindi selezionare <strong>Salva</strong>."
-
-#: ../plugins-available/Tailscale/templates/dialogs/subnet.php:19
-#: ../plugins-available/Tailscale/templates/dialogs/approve.php:19
-msgid "Choose <strong>Next</strong> when you've completed these steps."
-msgstr "Una volta completati questi passaggi, scegliere <strong>Avanti</strong>."
-
-#: ../plugins-available/Tailscale/templates/dialogs/using.php:1
-msgid "Using exit node"
-msgstr "Utilizzo del nodo di uscita"
-
-#: ../plugins-available/Tailscale/templates/dialogs/using.php:5
+#: ../includes/footer.php:6
 #, php-format
-msgid "The device <code>%s</code> is configured to use exit node <code>%s</code>. It has the Tailscale MagicDNS address <code>%s</code>."
-msgstr "Il dispositivo <code>%s</code> è configurato per utilizzare il nodo di uscita <code>%s</code>. Dispone dell'indirizzo Tailscale MagicDNS <code>%s</code>."
+msgid "Created by the <a href=\"%s\" target=\"_blank\" rel=\"noopener\">%s</a>"
+msgstr "Creato dal <a href=\"%s\" target=\"_blank\" rel=\"noopener\">%s</a>"
 
-#: ../plugins-available/Tailscale/templates/dialogs/exit.php:1
-msgid "Configure new exit node"
-msgstr "Configurare il nuovo nodo di uscita"
+#: ../includes/footer.php:6
+msgid "RaspAP Team"
+msgstr "Il team RaspAP"
 
-#: ../plugins-available/Tailscale/templates/dialogs/exit.php:3
+#: ../includes/footer.php:9
+msgid "Sponsor"
+msgstr ""
+
+#: ../includes/footer.php:17
+msgid "Session Expired"
+msgstr "Sessione scaduta"
+
+#: ../includes/footer.php:20
+msgid "Your session has expired. Please login to continue."
+msgstr "La sessione è scaduta. Effettuare il login per continuare."
+
+#: ../includes/footer.php:23 ../templates/login.php:61
+#: ../templates/admin.php:18
+msgid "Login"
+msgstr "Accesso"
+
+#: ../includes/dashboard.php:74
 #, php-format
-msgid "For security reasons, you must opt in to enable exit node functionality. The first step is to advertise <code>%s</code> as an exit node in your tailnet. In the next step, you'll allow this device to be an exit node."
-msgstr "Per motivi di sicurezza, è necessario effettuare l'opt-in per abilitare la funzionalità del nodo di uscita. Il primo passo è pubblicizzare <code>%s</code> come nodo di uscita nella tailnet. Nel passo successivo, si consentirà a questo dispositivo di essere un nodo di uscita."
+msgid "%d WLAN %s"
+msgstr "%d WLAN %s"
 
-#: ../plugins-available/Tailscale/templates/dialogs/exit.php:10
+#: ../includes/dashboard.php:80
 #, php-format
-msgid "Advertise <code>%s</code> as an exit node"
-msgstr "Pubblicizzare <code>%s</code> come nodo di uscita"
+msgid "%d LAN %s"
+msgstr "%d LAN %s"
 
-#: ../plugins-available/Tailscale/templates/dialogs/exit.php:12
-msgid "This effectively configures Tailscale  as a VPN to mask your real location, access region-restricted content, or enhance privacy when connecting from untrusted networks."
-msgstr "In questo modo Tailscale viene configurato come una VPN per mascherare la vostra posizione reale, accedere a contenuti con restrizioni regionali o migliorare la privacy quando vi connettete da reti non affidabili."
-
-#: ../plugins-available/Tailscale/templates/dialogs/exit.php:16
-msgid "This option lets Tailscale know your device is ready to route traffic."
-msgstr "Questa opzione consente a Tailscale di sapere che il dispositivo è pronto a instradare il traffico."
-
-#: ../plugins-available/Tailscale/templates/dialogs/exit.php:23
-msgid "Enable optimized UDP throughput"
-msgstr "Abilita il throughput UDP ottimizzato"
-
-#: ../plugins-available/Tailscale/templates/dialogs/exit.php:25
-msgid "Recommended for Tailscale exit nodes with Linux 6.2 or later kernels, this uses UDP generic receive offload (GRO) forwarding to reduce CPU overhead."
-msgstr "Consigliato per i nodi di uscita Tailscale con kernel Linux 6.2 o successivi, utilizza l'inoltro UDP generic receive offload (GRO) per ridurre l'overhead della CPU."
-
-#: ../plugins-available/Tailscale/templates/dialogs/exit.php:29
-msgid "This option enables transport layer offloads for better performance."
-msgstr "Questa opzione abilita l'offload del livello di trasporto per migliorare le prestazioni."
-
-#: ../plugins-available/Tailscale/templates/dialogs/approve.php:1
-msgid "Allow exit node"
-msgstr "Consentire il nodo di uscita"
-
-#: ../plugins-available/Tailscale/templates/dialogs/approve.php:3
+#: ../includes/dashboard.php:92
 #, php-format
-msgid "The device <code>%s</code> is pending approval as an exit node."
-msgstr "Il dispositivo <code>%s</code> è in attesa di approvazione come nodo di uscita."
+msgid "%d VPN"
+msgid_plural "%d VPNs"
+msgstr[0] ""
+msgstr[1] ""
 
-#: ../plugins-available/Tailscale/templates/dialogs/approve.php:12
+#: ../includes/dashboard.php:93
+msgid "VPN"
+msgstr "VPN"
+
+#: ../includes/functions.php:1143
 #, php-format
-msgid "Locate the <code>%s</code> <strong>Exit Node</strong> badge in the machines list."
-msgstr "Individuare il badge <code>%s</code> <strong>Nodo di uscita</strong> nell'elenco delle macchine."
+msgid "Too many failed logins. Try again in %d minute."
+msgid_plural "Too many failed logins. Try again in %d minutes."
+msgstr[0] "Troppi accessi non riusciti. Riprova tra %d minuto."
+msgstr[1] "Troppi accessi non riusciti. Riprova tra %d minuti."
 
-#: ../plugins-available/Tailscale/templates/dialogs/approve.php:13
+#: ../includes/functions.php:1259
+msgid "Mem Use"
+msgstr "Uso della memoria"
+
+#: ../includes/functions.php:1262
+msgid "CPU"
+msgstr "CPU"
+
+#: ../includes/functions.php:1331
+msgid "Open the login page"
+msgstr ""
+
+#: ../includes/functions.php:1334
+msgid "The uplink network needs a login (captive portal). The VPN tunnel can not connect until the login."
+msgstr ""
+
+#: ../includes/functions.php:1336
+msgid "Allow the login for 5 minutes"
+msgstr ""
+
+#: ../includes/functions.php:1338
+msgid "The uplink network needs a login (captive portal). On a device that is connected to the hotspot, open a website that starts with http://. The login page of the network then opens. After the login, the VPN tunnel connects again."
+msgstr ""
+
+#: ../includes/functions.php:1342
 #, php-format
-msgid "From the %s icon menu of the exit node, open the %s panel."
-msgstr "Dal menu dell'icona %s del nodo di uscita, aprire il pannello %s."
+msgid "The login is allowed until %s."
+msgstr ""
 
-#: ../plugins-available/Tailscale/templates/dialogs/approve.php:14
-msgid "Enable the <strong>Use as exit node</strong> option."
-msgstr "Abilitare l'opzione <strong>Usa come nodo di uscita</strong>."
+#: ../includes/functions.php:1344
+msgid "End the login now"
+msgstr ""
 
-#: ../plugins-available/Tailscale/templates/dialogs/select.php:1
-msgid "Select an exit node"
-msgstr "Selezionare un nodo di uscita"
-
-#: ../plugins-available/Tailscale/templates/dialogs/select.php:6
+#: ../includes/system.php:73
 #, php-format
-msgid "To use <code>%s</code> as a VPN gateway, configure Tailscale to use an exit node. Tailscale's suggested node is indicated with a star."
-msgstr "Per utilizzare <code>%s</code> come gateway VPN, configurare Tailscale per utilizzare un nodo di uscita. Il nodo suggerito da Tailscale è indicato con una stella."
+msgid "Changing log limit size to %s KB"
+msgstr "Modifica della dimensione limite del registro a %s KB"
 
-#: ../plugins-available/Tailscale/templates/dialogs/select.php:11
+#: ../includes/system.php:81
 #, php-format
-msgid "Advertise a <strong>subnet route</strong> for the active <code>%s</code> AP interface"
-msgstr "Pubblicizza una <strong>rotta di sottorete</strong> per l'interfaccia <code>%s</code> interfaccia AP attiva"
+msgid "Invalid value for allowed networks (at most %d IP addresses or networks in CIDR notation)"
+msgstr "Valore non valido per le reti consentite (al massimo %d indirizzi IP o reti in notazione CIDR)"
 
-#: ../plugins-available/Tailscale/templates/dialogs/select.php:13
-msgid "Subnet routes let you extend your Tailscale network (known as a tailnet) to include devices that don't or can't run the Tailscale client."
-msgstr "Le rotte di sottorete consentono di estendere la rete Tailscale (nota come tailnet) per includere dispositivi che non eseguono o non possono eseguire il client Tailscale."
-
-#: ../plugins-available/Tailscale/templates/dialogs/select.php:17
-msgid "A subnet route acts as a gateway between your tailnet and a physical subnet. The subnet of the active AP interface is preconfigured below; edit if necessary."
-msgstr "Una rotta di sottorete funge da gateway tra la tailnet e una sottorete fisica. La sottorete dell'interfaccia AP attiva è preconfigurata di seguito; modificarla se necessario."
-
-#: ../plugins-available/Tailscale/templates/dialogs/select.php:25
-msgid "Route LAN traffic through the exit node."
-msgstr "Instradare il traffico LAN attraverso il nodo di uscita."
-
-#: ../plugins-available/Tailscale/templates/dialogs/select.php:28
-msgid "This will direct all LAN traffic to go through your exit node only."
-msgstr "In questo modo tutto il traffico LAN passerà solo attraverso il nodo di uscita."
-
-#: ../plugins-available/Tailscale/templates/dialogs/select.php:35
-msgid "Use Tailscale DNS settings (default)."
-msgstr "Usa le impostazioni DNS di Tailscale (impostazione predefinita)."
-
-#: ../plugins-available/Tailscale/templates/dialogs/select.php:38
-msgid "Uncheck to use local DNS. This sets <code>--accept-dns=false</code>."
-msgstr "Deselezionare per utilizzare il DNS locale. Questo imposta <code>--accept-dns=false</code>."
-
-#: ../plugins-available/Tailscale/templates/dialogs/select.php:45
-msgid "Do not use Tailscale subnets (default on Linux)."
-msgstr "Non utilizzare le sottoreti Tailscale (default su Linux)."
-
-#: ../plugins-available/Tailscale/templates/dialogs/select.php:48
-msgid "If subnet routes exist for your tailnet, you can route your device's traffic to a subnet router. Enabling this sets <code>--accept-routes=true</code>."
-msgstr "Se esistono rotte di sottorete per la tailnet, è possibile instradare il traffico del dispositivo verso un router di sottorete. Abilitando questa opzione, si imposta <code>--accept-routes=true</code>."
-
-#: ../plugins-available/Tailscale/templates/dialogs/select.php:55
-msgid "If keys expire for a device, connections to/from the given endpoint will stop working."
-msgstr "Se le chiavi scadono per un dispositivo, le connessioni da/verso l'endpoint indicato smetteranno di funzionare."
-
-#: ../plugins-available/Tailscale/templates/dialogs/select.php:58
-msgid "This option uses <code>--force-reauth</code> to renew the keys for this device."
-msgstr "Questa opzione utilizza <code>--force-reauth</code> per rinnovare le chiavi di questo dispositivo."
-
-#: ../plugins-available/Tailscale/templates/dialogs/select.php:63
+#: ../includes/system.php:85
 #, php-format
-msgid "Choose <strong>Next</strong> to configure <code>%s</code> to use the selected exit node with these options."
-msgstr "Scegliere <strong>Avanti</strong> per configurare <code>%s</code> per utilizzare il nodo di uscita selezionato con queste opzioni."
+msgid "Your address %s is not in the allowed networks"
+msgstr "Il tuo indirizzo %s non è tra le reti consentite"
 
-#: ../plugins-available/Tailscale/templates/dialogs/select.php:66
-msgid "No exit nodes found on your tailnet. Choose <strong>Back</strong> to continue."
-msgstr "Non sono stati trovati nodi di uscita nella tailnet. Scegliere <strong>Indietro</strong> per continuare."
-
-#: ../plugins-available/Tailscale/templates/dialogs/active.php:1
-msgid "Exit node activated"
-msgstr "Nodo di uscita attivato"
-
-#: ../plugins-available/Tailscale/templates/dialogs/active.php:4
+#: ../includes/system.php:111
 #, php-format
-msgid "The device <code>%s</code> is connected with the address <code>%s</code> and offers an <strong>exit node</strong>."
-msgstr "Il dispositivo <code>%s</code> è collegato con l'indirizzo <code>%s</code> e offre un <strong>nodo di uscita</strong>."
+msgid "Changing alert close timeout to %s ms"
+msgstr "Modifica del timeout di chiusura degli avvisi a %s ms"
 
-#: ../plugins-available/Tailscale/templates/dialogs/active.php:13
+#: ../includes/networking.php:52 ../includes/networking.php:55
+msgid "not configured"
+msgstr "non configurato"
+
+#: ../includes/networking.php:143
 #, php-format
-msgid "See the %s on how to use this exit node with your devices."
-msgstr "Consultare il sito %s per sapere come utilizzare questo nodo di uscita con i propri dispositivi."
+msgid "Attempting to enable routing between %s and %s interfaces"
+msgstr "Tentativo di abilitare il routing tra le interfacce %s e %s"
 
-#: ../plugins-available/Tailscale/templates/tabs/status.php:3
-msgid "Tailnet status"
-msgstr "Stato della rete di coda"
-
-#: ../plugins-available/Tailscale/templates/tabs/status.php:4
-msgid "Current <code>tailnet</code> status is displayed below."
-msgstr "Lo stato attuale <code>del retino</code> è visualizzato di seguito."
-
-#: ../plugins-available/Tailscale/templates/main.php:7
-msgid "Back"
-msgstr "Indietro"
-
-#: ../plugins-available/Tailscale/templates/main.php:10
-#: ../plugins-available/Tailscale/templates/main.php:13
-msgid "Next"
-msgstr "Avanti"
-
-#: ../plugins-available/Tailscale/templates/main.php:19
-msgid "Revoke Exit Node"
-msgstr "Revoca del nodo di uscita"
-
-#: ../plugins-available/Tailscale/templates/main.php:22
-#: ../templates/admin/general.php:4
-msgid "Logout"
-msgstr "Disconnessione"
-
-#: ../plugins-available/Tailscale/templates/main.php:25
-msgid "Stop Using Exit Node"
-msgstr "Smettere di usare il nodo di uscita"
-
-#: ../plugins-available/Tailscale/templates/main.php:44
-#: ../plugins-available/Tailscale/Tailscale.php:422
-msgid "Start Tailscale"
-msgstr "Avvio di Tailscale"
-
-#: ../plugins-available/Tailscale/templates/main.php:48
-msgid "Stop Tailscale"
-msgstr "Arresto della scala delle code"
-
-#: ../plugins-available/Tailscale/Tailscale.php:52
-msgid "Tailscale VPN"
-msgstr "Tailscale VPN"
-
-#: ../plugins-available/Tailscale/Tailscale.php:237
+#: ../includes/networking.php:153
 #, php-format
-msgid "Expected tailscale binary not found at: %s"
-msgstr "Il binario tailscale atteso non è stato trovato in: %s"
+msgid "Attempting to restart routing between %s and %s interfaces"
+msgstr "Tentativo di riavviare il routing tra le interfacce %s e %s"
 
-#: ../plugins-available/Tailscale/Tailscale.php:238
+#: ../includes/networking.php:157
 #, php-format
-msgid "Visit the <a href=\"%s\" target=\"_blank\">installation instructions</a> or reinstall the Tailscale plugin."
-msgstr "Visitare le <a href=\"%s\" target=\"_blank\">istruzioni di installazione</a> o reinstallare il plugin Tailscale."
+msgid "Attempting to disable routing between %s and %s interfaces"
+msgstr "Tentativo di disabilitare il routing tra le interfacce %s e %s"
 
-#: ../plugins-available/Tailscale/Tailscale.php:251
-msgid "A Tailscale VPN exit node extension for RaspAP"
-msgstr "Un'estensione del nodo di uscita VPN Tailscale per RaspAP"
-
-#: ../plugins-available/Tailscale/Tailscale.php:428
+#: ../includes/networking.php:259
 #, php-format
-msgid "Unable to retrieve Tailscale login. Choose <strong>%s</strong> to continue."
-msgstr "Impossibile recuperare il login di Tailscale. Scegliere <strong>%s</strong> per continuare."
+msgid "DHCP configuration for %s enabled"
+msgstr "Configurazione DHCP per %s abilitata"
 
-#: ../plugins-available/Tailscale/Tailscale.php:808
-msgid "Not connected: Login required."
-msgstr "Non connesso: È richiesto l'accesso."
+#: ../includes/networking.php:266
+#, php-format
+msgid "DHCP configuration for %s added"
+msgstr "Aggiunta la configurazione DHCP per %s"
 
-#: ../templates/wireguard.php:21
-msgid "Stop WireGuard"
-msgstr "Arresto di WireGuard"
+#: ../includes/networking.php:272
+#, php-format
+msgid "DHCP configuration for %s updated"
+msgstr "Configurazione DHCP per %s aggiornata"
 
-#: ../templates/wireguard.php:25
-msgid "Start WireGuard"
-msgstr "Avviare WireGuard"
+#: ../includes/networking.php:278
+#, php-format
+msgid "No default DHCP configuration exists for the %s interface"
+msgstr "Non esiste una configurazione DHCP predefinita per l'interfaccia %s."
 
-#: ../templates/wireguard.php:47 ../templates/wg/peers.php:5
-msgid "Peer"
-msgstr "Pari"
+#: ../includes/networking.php:279
+#, php-format
+msgid "Configure a static IP and DHCP for this interface in DHCP Server settings"
+msgstr "Configurare un IP statico e un DHCP per questa interfaccia nelle impostazioni del server DHCP."
 
+#: ../includes/networking.php:313
+#, php-format
+msgid "DHCP configuration for %s removed"
+msgstr ""
+
+#: ../includes/networking.php:315
+#, php-format
+msgid "Failed to remove DHCP configuration for %s"
+msgstr ""
+
+#: ../includes/networking.php:339
+#, php-format
+msgid "Dnsmasq configuration for %s added"
+msgstr ""
+
+#: ../includes/networking.php:358
+#, php-format
+msgid "Dnsmasq configuration for %s removed"
+msgstr ""
+
+#: ../includes/networking.php:360
+#, php-format
+msgid "Failed to remove dnsmasq configuration for %s"
+msgstr ""
+
+#: ../includes/restapi.php:61
+#, php-format
+msgid "RestAPI docs are accessible <a href=\"%s\" target=\"_blank\">here %s</a>"
+msgstr "I documenti di RestAPI sono accessibili <a href=\"%s\" target=\"_blank\">qui %s</a>"
+
+#: ../includes/configure_client.php:60 ../templates/wifi_stations.php:75
+#: ../templates/wifi_stations/network.php:45
+#, php-format
+msgid "%s is also the hotspot of this device."
+msgstr ""
+
+#: ../includes/configure_client.php:66
+#, php-format
+msgid "%s is the hotspot of this device."
+msgstr ""
+
+#: ../includes/configure_client.php:178
+#, php-format
+msgid "%s has no passphrase that NetworkManager can use. Enter the passphrase and click Update."
+msgstr ""
+
+#: ../ajax/networking/get_nl80211_band.php:37
+#, php-format
+msgid "The selected interface (%s) has support for the 2.4 GHz wireless band only."
+msgstr "L'interfaccia selezionata (%s) supporta solo la banda wireless a 2,4 GHz."
+
+#: ../ajax/networking/get_nl80211_band.php:40
+#, php-format
+msgid "The selected interface (%s) has support for the 5 GHz wireless band only."
+msgstr "L'interfaccia selezionata (%s) supporta solo la banda wireless a 5 GHz."
+
+#: ../ajax/networking/get_nl80211_band.php:43
+#, php-format
+msgid "The selected interface (%s) has support for both the 2.4 and 5 GHz wireless bands."
+msgstr "L'interfaccia selezionata (%s) supporta entrambe le bande wireless da 2,4 e 5 GHz."
+
+#: ../ajax/networking/get_nl80211_band.php:46
+#, php-format
+msgid "The selected interface (%s) does not support wireless mode operation."
+msgstr "L'interfaccia selezionata (%s) non supporta il funzionamento in modalità wireless."
+
+#: ../templates/openvpn.php:21
+msgid "Start OpenVPN"
+msgstr "Avviare OpenVPN"
+
+#: ../templates/openvpn.php:25
+msgid "Stop OpenVPN"
+msgstr "Interrompere OpenVPN"
+
+#: ../templates/openvpn.php:46 ../templates/openvpn/configs.php:4
 #: ../templates/wireguard.php:48 ../templates/wg/configs.php:4
-#: ../templates/openvpn/configs.php:4 ../templates/openvpn.php:46
 msgid "Configurations"
 msgstr "Configurazioni"
 
-#: ../templates/wireguard.php:49 ../templates/wg/logging.php:5
-#: ../templates/openvpn/logging.php:3 ../templates/dhcp.php:55
-#: ../templates/openvpn.php:47 ../templates/hostapd.php:55
-#: ../templates/adblock/logging.php:3 ../templates/dhcp/logging.php:3
-#: ../templates/adblock.php:46 ../templates/hostapd/logging.php:3
+#: ../templates/openvpn.php:47 ../templates/adblock.php:46
+#: ../templates/hostapd.php:56 ../templates/dhcp.php:55
+#: ../templates/openvpn/logging.php:3 ../templates/wireguard.php:49
+#: ../templates/dhcp/logging.php:3 ../templates/hostapd/logging.php:3
+#: ../templates/adblock/logging.php:3 ../templates/wg/logging.php:5
 msgid "Logging"
 msgstr "Registrazione"
 
-#: ../templates/wireguard.php:66
-msgid "Information provided by wireguard"
-msgstr "Informazioni fornite da wireguard"
+#: ../templates/openvpn.php:63
+msgid "Information provided by openvpn"
+msgstr "Informazioni fornite da openvpn"
 
-#: ../templates/wireguard.php:76
-msgid "Delete WireGuard configuration"
-msgstr "Cancellare la configurazione di WireGuard"
+#: ../templates/openvpn.php:73
+msgid "Delete OpenVPN client"
+msgstr "Eliminare il client OpenVPN"
 
-#: ../templates/wireguard.php:79
-msgid "Delete this configuration? This cannot be undone."
-msgstr "Cancellare questa configurazione? Non è possibile annullarla."
+#: ../templates/openvpn.php:76
+msgid "Delete client configuration? This cannot be undone."
+msgstr "Cancellare la configurazione del client? Non è possibile annullarla."
 
-#: ../templates/wireguard.php:94
-msgid "Activate WireGuard configuration"
-msgstr "Attivare la configurazione di WireGuard"
+#: ../templates/openvpn.php:91
+msgid "Activate OpenVPN client"
+msgstr "Attivare il client OpenVPN"
 
-#: ../templates/wireguard.php:97
-msgid "Activate this configuration? This will restart the wg-quick service."
-msgstr "Attivare questa configurazione? Questo riavvia il servizio wg-quick."
+#: ../templates/openvpn.php:94
+msgid "Activate client configuration? This will restart the openvpn-client service."
+msgstr "Attivare la configurazione del client? Questo riavvia il servizio openvpn-client."
 
-#: ../templates/wireguard.php:101 ../templates/openvpn.php:98
+#: ../templates/openvpn.php:98 ../templates/wireguard.php:101
 msgid "Activate"
 msgstr "Attivare"
 
-#: ../templates/wifi_stations/network.php:41 ../templates/wifi_stations.php:73
-#: ../templates/networking/general.php:34
+#: ../templates/adblock.php:20
+msgid "Restart Ad Blocking"
+msgstr "Riavviare il blocco degli annunci"
+
+#: ../templates/adblock.php:24
+msgid "Start Ad Blocking"
+msgstr "Avviare il blocco degli annunci"
+
+#: ../templates/adblock.php:44 ../templates/adblock/general.php:5
+msgid "Blocklist settings"
+msgstr "Impostazioni della lista di blocco"
+
+#: ../templates/adblock.php:45 ../templates/adblock/custom.php:3
+msgid "Custom blocklist"
+msgstr "Elenco di blocco personalizzato"
+
+#: ../templates/adblock.php:63
+msgid "Information provided by adblock"
+msgstr "Informazioni fornite da adblock"
+
+#: ../templates/wifi_stations.php:3
+msgid "No Wifi stations found"
+msgstr "Nessuna stazione Wifi trovata"
+
+#: ../templates/wifi_stations.php:4
+msgid "Click 'Rescan' to search for nearby Wifi stations."
+msgstr "Fare clic su \"Rescan\" per cercare le stazioni Wifi nelle vicinanze."
+
+#: ../templates/wifi_stations.php:6
+msgid "Click 'Reinitialize' to force reinitialize <code>wpa_supplicant</code>."
+msgstr "Fare clic su \"Reinizializza\" per reinizializzare forzatamente <code>wpa_supplicant</code>."
+
+#: ../templates/wifi_stations.php:10
+msgid "Reinitialize"
+msgstr "Reinizializzare"
+
+#: ../templates/wifi_stations.php:18 ../templates/wifi_stations.php:82
+#: ../templates/configure_client.php:12
+msgid "Connected"
+msgstr "Collegato"
+
+#: ../templates/wifi_stations.php:29
+msgid "Known"
+msgstr "Conosciuto"
+
+#: ../templates/wifi_stations.php:40
+msgid "Nearby"
+msgstr "Nelle vicinanze"
+
+#: ../templates/wifi_stations.php:51
+msgid "Other NetworkManager connections"
+msgstr ""
+
+#: ../templates/wifi_stations.php:52
+msgid "These connections were not created in RaspAP. RaspAP can connect to them, but does not change or delete them."
+msgstr ""
+
+#: ../templates/wifi_stations.php:57 ../templates/dashboard.php:57
+#: ../templates/dashboard.php:63 ../templates/hostapd/basic.php:11
+msgid "SSID"
+msgstr "SSID"
+
+#: ../templates/wifi_stations.php:58
+msgid "Connect automatically"
+msgstr ""
+
+#: ../templates/wifi_stations.php:59
+msgid "Priority"
+msgstr ""
+
+#: ../templates/wifi_stations.php:69
+msgid "Same network as a RaspAP network"
+msgstr ""
+
+#: ../templates/wifi_stations.php:73 ../templates/networking/general.php:34
 #: ../templates/networking/general.php:52
+#: ../templates/wifi_stations/network.php:41
 msgid "Access point"
 msgstr ""
 
-#: ../templates/wifi_stations/network.php:57
-msgid "Not configured"
-msgstr "Non configurato"
+#: ../templates/wifi_stations.php:78 ../templates/dhcp/summary.php:55
+#: ../templates/dhcp/summary.php:61
+msgid "Yes"
+msgstr "Sì"
 
-#: ../templates/wifi_stations/network.php:61 ../templates/hostapd/basic.php:30
-msgid "Channel"
-msgstr "Canale"
+#: ../templates/wifi_stations.php:78
+msgid "No"
+msgstr ""
 
-#: ../templates/wifi_stations/network.php:70
-msgid "RSSI"
-msgstr "RSSI"
-
-#: ../templates/wifi_stations/network.php:88 ../templates/hostapd.php:53
-msgid "Security"
-msgstr "Sicurezza"
-
-#: ../templates/wifi_stations/network.php:92
-msgid "Passphrase"
-msgstr "Passphrase"
-
-#: ../templates/wifi_stations/network.php:105
-#: ../templates/networking/devices.php:55
-msgid "Update"
-msgstr "Aggiornamento"
-
-#: ../templates/wifi_stations/network.php:107
-msgid "Disconnect"
-msgstr "Disconnessione"
-
-#: ../templates/wifi_stations/network.php:109 ../templates/wifi_stations.php:84
-#: ../templates/wifi_stations.php:86
+#: ../templates/wifi_stations.php:84 ../templates/wifi_stations.php:86
+#: ../templates/wifi_stations/network.php:109
 msgid "Connect"
 msgstr "Collegare"
 
-#: ../templates/wifi_stations/network.php:112
-msgid "Add"
-msgstr "Aggiungi"
+#: ../templates/provider/status.php:3
+#, php-format
+msgid "%s status"
+msgstr "%s stato"
 
-#: ../templates/wg/configs.php:6
-msgid "Currently available WireGuard file configurations are displayed below."
-msgstr "Le configurazioni di file WireGuard attualmente disponibili sono visualizzate di seguito."
+#: ../templates/provider/status.php:5
+#, php-format
+msgid "Installed Linux CLI: <code>%s</code>"
+msgstr "Installato Linux CLI: <code>%s</code>"
 
-#: ../templates/wg/configs.php:7
-msgid "Activating a configuration will restart the <code>wg-quick</code> service."
-msgstr "L'attivazione di una configurazione riavvia il servizio <code>wg-quick</code>."
+#: ../templates/provider/status.php:6
+#, php-format
+msgid "Current <code>%s</code> connection status is displayed below."
+msgstr "Lo stato attuale <code>%s</code> Lo stato attuale della connessione è visualizzato di seguito."
 
-#: ../templates/wg/peers.php:10
-msgid "Enable peer"
-msgstr "Abilita il peer"
+#: ../templates/provider/general.php:2
+#, php-format
+msgid "%s settings"
+msgstr "%s impostazioni"
 
-#: ../templates/wg/peers.php:13
-msgid "Enable this option to encrypt traffic by creating a tunnel between RaspAP and this peer."
-msgstr "Attivare questa opzione per criptare il traffico creando un tunnel tra RaspAP e questo peer."
-
-#: ../templates/wg/peers.php:14
-msgid "This option adds <code>client.conf</code> to the WireGuard configuration."
-msgstr "Questa opzione aggiunge <code>client.conf</code> alla configurazione di WireGuard."
-
-#: ../templates/wg/peers.php:20
-msgid "Peer public key"
-msgstr "Chiave pubblica del peer"
-
-#: ../templates/wg/peers.php:31 ../templates/wg/general.php:125
-msgid "Local Port"
-msgstr "Porto locale"
-
-#: ../templates/wg/peers.php:38 ../templates/wg/general.php:129
-#: ../templates/dhcp/clients.php:20 ../templates/dhcp/settings.php:39
-#: ../templates/dashboard.php:54 ../templates/dashboard.php:60
-#: ../templates/networking/general.php:13
-msgid "IP Address"
-msgstr "Indirizzo IP"
-
-#: ../templates/wg/peers.php:45
-msgid "Endpoint address"
-msgstr "Indirizzo del punto finale"
-
-#: ../templates/wg/peers.php:52
-msgid "Allowed IPs"
-msgstr "IP consentiti"
-
-#: ../templates/wg/peers.php:59
-msgid "Persistent keepalive"
-msgstr "Keepalive persistente"
-
-#: ../templates/wg/peers.php:70
-msgid "Scan this QR code with your client to connect to this tunnel"
-msgstr "Scansionare questo codice QR con il proprio client per connettersi a questo tunnel"
-
-#: ../templates/wg/peers.php:71
-msgid "or download the <code>client.conf</code> file to your device."
-msgstr "o scaricare il file <code>client.conf</code> sul dispositivo."
-
-#: ../templates/wg/logging.php:6
-msgid "Enable this option to display an updated <code>wg-quick</code> debug log."
-msgstr "Attivare questa opzione per visualizzare un registro di debug aggiornato di <code>wg-quick</code>."
-
-#: ../templates/wg/logging.php:9 ../templates/hostapd/logging.php:9
-msgid "Logfile output"
-msgstr "Output del file di registro"
-
-#: ../templates/wg/general.php:5
-msgid "Tunnel settings"
-msgstr "Impostazioni del tunnel"
-
-#: ../templates/wg/general.php:8 ../templates/openvpn/general.php:8
-#: ../templates/provider/general.php:9
+#: ../templates/provider/general.php:9 ../templates/openvpn/general.php:8
+#: ../templates/wg/general.php:8
 msgid "IPv4 Address"
 msgstr "Indirizzo IPv4"
 
-#: ../templates/wg/general.php:12
-msgid "Configuration Method"
-msgstr "Metodo di configurazione"
+#: ../templates/provider/general.php:24
+msgid "Account details"
+msgstr "Dettagli del conto"
 
-#: ../templates/wg/general.php:15
-msgid "Upload file"
-msgstr "Caricare il file"
+#: ../templates/provider/general.php:28
+msgid "My account"
+msgstr "Il mio account"
 
-#: ../templates/wg/general.php:19
-msgid "Create manually"
-msgstr "Creare manualmente"
+#: ../templates/provider/general.php:36
+msgid "Server location"
+msgstr "Posizione del server"
 
-#: ../templates/wg/general.php:27
-msgid "Upload a WireGuard config"
-msgstr "Caricare una configurazione WireGuard"
+#: ../templates/provider/general.php:38
+msgid "Choosing <strong>Save settings</strong> will connect to the selected country."
+msgstr "Scegliendo <strong>Salva impostazioni</strong> ci si connette al Paese selezionato."
 
-#: ../templates/wg/general.php:29
-msgid "This option uploads and installs an existing WireGuard <code>.conf</code> file on this device."
-msgstr "Questa opzione carica e installa un file <code>.conf</code> WireGuard esistente sul dispositivo."
+#: ../templates/provider/general.php:41
+#, php-format
+msgid "Choosing <strong>Connect %s</strong> will connect to a recommended server."
+msgstr "Scegliendo <strong>Connect %s</strong> ci si connette a un server consigliato."
 
-#: ../templates/wg/general.php:38
-msgid "Apply iptables rules to the selected interface"
-msgstr "Applicare le regole iptables all'interfaccia selezionata"
+#: ../templates/provider/general.php:43
+msgid "Country"
+msgstr "Paese"
 
-#: ../templates/wg/general.php:39
-msgid "Recommended if you wish to forward network traffic from the wg0 interface to clients connected on a desired interface. The active AP interface is the default."
-msgstr "Consigliato se si desidera inoltrare il traffico di rete dall'interfaccia wg0 ai client connessi su un'interfaccia desiderata. L'interfaccia AP attiva è quella predefinita."
+#: ../templates/restapi/status.php:3
+msgid "RestAPI status"
+msgstr "Stato di RestAPI"
 
-#: ../templates/wg/general.php:41
-msgid "This option adds <strong>iptables</strong> <code>Postup</code> and <code>PostDown</code> rules for the interface selected below."
-msgstr "Questa opzione aggiunge regole <strong>iptables</strong> <code>Postup</code> e <code>PostDown</code> per l'interfaccia selezionata di seguito."
+#: ../templates/restapi/status.php:4
+msgid "Current <code>restapi.service</code> status is displayed below."
+msgstr "Lo stato attuale di <code>restapi.service</code> è visualizzato di seguito."
 
-#: ../templates/wg/general.php:50
-msgid "Enable kill switch"
-msgstr "Abilitazione del kill switch"
+#: ../templates/restapi/general.php:12
+msgid "API Key"
+msgstr "Chiave API"
 
-#: ../templates/wg/general.php:51
-msgid "Recommended if you wish to prevent the flow of unencrypted packets through non-WireGuard interfaces."
-msgstr "Consigliato se si desidera impedire il flusso di pacchetti non criptati attraverso interfacce non WireGuard."
-
-#: ../templates/wg/general.php:53
-msgid "This option adds <strong>iptables</strong> <code>PostUp</code> and <code>PreDown</code> rules for the configured interface."
-msgstr "Questa opzione aggiunge regole <strong>iptables</strong> <code>PostUp</code> e <code>PreDown</code> per l'interfaccia configurata."
-
-#: ../templates/wg/general.php:59
-msgid "Allow NTP outside the tunnel"
-msgstr ""
-
-#: ../templates/wg/general.php:60
-msgid "Lets the device set its clock while the tunnel is down. A WireGuard handshake fails when the clock is behind."
-msgstr ""
-
-#: ../templates/wg/general.php:65
-msgid "Allow DNS to the uplink DNS servers outside the tunnel"
-msgstr ""
-
-#: ../templates/wg/general.php:66
-msgid "Lets the device resolve names (for example NTP servers) while the tunnel is down. The DNS requests of this device go outside the tunnel. AP clients are not affected."
-msgstr ""
-
-#: ../templates/wg/general.php:71
-msgid "Allow captive portal login"
-msgstr ""
-
-#: ../templates/wg/general.php:72
-msgid "When the uplink network needs a login (for example in a hotel), AP clients can open the login page while the tunnel is down. The dashboard shows a button that allows the login for 5 minutes. During this time, the HTTP and DNS requests of AP clients go outside the tunnel. HTTPS stays blocked, so a login page that uses only HTTPS does not work."
-msgstr ""
-
-#: ../templates/wg/general.php:77
-msgid "Allow the login automatically"
-msgstr ""
-
-#: ../templates/wg/general.php:78
-msgid "Allows the login without a click when the device finds a captive portal, until the tunnel works again. A network that blocks the tunnel and shows a false login page can then see the HTTP and DNS requests of AP clients."
-msgstr ""
-
-#: ../templates/wg/general.php:85 ../templates/openvpn/general.php:64
-msgid "Configuration File"
-msgstr "File di configurazione"
-
-#: ../templates/wg/general.php:88
-msgid "Select WireGuard configuration file (.conf)"
-msgstr "Selezionare il file di configurazione di WireGuard (.conf)"
-
-#: ../templates/wg/general.php:98
-msgid "Create a local WireGuard config"
-msgstr "Creare una configurazione WireGuard locale"
-
-#: ../templates/wg/general.php:102
-msgid "Enable server"
-msgstr "Abilitazione del server"
-
-#: ../templates/wg/general.php:106
-msgid "Enable this option to secure network traffic by creating an encrypted tunnel between RaspAP and configured peers."
-msgstr "Attivare questa opzione per proteggere il traffico di rete creando un tunnel crittografato tra RaspAP e i peer configurati."
-
-#: ../templates/wg/general.php:107
-msgid "This setting generates a new WireGuard <code>.conf</code> file on this device."
-msgstr "Questa impostazione genera un nuovo file <code>.conf</code> di WireGuard su questo dispositivo."
-
-#: ../templates/wg/general.php:114
-msgid "Local public key"
-msgstr "Chiave pubblica locale"
-
-#: ../templates/openvpn/configs.php:6
-msgid "Currently available OpenVPN client configurations are displayed below."
-msgstr "Le configurazioni dei client OpenVPN attualmente disponibili sono visualizzate di seguito."
-
-#: ../templates/openvpn/configs.php:7
-msgid "Activating a configuration will restart the <code>openvpn-client</code> service."
-msgstr "L'attivazione di una configurazione riavvia il servizio <code>openvpn-client</code>."
-
-#: ../templates/openvpn/logging.php:4
-msgid "Enable this option to log <code>openvpn</code> activity."
-msgstr "Attivare questa opzione per registrare l'attività di <code>openvpn</code>."
-
-#: ../templates/openvpn/logging.php:8
-msgid "Enable logging"
-msgstr "Abilita la registrazione"
-
-#: ../templates/openvpn/logging.php:9 ../templates/dhcp/logging.php:13
-#: ../templates/hostapd/logging.php:10
-msgid "Clear log"
-msgstr "Cancella registro"
-
-#: ../templates/openvpn/general.php:13
-msgid "Authentification Method"
-msgstr "Metodo di autenticazione"
-
-#: ../templates/openvpn/general.php:16
-msgid "Username and password"
-msgstr "Nome utente e password"
-
-#: ../templates/openvpn/general.php:20
-msgid "Certificates"
-msgstr "Certificati"
-
-#: ../templates/openvpn/general.php:26
-msgid "Enter username and password"
-msgstr "Inserire nome utente e password"
-
-#: ../templates/openvpn/general.php:30 ../templates/login.php:51
-#: ../templates/admin/login.php:12 ../templates/admin/general.php:15
-#: ../templates/networking/mobile.php:17
-msgid "Username"
-msgstr "Nome utente"
-
-#: ../templates/openvpn/general.php:34 ../templates/login.php:54
-#: ../templates/admin/login.php:21 ../templates/networking/mobile.php:21
-#: ../app/lib/signprint.php:65
-msgid "Password"
-msgstr "Password"
-
-#: ../templates/openvpn/general.php:42
-msgid "Certificates in the configuration file"
-msgstr "Certificati nel file di configurazione"
-
-#: ../templates/openvpn/general.php:44
-msgid "RaspAP supports certificates by including them in the configuration file."
-msgstr "RaspAP supporta i certificati includendoli nel file di configurazione."
-
-#: ../templates/openvpn/general.php:47
-msgid "Signing certification authority (CA) certificate (e.g. <code>ca.crt</code>): enclosed in <code>&lt;ca> ... &lt;/ca></code> tags."
-msgstr "Certificato dell'autorità di certificazione (CA) firmante (ad esempio <code>ca.crt</code>): racchiuso in <code>&lt;ca> ... &lt;/ca></code>."
-
-#: ../templates/openvpn/general.php:48
-msgid "Client certificate (public key) (e.g. <code>client.crt</code>): enclosed in <code>&lt;cert> ... &lt;/cert></code> tags."
-msgstr "Certificato del client (chiave pubblica) (ad esempio <code>client.crt</code>): racchiuso in <code>&lt;cert> ... &lt;/cert></code>."
-
-#: ../templates/openvpn/general.php:49
-msgid "Private key of the client certificate (e.g. <code>client.key</code>): enclosed in <code>&lt;key> ... &lt;/key></code> tags."
-msgstr "Chiave privata del certificato del client (ad esempio <code>client.key</code>): racchiusa in <code>&lt;key> ... &lt;/chiave></code>."
-
-#: ../templates/openvpn/general.php:54
-msgid "Private key password"
-msgstr ""
-
-#: ../templates/openvpn/general.php:56
-msgid "Optional. Required only if the private key in the configuration file is encrypted."
-msgstr ""
-
-#: ../templates/openvpn/general.php:67
-msgid "Select OpenVPN configuration file (.ovpn)"
-msgstr "Selezionare il file di configurazione OpenVPN (.ovpn)"
-
-#: ../templates/dhcp.php:21
-msgid "Stop dnsmasq"
-msgstr "Arresto di dnsmasq"
-
-#: ../templates/dhcp.php:24
-msgid "Restart dnsmasq"
-msgstr "Riavviare dnsmasq"
-
-#: ../templates/dhcp.php:28
-msgid "Start dnsmasq"
-msgstr "Avviare dnsmasq"
-
-#: ../templates/dhcp.php:50 ../templates/networking.php:20
-#: ../templates/dhcp/summary.php:2
-msgid "Summary"
-msgstr "Sintesi"
-
-#: ../templates/dhcp.php:51
-msgid "Server settings"
-msgstr "Impostazioni del server"
-
-#: ../templates/dhcp.php:53
-msgid "Static Leases"
-msgstr "Locazione statica"
-
-#: ../templates/dhcp.php:54 ../templates/dhcp/clients.php:2
-msgid "Client list"
-msgstr "Elenco clienti"
-
-#: ../templates/dhcp.php:72
-msgid "Information provided by Dnsmasq"
-msgstr "Informazioni fornite da Dnsmasq"
+#: ../templates/restapi/general.php:17
+msgid "Please provide a valid API key."
+msgstr "Fornire una chiave API valida."
 
 #: ../templates/login.php:14
 msgid "Set a new password"
@@ -1870,7 +1838,13 @@ msgstr "Ripetere la nuova password"
 
 #: ../templates/login.php:41
 msgid "Save password"
-msgstr ""
+msgstr "Salva password"
+
+#: ../templates/login.php:51 ../templates/openvpn/general.php:30
+#: ../templates/admin/login.php:12 ../templates/admin/general.php:15
+#: ../templates/networking/mobile.php:17
+msgid "Username"
+msgstr "Nome utente"
 
 #: ../templates/login.php:62
 msgid "Forgot password"
@@ -1879,166 +1853,6 @@ msgstr "Password dimenticata"
 #: ../templates/login.php:64
 msgid "Scan for Login Help"
 msgstr "Cerca assistenza per l'accesso"
-
-#: ../templates/networking.php:22
-msgid "Devices"
-msgstr "Dispositivi"
-
-#: ../templates/networking.php:23
-msgid "Mobile Data"
-msgstr "Dati mobili"
-
-#: ../templates/networking.php:24
-msgid "WLAN Routing"
-msgstr "Instradamento WLAN"
-
-#: ../templates/networking.php:25
-msgid "Diagnostics"
-msgstr "Diagnostica"
-
-#: ../templates/networking.php:41
-msgid "Information provided by /sys/class/net"
-msgstr "Informazioni fornite da /sys/class/net"
-
-#: ../templates/openvpn.php:21
-msgid "Start OpenVPN"
-msgstr "Avviare OpenVPN"
-
-#: ../templates/openvpn.php:25
-msgid "Stop OpenVPN"
-msgstr "Interrompere OpenVPN"
-
-#: ../templates/openvpn.php:63
-msgid "Information provided by openvpn"
-msgstr "Informazioni fornite da openvpn"
-
-#: ../templates/openvpn.php:73
-msgid "Delete OpenVPN client"
-msgstr "Eliminare il client OpenVPN"
-
-#: ../templates/openvpn.php:76
-msgid "Delete client configuration? This cannot be undone."
-msgstr "Cancellare la configurazione del client? Non è possibile annullarla."
-
-#: ../templates/openvpn.php:91
-msgid "Activate OpenVPN client"
-msgstr "Attivare il client OpenVPN"
-
-#: ../templates/openvpn.php:94
-msgid "Activate client configuration? This will restart the openvpn-client service."
-msgstr "Attivare la configurazione del client? Questo riavvia il servizio openvpn-client."
-
-#: ../templates/about.php:22
-msgid "Sponsors"
-msgstr ""
-
-#: ../templates/about.php:23
-msgid "Contributing"
-msgstr "Contribuente"
-
-#: ../templates/about.php:48 ../templates/about/general.php:11
-msgid "Check for update"
-msgstr "Verifica dell'aggiornamento"
-
-#: ../templates/about.php:51
-msgid "New release check in progress..."
-msgstr "Controllo della nuova release in corso..."
-
-#: ../templates/about.php:54
-msgid "A new release is available: Version"
-msgstr "È disponibile una nuova versione: Versione"
-
-#: ../templates/about.php:55
-msgid "Installed version is the latest release."
-msgstr "La versione installata è l'ultima versione."
-
-#: ../templates/about.php:56
-msgid "Install this update now?"
-msgstr "Installare subito l'aggiornamento?"
-
-#: ../templates/about.php:57
-msgid "Unable to check for updates. Verify your internet connection and try again."
-msgstr ""
-
-#: ../templates/about.php:58 ../templates/about.php:59
-#: ../templates/about.php:86 ../templates/system.php:271
-msgid "OK"
-msgstr "OK"
-
-#: ../templates/about.php:71
-msgid "Update in progress"
-msgstr "Aggiornamento in corso"
-
-#: ../templates/about.php:74
-msgid "Application is being updated..."
-msgstr "L'applicazione è in fase di aggiornamento..."
-
-#: ../templates/about.php:75
-msgid "Configuring update"
-msgstr "Configurazione dell'aggiornamento"
-
-#: ../templates/about.php:76
-msgid "Updating sources"
-msgstr "Aggiornamento delle fonti"
-
-#: ../templates/about.php:77
-msgid "Installing package updates"
-msgstr "Installazione degli aggiornamenti dei pacchetti"
-
-#: ../templates/about.php:78
-msgid "Downloading latest files"
-msgstr "Scaricare i file più recenti"
-
-#: ../templates/about.php:79
-msgid "Installing application"
-msgstr "Installazione dell'applicazione"
-
-#: ../templates/about.php:80
-msgid "Update complete"
-msgstr "Aggiornamento completo"
-
-#: ../templates/about.php:82
-msgid "An error occurred. Check the log at <code>/tmp/raspap_install.log</code>"
-msgstr "Si è verificato un errore. Controllare il registro in <code>/tmp/raspap_install.log</code>"
-
-#: ../templates/about.php:83
-msgid "Success. Refresh this page to confirm the new version."
-msgstr "Successo. Aggiornare la pagina per confermare la nuova versione."
-
-#: ../templates/hostapd.php:22
-msgid "Start hotspot"
-msgstr "Avviare l'hotspot"
-
-#: ../templates/hostapd.php:22
-msgid "Starting hotspot"
-msgstr "Avvio dell'hotspot"
-
-#: ../templates/hostapd.php:26
-msgid "Stop hotspot"
-msgstr "Interrompere l'hotspot"
-
-#: ../templates/hostapd.php:29
-msgid "Restart hotspot"
-msgstr "Riavviare l'hotspot"
-
-#: ../templates/hostapd.php:29
-msgid "Restarting hotspot"
-msgstr "Riavvio dell'hotspot"
-
-#: ../templates/hostapd.php:73
-msgid "Information provided by hostapd"
-msgstr "Informazioni fornite da hostapd"
-
-#: ../templates/hostapd.php:87
-msgid "Executing RaspAP service start"
-msgstr "Esecuzione dell'avvio del servizio RaspAP"
-
-#: ../templates/hostapd.php:93 ../templates/system.php:56
-#: ../templates/system.php:74 ../templates/system.php:109
-#: ../templates/system.php:127 ../templates/system.php:159
-#: ../templates/configure_client.php:75
-msgid "Close"
-msgstr "Chiudere"
 
 #: ../templates/admin.php:7
 msgid "Authentication"
@@ -2084,6 +1898,144 @@ msgstr "Questa azione salverà le credenziali dell'utente limitato e disconnette
 msgid "Save and logout"
 msgstr "Salvataggio e logout"
 
+#: ../templates/provider.php:5
+#, php-format
+msgid "Connect %s"
+msgstr "Collegare %s"
+
+#: ../templates/provider.php:7
+#, php-format
+msgid "Disconnect %s"
+msgstr "Scollegare %s"
+
+#: ../templates/provider.php:51
+#, php-format
+msgid "Information provided by %s"
+msgstr "Informazioni fornite da %s"
+
+#: ../templates/dashboard.php:24
+msgid "Ethernet"
+msgstr "Ethernet"
+
+#: ../templates/dashboard.php:28 ../templates/dashboard.php:29
+msgid "WiFi Client"
+msgstr "Client WiFi"
+
+#: ../templates/dashboard.php:28
+msgid "Repeater"
+msgstr "Ripetitore"
+
+#: ../templates/dashboard.php:32 ../templates/dashboard.php:33
+msgid "Tethering"
+msgstr "Tethering"
+
+#: ../templates/dashboard.php:36 ../templates/dashboard.php:37
+msgid "Cellular"
+msgstr "Cellulare"
+
+#: ../templates/dashboard.php:48
+msgid "Public"
+msgstr "Pubblico"
+
+#: ../templates/dashboard.php:49
+msgid "Local"
+msgstr "Locale"
+
+#: ../templates/dashboard.php:54 ../templates/dashboard.php:60
+#: ../templates/dhcp/settings.php:39 ../templates/dhcp/clients.php:20
+#: ../templates/networking/general.php:13 ../templates/wg/peers.php:56
+#: ../templates/wg/general.php:127
+msgid "IP Address"
+msgstr "Indirizzo IP"
+
+#: ../templates/dashboard.php:55 ../templates/dashboard.php:61
+msgid "Netmask"
+msgstr "Netmask"
+
+#: ../templates/dashboard.php:56 ../templates/dashboard.php:62
+#: ../templates/dhcp/clients.php:19
+msgid "MAC Address"
+msgstr "Indirizzo MAC"
+
+#: ../templates/dashboard.php:75
+msgid "AP"
+msgstr "AP"
+
+#: ../templates/dashboard.php:83
+msgid "Bridged"
+msgstr "A ponte"
+
+#: ../templates/dashboard.php:91
+msgid "Adblock"
+msgstr "Adblock"
+
+#: ../templates/dashboard.php:108
+msgid "Firewall"
+msgstr "Firewall"
+
+#: ../templates/dashboard.php:114
+msgid "5G"
+msgstr "5G"
+
+#: ../templates/dashboard.php:115
+msgid "2.4G"
+msgstr "2.4G"
+
+#: ../templates/dashboard.php:164 ../templates/system.php:40
+msgid "Information provided by raspap.sysinfo"
+msgstr "Informazioni fornite da raspap.sysinfo"
+
+#: ../templates/hostapd.php:22
+msgid "Start hotspot"
+msgstr "Avviare l'hotspot"
+
+#: ../templates/hostapd.php:22
+msgid "Starting hotspot"
+msgstr "Avvio dell'hotspot"
+
+#: ../templates/hostapd.php:26
+msgid "Stop hotspot"
+msgstr "Interrompere l'hotspot"
+
+#: ../templates/hostapd.php:29
+msgid "Restart hotspot"
+msgstr "Riavviare l'hotspot"
+
+#: ../templates/hostapd.php:29
+msgid "Restarting hotspot"
+msgstr "Riavvio dell'hotspot"
+
+#: ../templates/hostapd.php:53 ../templates/wifi_stations/network.php:88
+msgid "Security"
+msgstr "Sicurezza"
+
+#: ../templates/hostapd.php:55 ../templates/hostapd/schedule.php:3
+msgid "Schedule"
+msgstr "Pianificazione"
+
+#: ../templates/hostapd.php:75
+msgid "Information provided by hostapd"
+msgstr "Informazioni fornite da hostapd"
+
+#: ../templates/hostapd.php:89
+msgid "Executing RaspAP service start"
+msgstr "Esecuzione dell'avvio del servizio RaspAP"
+
+#: ../templates/hostapd.php:95 ../templates/system.php:56
+#: ../templates/system.php:74 ../templates/system.php:109
+#: ../templates/system.php:127 ../templates/system.php:159
+#: ../templates/configure_client.php:75
+msgid "Close"
+msgstr "Chiudere"
+
+#: ../templates/exception.php:6 ../templates/exception.php:17
+msgid "RaspAP Exception"
+msgstr "Eccezione RaspAP"
+
+#: ../templates/exception.php:20
+msgid "An exception occurred"
+msgstr "Si è verificata un'eccezione"
+
 #: ../templates/system.php:18
 msgid "Language"
 msgstr "Lingua"
@@ -2099,10 +2051,6 @@ msgstr "Strumenti"
 #: ../templates/system.php:23 ../templates/system/plugins.php:3
 msgid "Plugins"
 msgstr "Plugin"
-
-#: ../templates/system.php:40 ../templates/dashboard.php:164
-msgid "Information provided by raspap.sysinfo"
-msgstr "Informazioni fornite da raspap.sysinfo"
 
 #: ../templates/system.php:50
 msgid "System reset"
@@ -2224,226 +2172,347 @@ msgstr "Sudoriparatori"
 msgid "Non-privileged users"
 msgstr "Utenti non privilegiati"
 
-#: ../templates/system.php:265
+#: ../templates/system.php:254
+msgid "Uninstall"
+msgstr "Disinstalla"
+
+#: ../templates/system.php:268
 msgid "Installing plugin"
 msgstr "Installazione del plugin"
 
-#: ../templates/system.php:268
+#: ../templates/system.php:271
 msgid "Plugin install completed."
 msgstr "Installazione del plugin completata."
 
-#: ../templates/system.php:268
+#: ../templates/system.php:271
 msgid "Plugin installation in progress..."
 msgstr "Installazione del plugin in corso..."
 
-#: ../templates/configure_client.php:12 ../templates/wifi_stations.php:18
-#: ../templates/wifi_stations.php:82
-msgid "Connected"
-msgstr "Collegato"
+#: ../templates/system.php:274 ../templates/system.php:297
+#: ../templates/about.php:58 ../templates/about.php:59
+#: ../templates/about.php:86
+msgid "OK"
+msgstr "OK"
 
-#: ../templates/configure_client.php:12
-msgid "Disconnected"
-msgstr "Disconnesso"
+#: ../templates/system.php:285
+msgid "Uninstall plugin"
+msgstr "Disinstalla plugin"
 
-#: ../templates/configure_client.php:24
-msgid "Rescan"
-msgstr "Rescan"
-
-#: ../templates/configure_client.php:31 ../templates/dhcp/summary.php:18
-#: ../templates/dhcp/settings.php:5 ../templates/networking/devices.php:17
-#: ../templates/networking/general.php:12 ../templates/hostapd/basic.php:5
-msgid "Interface"
-msgstr "Interfaccia"
-
-#: ../templates/configure_client.php:34
-msgid "Set"
-msgstr "Set"
-
-#: ../templates/configure_client.php:43
-msgid "Reconnect when the uplink stops working"
-msgstr ""
-
-#: ../templates/configure_client.php:44
-msgid "Checks the gateway of the WiFi client uplink every 30 seconds. When the gateway does not answer 3 times in a series, the client connects to the network again. At most one reconnect in 10 minutes."
-msgstr ""
-
-#: ../templates/configure_client.php:59
-msgid "<strong>Note:</strong> WEP access points appear as 'Open'. RaspAP does not currently support connecting to WEP"
-msgstr "<strong>Nota:</strong> i punti di accesso WEP appaiono come \"aperti\". RaspAP non supporta attualmente la connessione ai punti di accesso WEP."
-
-#: ../templates/configure_client.php:69
-msgid "Configuring WiFi Client"
-msgstr "Configurazione del client WiFi"
-
-#: ../templates/configure_client.php:72
-msgid "Configuring Wifi Client Interface..."
-msgstr "Configurazione dell'interfaccia client Wifi..."
-
-#: ../templates/about/general.php:8
-msgid "RaspAP"
-msgstr "RaspAP"
-
-#: ../templates/about/general.php:20
+#: ../templates/system.php:289
 #, php-format
-msgid "RaspAP is a co-creation of %1$s and %2$s with the contributions of our %3$s and %4$s. Learn more about joining the project as a %5$s, %6$s or %7$s."
+msgid "Uninstall the %s plugin?"
+msgstr "Disinstallare il plugin %s?"
+
+#: ../templates/system.php:290
+msgid "The plugin's services are stopped and disabled, and its files, JavaScript files and sudoers rules are removed. Packages, repository keys, users and configuration files that the plugin installed are kept."
+msgstr "I servizi del plugin vengono arrestati e disattivati, e i suoi file, i file JavaScript e le regole sudoers vengono rimossi. I pacchetti, le chiavi dei repository, gli utenti e i file di configurazione installati dal plugin vengono mantenuti."
+
+#: ../templates/system.php:292
+msgid "Plugin uninstall completed."
+msgstr "Disinstallazione del plugin completata."
+
+#: ../templates/system.php:292
+msgid "Plugin uninstall in progress..."
+msgstr "Disinstallazione del plugin in corso..."
+
+#: ../templates/system.php:296
+msgid "Uninstall now"
+msgstr "Disinstalla ora"
+
+#: ../templates/dhcp.php:21
+msgid "Stop dnsmasq"
+msgstr "Arresto di dnsmasq"
+
+#: ../templates/dhcp.php:24
+msgid "Restart dnsmasq"
+msgstr "Riavviare dnsmasq"
+
+#: ../templates/dhcp.php:28
+msgid "Start dnsmasq"
+msgstr "Avviare dnsmasq"
+
+#: ../templates/dhcp.php:50 ../templates/networking.php:20
+#: ../templates/dhcp/summary.php:2
+msgid "Summary"
+msgstr "Sintesi"
+
+#: ../templates/dhcp.php:51
+msgid "Server settings"
+msgstr "Impostazioni del server"
+
+#: ../templates/dhcp.php:53
+msgid "Static Leases"
+msgstr "Locazione statica"
+
+#: ../templates/dhcp.php:54 ../templates/dhcp/clients.php:2
+msgid "Client list"
+msgstr "Elenco clienti"
+
+#: ../templates/dhcp.php:72
+msgid "Information provided by Dnsmasq"
+msgstr "Informazioni fornite da Dnsmasq"
+
+#: ../templates/about.php:22
+msgid "Sponsors"
 msgstr ""
 
-#: ../templates/about/general.php:23
-msgid "developer community"
-msgstr "comunità di sviluppatori"
+#: ../templates/about.php:23
+msgid "Contributing"
+msgstr "Contribuente"
 
-#: ../templates/about/general.php:24
-msgid "language translators"
-msgstr "traduttori di lingua"
+#: ../templates/about.php:48 ../templates/about/general.php:11
+msgid "Check for update"
+msgstr "Verifica dell'aggiornamento"
 
-#: ../templates/about/general.php:25
-msgid "code contributor"
-msgstr "collaboratore di codice"
+#: ../templates/about.php:51
+msgid "New release check in progress..."
+msgstr "Controllo della nuova release in corso..."
 
-#: ../templates/about/general.php:26
-msgid "translator"
-msgstr "traduttore"
+#: ../templates/about.php:54
+msgid "A new release is available: Version"
+msgstr "È disponibile una nuova versione: Versione"
 
-#: ../templates/about/general.php:27
-msgid "financial sponsor"
-msgstr "sponsor finanziario"
+#: ../templates/about.php:55
+msgid "Installed version is the latest release."
+msgstr "La versione installata è l'ultima versione."
 
-#: ../templates/exception.php:6 ../templates/exception.php:17
-msgid "RaspAP Exception"
-msgstr "Eccezione RaspAP"
+#: ../templates/about.php:56
+msgid "Install this update now?"
+msgstr "Installare subito l'aggiornamento?"
 
-#: ../templates/exception.php:20
-msgid "An exception occurred"
-msgstr "Si è verificata un'eccezione"
-
-#: ../templates/adblock/custom.php:3 ../templates/adblock.php:45
-msgid "Custom blocklist"
-msgstr "Elenco di blocco personalizzato"
-
-#: ../templates/adblock/custom.php:10
-msgid "Enable custom blocklist"
-msgstr "Abilita la lista di blocco personalizzata"
-
-#: ../templates/adblock/custom.php:14
-msgid "Define custom hosts to be blocked by entering an IPv4 or IPv6 address followed by any whitespace (spaces or tabs) and the host name."
-msgstr "Definire gli host personalizzati da bloccare inserendo un indirizzo IPv4 o IPv6 seguito da eventuali spazi bianchi (spazi o tabulazioni) e dal nome dell'host."
-
-#: ../templates/adblock/custom.php:15
-msgid "<b>IPv4 example:</b> 0.0.0.0 badhost.com"
-msgstr "<b>Esempio IPv4:</b> 0.0.0.0 badhost.com"
-
-#: ../templates/adblock/custom.php:17
-msgid "This option adds an <code>addn-hosts</code> directive to the dnsmasq configuration."
-msgstr "Questa opzione aggiunge una direttiva <code>addn-hosts</code> alla configurazione di dnsmasq."
-
-#: ../templates/adblock/stats.php:3
-msgid "Statistics"
-msgstr "Statistiche"
-
-#: ../templates/adblock/general.php:5 ../templates/adblock.php:44
-msgid "Blocklist settings"
-msgstr "Impostazioni della lista di blocco"
-
-#: ../templates/adblock/general.php:10
-msgid "Enable blocklists"
-msgstr "Abilitare le liste di blocco"
-
-#: ../templates/adblock/general.php:13
-msgid "Enable this option if you want RaspAP to <b>block DNS requests for ads, tracking and other virtual garbage</b>. Blocklists are gathered from multiple, actively maintained sources and automatically updated, cleaned, optimized and moderated on a daily basis."
-msgstr "Attivare questa opzione se si desidera che RaspAP <b>blocchi le richieste DNS per annunci, tracciamento e altra spazzatura virtuale</b>. Le liste di blocco sono raccolte da più fonti, mantenute attivamente e aggiornate automaticamente, pulite, ottimizzate e moderate su base giornaliera."
-
-#: ../templates/adblock/general.php:15
-msgid "This option adds <code>conf-file</code> and <code>addn-hosts</code> to the dnsmasq configuration."
-msgstr "Questa opzione aggiunge <code>conf-file</code> e <code>addn-hosts</code> alla configurazione di dnsmasq."
-
-#: ../templates/adblock/general.php:22
-msgid "Hostnames blocklist last updated"
-msgstr "Lista di blocco dei nomi host aggiornata l'ultima volta"
-
-#: ../templates/adblock/general.php:24
-msgid "Domains blocklist last updated"
-msgstr "Ultimo aggiornamento della blocklist dei domini"
-
-#: ../templates/adblock/general.php:29
-msgid "Choose a blocklist provider"
-msgstr "Scegliere un fornitore di liste di blocco"
-
-#: ../templates/adblock/general.php:33
-msgid "Update now"
-msgstr "Aggiornare ora"
-
-#: ../templates/wifi_stations.php:3
-msgid "No Wifi stations found"
-msgstr "Nessuna stazione Wifi trovata"
-
-#: ../templates/wifi_stations.php:4
-msgid "Click 'Rescan' to search for nearby Wifi stations."
-msgstr "Fare clic su \"Rescan\" per cercare le stazioni Wifi nelle vicinanze."
-
-#: ../templates/wifi_stations.php:6
-msgid "Click 'Reinitialize' to force reinitialize <code>wpa_supplicant</code>."
-msgstr "Fare clic su \"Reinizializza\" per reinizializzare forzatamente <code>wpa_supplicant</code>."
-
-#: ../templates/wifi_stations.php:10
-msgid "Reinitialize"
-msgstr "Reinizializzare"
-
-#: ../templates/wifi_stations.php:29
-msgid "Known"
-msgstr "Conosciuto"
-
-#: ../templates/wifi_stations.php:40
-msgid "Nearby"
-msgstr "Nelle vicinanze"
-
-#: ../templates/wifi_stations.php:51
-msgid "Other NetworkManager connections"
+#: ../templates/about.php:57
+msgid "Unable to check for updates. Verify your internet connection and try again."
 msgstr ""
 
-#: ../templates/wifi_stations.php:52
-msgid "These connections were not created in RaspAP. RaspAP can connect to them, but does not change or delete them."
+#: ../templates/about.php:71
+msgid "Update in progress"
+msgstr "Aggiornamento in corso"
+
+#: ../templates/about.php:74
+msgid "Application is being updated..."
+msgstr "L'applicazione è in fase di aggiornamento..."
+
+#: ../templates/about.php:75
+msgid "Configuring update"
+msgstr "Configurazione dell'aggiornamento"
+
+#: ../templates/about.php:76
+msgid "Updating sources"
+msgstr "Aggiornamento delle fonti"
+
+#: ../templates/about.php:77
+msgid "Installing package updates"
+msgstr "Installazione degli aggiornamenti dei pacchetti"
+
+#: ../templates/about.php:78
+msgid "Downloading latest files"
+msgstr "Scaricare i file più recenti"
+
+#: ../templates/about.php:79
+msgid "Installing application"
+msgstr "Installazione dell'applicazione"
+
+#: ../templates/about.php:80
+msgid "Update complete"
+msgstr "Aggiornamento completo"
+
+#: ../templates/about.php:82
+msgid "An error occurred. Check the log at <code>/tmp/raspap_install.log</code>"
+msgstr "Si è verificato un errore. Controllare il registro in <code>/tmp/raspap_install.log</code>"
+
+#: ../templates/about.php:83
+msgid "Success. Refresh this page to confirm the new version."
+msgstr "Successo. Aggiornare la pagina per confermare la nuova versione."
+
+#: ../templates/networking.php:22
+msgid "Devices"
+msgstr "Dispositivi"
+
+#: ../templates/networking.php:23
+msgid "Mobile Data"
+msgstr "Dati mobili"
+
+#: ../templates/networking.php:24
+msgid "WLAN Routing"
+msgstr "Instradamento WLAN"
+
+#: ../templates/networking.php:25
+msgid "Diagnostics"
+msgstr "Diagnostica"
+
+#: ../templates/networking.php:41
+msgid "Information provided by /sys/class/net"
+msgstr "Informazioni fornite da /sys/class/net"
+
+#: ../templates/openvpn/logging.php:4
+msgid "Enable this option to log <code>openvpn</code> activity."
+msgstr "Attivare questa opzione per registrare l'attività di <code>openvpn</code>."
+
+#: ../templates/openvpn/logging.php:8
+msgid "Enable logging"
+msgstr "Abilita la registrazione"
+
+#: ../templates/openvpn/logging.php:9 ../templates/dhcp/logging.php:13
+#: ../templates/hostapd/logging.php:10
+msgid "Clear log"
+msgstr "Cancella registro"
+
+#: ../templates/openvpn/configs.php:6
+msgid "Currently available OpenVPN client configurations are displayed below."
+msgstr "Le configurazioni dei client OpenVPN attualmente disponibili sono visualizzate di seguito."
+
+#: ../templates/openvpn/configs.php:7
+msgid "Activating a configuration will restart the <code>openvpn-client</code> service."
+msgstr "L'attivazione di una configurazione riavvia il servizio <code>openvpn-client</code>."
+
+#: ../templates/openvpn/general.php:13
+msgid "Authentification Method"
+msgstr "Metodo di autenticazione"
+
+#: ../templates/openvpn/general.php:16
+msgid "Username and password"
+msgstr "Nome utente e password"
+
+#: ../templates/openvpn/general.php:20
+msgid "Certificates"
+msgstr "Certificati"
+
+#: ../templates/openvpn/general.php:26
+msgid "Enter username and password"
+msgstr "Inserire nome utente e password"
+
+#: ../templates/openvpn/general.php:42
+msgid "Certificates in the configuration file"
+msgstr "Certificati nel file di configurazione"
+
+#: ../templates/openvpn/general.php:44
+msgid "RaspAP supports certificates by including them in the configuration file."
+msgstr "RaspAP supporta i certificati includendoli nel file di configurazione."
+
+#: ../templates/openvpn/general.php:47
+msgid "Signing certification authority (CA) certificate (e.g. <code>ca.crt</code>): enclosed in <code>&lt;ca> ... &lt;/ca></code> tags."
+msgstr "Certificato dell'autorità di certificazione (CA) firmante (ad esempio <code>ca.crt</code>): racchiuso in <code>&lt;ca> ... &lt;/ca></code>."
+
+#: ../templates/openvpn/general.php:48
+msgid "Client certificate (public key) (e.g. <code>client.crt</code>): enclosed in <code>&lt;cert> ... &lt;/cert></code> tags."
+msgstr "Certificato del client (chiave pubblica) (ad esempio <code>client.crt</code>): racchiuso in <code>&lt;cert> ... &lt;/cert></code>."
+
+#: ../templates/openvpn/general.php:49
+msgid "Private key of the client certificate (e.g. <code>client.key</code>): enclosed in <code>&lt;key> ... &lt;/key></code> tags."
+msgstr "Chiave privata del certificato del client (ad esempio <code>client.key</code>): racchiusa in <code>&lt;key> ... &lt;/chiave></code>."
+
+#: ../templates/openvpn/general.php:54
+msgid "Private key password"
 msgstr ""
 
-#: ../templates/wifi_stations.php:57 ../templates/dashboard.php:57
-#: ../templates/dashboard.php:63 ../templates/hostapd/basic.php:11
-msgid "SSID"
-msgstr "SSID"
-
-#: ../templates/wifi_stations.php:58
-msgid "Connect automatically"
+#: ../templates/openvpn/general.php:56
+msgid "Optional. Required only if the private key in the configuration file is encrypted."
 msgstr ""
 
-#: ../templates/wifi_stations.php:59
-msgid "Priority"
-msgstr ""
+#: ../templates/openvpn/general.php:64 ../templates/wg/general.php:85
+msgid "Configuration File"
+msgstr "File di configurazione"
 
-#: ../templates/wifi_stations.php:69
-msgid "Same network as a RaspAP network"
-msgstr ""
+#: ../templates/openvpn/general.php:67
+msgid "Select OpenVPN configuration file (.ovpn)"
+msgstr "Selezionare il file di configurazione OpenVPN (.ovpn)"
 
-#: ../templates/wifi_stations.php:78 ../templates/dhcp/summary.php:55
-#: ../templates/dhcp/summary.php:61
-msgid "Yes"
-msgstr "Sì"
+#: ../templates/wireguard.php:21
+msgid "Stop WireGuard"
+msgstr "Arresto di WireGuard"
 
-#: ../templates/wifi_stations.php:78
-msgid "No"
-msgstr ""
+#: ../templates/wireguard.php:25
+msgid "Start WireGuard"
+msgstr "Avviare WireGuard"
 
-#: ../templates/provider.php:5
-#, php-format
-msgid "Connect %s"
-msgstr "Collegare %s"
+#: ../templates/wireguard.php:47 ../templates/wg/peers.php:5
+msgid "Peer"
+msgstr "Pari"
 
-#: ../templates/provider.php:7
-#, php-format
-msgid "Disconnect %s"
-msgstr "Scollegare %s"
+#: ../templates/wireguard.php:66
+msgid "Information provided by wireguard"
+msgstr "Informazioni fornite da wireguard"
 
-#: ../templates/provider.php:51
-#, php-format
-msgid "Information provided by %s"
-msgstr "Informazioni fornite da %s"
+#: ../templates/wireguard.php:76
+msgid "Delete WireGuard configuration"
+msgstr "Cancellare la configurazione di WireGuard"
+
+#: ../templates/wireguard.php:79
+msgid "Delete this configuration? This cannot be undone."
+msgstr "Cancellare questa configurazione? Non è possibile annullarla."
+
+#: ../templates/wireguard.php:94
+msgid "Activate WireGuard configuration"
+msgstr "Attivare la configurazione di WireGuard"
+
+#: ../templates/wireguard.php:97
+msgid "Activate this configuration? This will restart the wg-quick service."
+msgstr "Attivare questa configurazione? Questo riavvia il servizio wg-quick."
+
+#: ../templates/restapi.php:21
+msgid "Start RestAPI service"
+msgstr "Avviare il servizio RestAPI"
+
+#: ../templates/restapi.php:25
+msgid "Stop RestAPI service"
+msgstr "Arresto del servizio RestAPI"
+
+#: ../templates/restapi.php:61
+msgid "Information provided by restapi.service"
+msgstr "Informazioni fornite da restapi.service"
+
+#: ../templates/admin/login.php:2
+msgid "Submit"
+msgstr "Invia"
+
+#: ../templates/admin/login.php:11
+msgid "Admin login"
+msgstr "Accesso amministratore"
+
+#: ../templates/admin/login.php:15 ../templates/admin/general.php:18
+#: ../templates/admin/general.php:37
+msgid "Please provide a valid username."
+msgstr "Si prega di fornire un nome utente valido."
+
+#: ../templates/admin/login.php:26
+msgid "Please enter your password."
+msgstr "Inserire la password."
+
+#: ../templates/admin/avatar.php:3
+msgid "Reset avatar"
+msgstr "Ripristino dell'avatar"
+
+#: ../templates/admin/avatar.php:15
+msgid "Click or tap to upload a new user avatar."
+msgstr "Fare clic o toccare per caricare un nuovo avatar utente."
+
+#: ../templates/admin/avatar.php:16
+msgid "Image files of type <code>JPG, GIF or PNG</code> are accepted. Max file size: 2 MB."
+msgstr "Sono accettati file immagine di tipo <code>JPG, GIF o PNG</code>. Dimensione massima del file: 2 MB."
+
+#: ../templates/admin/general.php:3
+msgid "Change password"
+msgstr "Modifica della password"
+
+#: ../templates/admin/general.php:28
+msgid "Enable limited privilege user"
+msgstr "Abilita l'utente con privilegi limitati"
+
+#: ../templates/admin/general.php:30
+msgid "This option enables a non-admin user who can access RaspAP's management interface, but has <strong>limited ability to modify the existing configuration</strong>. This user becomes active when the current admin user is logged-out."
+msgstr "Questa opzione abilita un utente non amministratore che può accedere all'interfaccia di gestione di RaspAP, ma ha <strong>una capacità limitata di modificare la configurazione esistente</strong>. Questo utente diventa attivo quando l'utente amministratore corrente si disconnette."
+
+#: ../templates/admin/general.php:34
+msgid "Limited user login"
+msgstr "Accesso limitato agli utenti"
+
+#: ../templates/admin/general.php:43
+msgid "Limited user password"
+msgstr "Password utente limitata"
+
+#: ../templates/admin/general.php:48
+msgid "Please enter a valid password."
+msgstr "Inserire una password valida."
 
 #: ../templates/data_usage.php:7
 msgid "Data usage monitoring"
@@ -2527,18 +2596,6 @@ msgstr ""
 msgid "Unable to add %s to vnstat."
 msgstr ""
 
-#: ../templates/restapi.php:21
-msgid "Start RestAPI service"
-msgstr "Avviare il servizio RestAPI"
-
-#: ../templates/restapi.php:25
-msgid "Stop RestAPI service"
-msgstr "Arresto del servizio RestAPI"
-
-#: ../templates/restapi.php:61
-msgid "Information provided by restapi.service"
-msgstr "Informazioni fornite da restapi.service"
-
 #: ../templates/dhcp/static_leases.php:5
 msgid "Static leases"
 msgstr "Locazioni statiche"
@@ -2586,123 +2643,15 @@ msgstr "Attivare questa opzione se si desidera che RaspAP ignori <b>i client</b>
 msgid "This option adds <code>dhcp-ignore</code> to the dnsmasq configuration."
 msgstr "Questa opzione aggiunge <code>dhcp-ignore</code> alla configurazione di dnsmasq."
 
-#: ../templates/dhcp/summary.php:7
-msgid "Interface Configurations"
-msgstr "Configurazioni dell'interfaccia"
-
-#: ../templates/dhcp/summary.php:19
-msgid "Static IP"
-msgstr "IP statico"
-
-#: ../templates/dhcp/summary.php:20
-msgid "Subnet / Gateway"
-msgstr "Sottorete / Gateway"
-
-#: ../templates/dhcp/summary.php:21
-msgid "Default Route"
-msgstr "Percorso predefinito"
-
-#: ../templates/dhcp/summary.php:22
-msgid "Disable Hook"
-msgstr "Disattiva Hook"
-
-#: ../templates/dhcp/summary.php:23
-msgid "DHCP Range (lease)"
-msgstr "Intervallo DHCP (concessione)"
-
-#: ../templates/dhcp/summary.php:24
-msgid "DNS Servers"
-msgstr "Server DNS"
-
-#: ../templates/dhcp/summary.php:25 ../templates/dhcp/settings.php:164
-msgid "Metric"
-msgstr "Metrico"
-
-#: ../templates/dhcp/summary.php:97
-msgid "No configuration found in dhcpcd.conf or dnsmasq.d for any interfaces."
-msgstr "Non è stata trovata alcuna configurazione nei file dhcpcd.conf o dnsmasq.d per nessuna interfaccia."
-
-#: ../templates/dhcp/clients.php:8
-msgid "Active DHCP leases"
-msgstr "Locazioni DHCP attive"
-
-#: ../templates/dhcp/clients.php:18
-msgid "Expire time"
-msgstr "Tempo di scadenza"
-
-#: ../templates/dhcp/clients.php:19 ../templates/dashboard.php:56
-#: ../templates/dashboard.php:62
-msgid "MAC Address"
-msgstr "Indirizzo MAC"
-
-#: ../templates/dhcp/clients.php:21
-msgid "Host name"
-msgstr "Nome host"
-
-#: ../templates/dhcp/clients.php:22
-msgid "Client ID"
-msgstr "ID cliente"
-
-#: ../templates/dhcp/logging.php:4
-msgid "Enable these options to log <code>dhcpcd</code> and <code>dnsmasq</code> activity."
-msgstr "Attivare queste opzioni per registrare le attività di <code>dhcpcd</code> e <code>dnsmasq</code>."
-
-#: ../templates/dhcp/logging.php:8
-msgid "Log DHCP requests"
-msgstr "Registra le richieste DHCP"
-
-#: ../templates/dhcp/logging.php:12
-msgid "Log DNS queries"
-msgstr "Registro delle query DNS"
-
-#: ../templates/dhcp/logging.php:17
-msgid "Include client IP address"
-msgstr ""
-
-#: ../templates/dhcp/logging.php:18
-msgid "Prefix each logged DNS query with the IP address of the requesting client."
-msgstr ""
-
-#: ../templates/dhcp/advanced.php:3
-msgid "Advanced Settings"
-msgstr "Impostazioni avanzate"
-
-#: ../templates/dhcp/advanced.php:6
-msgid "Upstream DNS servers"
-msgstr "Server DNS a monte"
-
-#: ../templates/dhcp/advanced.php:11
-msgid "Only ever query DNS servers configured below"
-msgstr "Interrogare sempre e solo i server DNS configurati di seguito"
-
-#: ../templates/dhcp/advanced.php:14
-msgid "Enable this option if you want RaspAP to <b>send DNS queries to the servers configured below exclusively</b>. By default RaspAP also uses its upstream DHCP server's name servers."
-msgstr "Attivare questa opzione se si desidera che RaspAP <b>invii le query DNS esclusivamente ai server configurati di seguito</b>. Per impostazione predefinita, RaspAP utilizza anche i server dei nomi del server DHCP a monte."
-
-#: ../templates/dhcp/advanced.php:15
-msgid "This option adds <code>no-resolv</code> to the dnsmasq configuration."
-msgstr "Questa opzione aggiunge <code>no-resolv</code> alla configurazione di dnsmasq."
-
-#: ../templates/dhcp/advanced.php:29
-msgid "Add upstream DNS server"
-msgstr "Aggiungere un server DNS upstream"
-
-#: ../templates/dhcp/advanced.php:31
-#, php-format
-msgid "e.g. %s"
-msgstr "Ad esempio, %s"
-
-#: ../templates/dhcp/advanced.php:36
-msgid "Format: "
-msgstr "Formato: "
-
-#: ../templates/dhcp/advanced.php:41
-msgid "Choose a hosted server"
-msgstr "Scegliere un server ospitato"
-
 #: ../templates/dhcp/settings.php:2
 msgid "DHCP server settings"
 msgstr "Impostazioni del server DHCP"
+
+#: ../templates/dhcp/settings.php:5 ../templates/dhcp/summary.php:18
+#: ../templates/configure_client.php:31 ../templates/networking/devices.php:17
+#: ../templates/networking/general.php:12 ../templates/hostapd/basic.php:5
+msgid "Interface"
+msgstr "Interfaccia"
 
 #: ../templates/dhcp/settings.php:10
 msgid "Adapter IP Address Settings"
@@ -2829,171 +2778,162 @@ msgstr "Indicare un intervallo valido."
 msgid "DNS Server"
 msgstr "Server DNS"
 
-#: ../templates/provider/status.php:3
+#: ../templates/dhcp/settings.php:164 ../templates/dhcp/summary.php:25
+msgid "Metric"
+msgstr "Metrico"
+
+#: ../templates/dhcp/advanced.php:3
+msgid "Advanced Settings"
+msgstr "Impostazioni avanzate"
+
+#: ../templates/dhcp/advanced.php:6
+msgid "DNS server"
+msgstr "Server DNS"
+
+#: ../templates/dhcp/advanced.php:10
+msgid "Disable DNS server (DHCP only)"
+msgstr "Disattiva il server DNS (solo DHCP)"
+
+#: ../templates/dhcp/advanced.php:13
+msgid "Enable this option to let <b>another DNS server on this device</b>, such as Pi-hole, use port 53. The DHCP server keeps running and gives clients the DNS servers set on the <b>Server settings</b> tab, or this interface's own address if none is set. Ad blocking and DNS query logging need the dnsmasq DNS server."
+msgstr "Attivare questa opzione per consentire a <b>un altro server DNS su questo dispositivo</b>, come Pi-hole, di usare la porta 53. Il server DHCP continua a funzionare e fornisce ai client i server DNS impostati nella scheda <b>Impostazioni del server</b>, oppure l'indirizzo di questa interfaccia se non ne è impostato nessuno. Il blocco degli annunci e il registro delle query DNS richiedono il server DNS di dnsmasq."
+
+#: ../templates/dhcp/advanced.php:14
+msgid "This option adds <code>port=0</code> to the dnsmasq configuration."
+msgstr "Questa opzione aggiunge <code>port=0</code> alla configurazione di dnsmasq."
+
+#: ../templates/dhcp/advanced.php:18
+msgid "Upstream DNS servers"
+msgstr "Server DNS a monte"
+
+#: ../templates/dhcp/advanced.php:23
+msgid "Only ever query DNS servers configured below"
+msgstr "Interrogare sempre e solo i server DNS configurati di seguito"
+
+#: ../templates/dhcp/advanced.php:26
+msgid "Enable this option if you want RaspAP to <b>send DNS queries to the servers configured below exclusively</b>. By default RaspAP also uses its upstream DHCP server's name servers."
+msgstr "Attivare questa opzione se si desidera che RaspAP <b>invii le query DNS esclusivamente ai server configurati di seguito</b>. Per impostazione predefinita, RaspAP utilizza anche i server dei nomi del server DHCP a monte."
+
+#: ../templates/dhcp/advanced.php:27
+msgid "This option adds <code>no-resolv</code> to the dnsmasq configuration."
+msgstr "Questa opzione aggiunge <code>no-resolv</code> alla configurazione di dnsmasq."
+
+#: ../templates/dhcp/advanced.php:41
+msgid "Add upstream DNS server"
+msgstr "Aggiungere un server DNS upstream"
+
+#: ../templates/dhcp/advanced.php:43
 #, php-format
-msgid "%s status"
-msgstr "%s stato"
+msgid "e.g. %s"
+msgstr "Ad esempio, %s"
 
-#: ../templates/provider/status.php:5
-#, php-format
-msgid "Installed Linux CLI: <code>%s</code>"
-msgstr "Installato Linux CLI: <code>%s</code>"
+#: ../templates/dhcp/advanced.php:48
+msgid "Format: "
+msgstr "Formato: "
 
-#: ../templates/provider/status.php:6
-#, php-format
-msgid "Current <code>%s</code> connection status is displayed below."
-msgstr "Lo stato attuale <code>%s</code> Lo stato attuale della connessione è visualizzato di seguito."
+#: ../templates/dhcp/advanced.php:53
+msgid "Choose a hosted server"
+msgstr "Scegliere un server ospitato"
 
-#: ../templates/provider/general.php:2
-#, php-format
-msgid "%s settings"
-msgstr "%s impostazioni"
+#: ../templates/dhcp/logging.php:4
+msgid "Enable these options to log <code>dhcpcd</code> and <code>dnsmasq</code> activity."
+msgstr "Attivare queste opzioni per registrare le attività di <code>dhcpcd</code> e <code>dnsmasq</code>."
 
-#: ../templates/provider/general.php:24
-msgid "Account details"
-msgstr "Dettagli del conto"
+#: ../templates/dhcp/logging.php:8
+msgid "Log DHCP requests"
+msgstr "Registra le richieste DHCP"
 
-#: ../templates/provider/general.php:28
-msgid "My account"
-msgstr "Il mio account"
+#: ../templates/dhcp/logging.php:12
+msgid "Log DNS queries"
+msgstr "Registro delle query DNS"
 
-#: ../templates/provider/general.php:36
-msgid "Server location"
-msgstr "Posizione del server"
+#: ../templates/dhcp/logging.php:17
+msgid "Include client IP address"
+msgstr ""
 
-#: ../templates/provider/general.php:38
-msgid "Choosing <strong>Save settings</strong> will connect to the selected country."
-msgstr "Scegliendo <strong>Salva impostazioni</strong> ci si connette al Paese selezionato."
+#: ../templates/dhcp/logging.php:18
+msgid "Prefix each logged DNS query with the IP address of the requesting client."
+msgstr ""
 
-#: ../templates/provider/general.php:41
-#, php-format
-msgid "Choosing <strong>Connect %s</strong> will connect to a recommended server."
-msgstr "Scegliendo <strong>Connect %s</strong> ci si connette a un server consigliato."
+#: ../templates/dhcp/clients.php:8
+msgid "Active DHCP leases"
+msgstr "Locazioni DHCP attive"
 
-#: ../templates/provider/general.php:43
-msgid "Country"
-msgstr "Paese"
+#: ../templates/dhcp/clients.php:18
+msgid "Expire time"
+msgstr "Tempo di scadenza"
 
-#: ../templates/admin/login.php:2
-msgid "Submit"
-msgstr "Invia"
+#: ../templates/dhcp/clients.php:21
+msgid "Host name"
+msgstr "Nome host"
 
-#: ../templates/admin/login.php:11
-msgid "Admin login"
-msgstr "Accesso amministratore"
+#: ../templates/dhcp/clients.php:22
+msgid "Client ID"
+msgstr "ID cliente"
 
-#: ../templates/admin/login.php:15 ../templates/admin/general.php:18
-#: ../templates/admin/general.php:37
-msgid "Please provide a valid username."
-msgstr "Si prega di fornire un nome utente valido."
+#: ../templates/dhcp/summary.php:7
+msgid "Interface Configurations"
+msgstr "Configurazioni dell'interfaccia"
 
-#: ../templates/admin/login.php:26
-msgid "Please enter your password."
-msgstr "Inserire la password."
+#: ../templates/dhcp/summary.php:19
+msgid "Static IP"
+msgstr "IP statico"
 
-#: ../templates/admin/avatar.php:3
-msgid "Reset avatar"
-msgstr "Ripristino dell'avatar"
+#: ../templates/dhcp/summary.php:20
+msgid "Subnet / Gateway"
+msgstr "Sottorete / Gateway"
 
-#: ../templates/admin/avatar.php:15
-msgid "Click or tap to upload a new user avatar."
-msgstr "Fare clic o toccare per caricare un nuovo avatar utente."
+#: ../templates/dhcp/summary.php:21
+msgid "Default Route"
+msgstr "Percorso predefinito"
 
-#: ../templates/admin/avatar.php:16
-msgid "Image files of type <code>JPG, GIF or PNG</code> are accepted. Max file size: 2 MB."
-msgstr "Sono accettati file immagine di tipo <code>JPG, GIF o PNG</code>. Dimensione massima del file: 2 MB."
+#: ../templates/dhcp/summary.php:22
+msgid "Disable Hook"
+msgstr "Disattiva Hook"
 
-#: ../templates/admin/general.php:3
-msgid "Change password"
-msgstr "Modifica della password"
+#: ../templates/dhcp/summary.php:23
+msgid "DHCP Range (lease)"
+msgstr "Intervallo DHCP (concessione)"
 
-#: ../templates/admin/general.php:28
-msgid "Enable limited privilege user"
-msgstr "Abilita l'utente con privilegi limitati"
+#: ../templates/dhcp/summary.php:24
+msgid "DNS Servers"
+msgstr "Server DNS"
 
-#: ../templates/admin/general.php:30
-msgid "This option enables a non-admin user who can access RaspAP's management interface, but has <strong>limited ability to modify the existing configuration</strong>. This user becomes active when the current admin user is logged-out."
-msgstr "Questa opzione abilita un utente non amministratore che può accedere all'interfaccia di gestione di RaspAP, ma ha <strong>una capacità limitata di modificare la configurazione esistente</strong>. Questo utente diventa attivo quando l'utente amministratore corrente si disconnette."
+#: ../templates/dhcp/summary.php:97
+msgid "No configuration found in dhcpcd.conf or dnsmasq.d for any interfaces."
+msgstr "Non è stata trovata alcuna configurazione nei file dhcpcd.conf o dnsmasq.d per nessuna interfaccia."
 
-#: ../templates/admin/general.php:34
-msgid "Limited user login"
-msgstr "Accesso limitato agli utenti"
+#: ../templates/configure_client.php:12
+msgid "Disconnected"
+msgstr "Disconnesso"
 
-#: ../templates/admin/general.php:43
-msgid "Limited user password"
-msgstr "Password utente limitata"
+#: ../templates/configure_client.php:24
+msgid "Rescan"
+msgstr "Rescan"
 
-#: ../templates/admin/general.php:48
-msgid "Please enter a valid password."
-msgstr "Inserire una password valida."
+#: ../templates/configure_client.php:34
+msgid "Set"
+msgstr "Set"
 
-#: ../templates/dashboard.php:24
-msgid "Ethernet"
-msgstr "Ethernet"
+#: ../templates/configure_client.php:43
+msgid "Reconnect when the uplink stops working"
+msgstr ""
 
-#: ../templates/dashboard.php:28 ../templates/dashboard.php:29
-msgid "WiFi Client"
-msgstr "Client WiFi"
+#: ../templates/configure_client.php:44
+msgid "Checks the gateway of the WiFi client uplink every 30 seconds. When the gateway does not answer 3 times in a series, the client connects to the network again. At most one reconnect in 10 minutes."
+msgstr ""
 
-#: ../templates/dashboard.php:28
-msgid "Repeater"
-msgstr "Ripetitore"
+#: ../templates/configure_client.php:59
+msgid "<strong>Note:</strong> WEP access points appear as 'Open'. RaspAP does not currently support connecting to WEP"
+msgstr "<strong>Nota:</strong> i punti di accesso WEP appaiono come \"aperti\". RaspAP non supporta attualmente la connessione ai punti di accesso WEP."
 
-#: ../templates/dashboard.php:32 ../templates/dashboard.php:33
-msgid "Tethering"
-msgstr "Tethering"
+#: ../templates/configure_client.php:69
+msgid "Configuring WiFi Client"
+msgstr "Configurazione del client WiFi"
 
-#: ../templates/dashboard.php:36 ../templates/dashboard.php:37
-msgid "Cellular"
-msgstr "Cellulare"
-
-#: ../templates/dashboard.php:48
-msgid "Public"
-msgstr "Pubblico"
-
-#: ../templates/dashboard.php:49
-msgid "Local"
-msgstr "Locale"
-
-#: ../templates/dashboard.php:55 ../templates/dashboard.php:61
-msgid "Netmask"
-msgstr "Netmask"
-
-#: ../templates/dashboard.php:75
-msgid "AP"
-msgstr "AP"
-
-#: ../templates/dashboard.php:83
-msgid "Bridged"
-msgstr "A ponte"
-
-#: ../templates/dashboard.php:91
-msgid "Adblock"
-msgstr "Adblock"
-
-#: ../templates/dashboard.php:108
-msgid "Firewall"
-msgstr "Firewall"
-
-#: ../templates/dashboard.php:114
-msgid "5G"
-msgstr "5G"
-
-#: ../templates/dashboard.php:115
-msgid "2.4G"
-msgstr "2.4G"
-
-#: ../templates/adblock.php:20
-msgid "Restart Ad Blocking"
-msgstr "Riavviare il blocco degli annunci"
-
-#: ../templates/adblock.php:24
-msgid "Start Ad Blocking"
-msgstr "Avviare il blocco degli annunci"
-
-#: ../templates/adblock.php:63
-msgid "Information provided by adblock"
-msgstr "Informazioni fornite da adblock"
+#: ../templates/configure_client.php:72
+msgid "Configuring Wifi Client Interface..."
+msgstr "Configurazione dell'interfaccia client Wifi..."
 
 #: ../templates/networking/devices.php:3
 msgid "Network devices"
@@ -3010,6 +2950,51 @@ msgstr "USB vid/pid"
 #: ../templates/networking/devices.php:21
 msgid "Device type"
 msgstr "Tipo di dispositivo"
+
+#: ../templates/networking/devices.php:55
+#: ../templates/wifi_stations/network.php:105
+msgid "Update"
+msgstr "Aggiornamento"
+
+#: ../templates/networking/wlanrouting.php:5
+msgid "Restart WLAN routing"
+msgstr "Riavviare il routing WLAN"
+
+#: ../templates/networking/wlanrouting.php:6
+msgid "Stop WLAN routing"
+msgstr "Interrompere il routing WLAN"
+
+#: ../templates/networking/wlanrouting.php:8
+msgid "Start WLAN routing"
+msgstr "Avviare il routing WLAN"
+
+#: ../templates/networking/wlanrouting.php:17
+msgid "Wireless LAN routing"
+msgstr "Routing LAN wireless"
+
+#: ../templates/networking/wlanrouting.php:22
+msgid "routing"
+msgstr "routing"
+
+#: ../templates/networking/wlanrouting.php:27
+msgid "This option configures RaspAP to <b>route network traffic from your wireless client (STA) interface</b> to another available interface."
+msgstr "Questa opzione configura RaspAP per <b>instradare il traffico di rete dall'interfaccia del client wireless (STA)</b> a un'altra interfaccia disponibile."
+
+#: ../templates/networking/wlanrouting.php:29
+msgid "When an output interface is selected, <code>iptables</code> rules are added to route packets using network address translation (NAT). This is often done to share internet connectivity from a WLAN with devices on an <code>eth0</code>, <code>usb0</code> or predictable <code>enx</code> interface."
+msgstr "Quando si seleziona un'interfaccia di uscita, vengono aggiunte le regole di <code>iptables</code> per instradare i pacchetti utilizzando la traduzione degli indirizzi di rete (NAT). Ciò avviene spesso per condividere la connettività Internet da una WLAN con dispositivi su un'interfaccia <code>eth0</code>, <code>usb0</code> o <code>enx</code> prevedibile."
+
+#: ../templates/networking/wlanrouting.php:34
+msgid "Wireless client interface"
+msgstr "Interfaccia client wireless"
+
+#: ../templates/networking/wlanrouting.php:42
+msgid "Output interface"
+msgstr "Interfaccia di uscita"
+
+#: ../templates/networking/wlanrouting.php:47
+msgid "Configure a static IP address and DHCP for output interface"
+msgstr "Configurare un indirizzo IP statico e DHCP per l'interfaccia di uscita"
 
 #: ../templates/networking/mobile.php:4
 msgid "Mobile data settings"
@@ -3061,46 +3046,6 @@ msgstr "Jitter"
 msgid "Mbps"
 msgstr "Mbps"
 
-#: ../templates/networking/wlanrouting.php:5
-msgid "Restart WLAN routing"
-msgstr "Riavviare il routing WLAN"
-
-#: ../templates/networking/wlanrouting.php:6
-msgid "Stop WLAN routing"
-msgstr "Interrompere il routing WLAN"
-
-#: ../templates/networking/wlanrouting.php:8
-msgid "Start WLAN routing"
-msgstr "Avviare il routing WLAN"
-
-#: ../templates/networking/wlanrouting.php:17
-msgid "Wireless LAN routing"
-msgstr "Routing LAN wireless"
-
-#: ../templates/networking/wlanrouting.php:22
-msgid "routing"
-msgstr "routing"
-
-#: ../templates/networking/wlanrouting.php:27
-msgid "This option configures RaspAP to <b>route network traffic from your wireless client (STA) interface</b> to another available interface."
-msgstr "Questa opzione configura RaspAP per <b>instradare il traffico di rete dall'interfaccia del client wireless (STA)</b> a un'altra interfaccia disponibile."
-
-#: ../templates/networking/wlanrouting.php:29
-msgid "When an output interface is selected, <code>iptables</code> rules are added to route packets using network address translation (NAT). This is often done to share internet connectivity from a WLAN with devices on an <code>eth0</code>, <code>usb0</code> or predictable <code>enx</code> interface."
-msgstr "Quando si seleziona un'interfaccia di uscita, vengono aggiunte le regole di <code>iptables</code> per instradare i pacchetti utilizzando la traduzione degli indirizzi di rete (NAT). Ciò avviene spesso per condividere la connettività Internet da una WLAN con dispositivi su un'interfaccia <code>eth0</code>, <code>usb0</code> o <code>enx</code> prevedibile."
-
-#: ../templates/networking/wlanrouting.php:34
-msgid "Wireless client interface"
-msgstr "Interfaccia client wireless"
-
-#: ../templates/networking/wlanrouting.php:42
-msgid "Output interface"
-msgstr "Interfaccia di uscita"
-
-#: ../templates/networking/wlanrouting.php:47
-msgid "Configure a static IP address and DHCP for output interface"
-msgstr "Configurare un indirizzo IP statico e DHCP per l'interfaccia di uscita"
-
 #: ../templates/networking/general.php:3
 msgid "Internet connection"
 msgstr "Connessione a Internet"
@@ -3134,206 +3079,67 @@ msgstr "uscita grezza"
 msgid "Current settings"
 msgstr "Impostazioni attuali"
 
-#: ../templates/restapi/status.php:3
-msgid "RestAPI status"
-msgstr "Stato di RestAPI"
+#: ../templates/hostapd/security.php:2
+msgid "Security settings"
+msgstr "Impostazioni di sicurezza"
 
-#: ../templates/restapi/status.php:4
-msgid "Current <code>restapi.service</code> status is displayed below."
-msgstr "Lo stato attuale di <code>restapi.service</code> è visualizzato di seguito."
+#: ../templates/hostapd/security.php:6
+msgid "Security type"
+msgstr "Tipo di sicurezza"
 
-#: ../templates/restapi/general.php:12
-msgid "API Key"
-msgstr "Chiave API"
+#: ../templates/hostapd/security.php:10
+msgid "Encryption Type"
+msgstr "Tipo di crittografia"
 
-#: ../templates/restapi/general.php:17
-msgid "Please provide a valid API key."
-msgstr "Fornire una chiave API valida."
+#: ../templates/hostapd/security.php:14
+msgid "802.11w"
+msgstr "802.11w"
 
-#: ../templates/system/language.php:3
-msgid "Language settings"
-msgstr "Impostazioni della lingua"
+#: ../templates/hostapd/security.php:15
+msgid "802.11w extends strong cryptographic protection to a select set of robust management frames, including Deauthentication, Disassociation and certain categories of Action Management frames. Collectively, this is known as Management Frame Protection (MFP)."
+msgstr "802.11w estende una forte protezione crittografica a una serie selezionata di frame di gestione robusti, tra cui Deautenticazione, Dissociazione e alcune categorie di frame di gestione delle azioni. Nel complesso, questa protezione è nota come Management Frame Protection (MFP)."
 
-#: ../templates/system/language.php:6
-msgid "Select a language"
-msgstr "Selezionare una lingua"
+#: ../templates/hostapd/security.php:19
+msgid "Pre-shared key (PSK)"
+msgstr "Chiave precondivisa (PSK)"
 
-#: ../templates/system/plugins.php:8
-msgid "The following user plugins are available to extend RaspAP's functionality."
-msgstr "Per estendere le funzionalità di RaspAP sono disponibili i seguenti plugin utente."
+#: ../templates/hostapd/security.php:24
+msgid "Please provide a valid PSK."
+msgstr "Fornire un PSK valido."
 
-#: ../templates/system/plugins.php:12
-msgid "Choose <strong>Details</strong> for more information and to install a plugin."
-msgstr "Scegliere <strong>Dettagli</strong> per ulteriori informazioni e per installare un plugin."
-
-#: ../templates/system/theme.php:3
-msgid "Theme settings"
-msgstr "Impostazioni del tema"
-
-#: ../templates/system/theme.php:8
-msgid "Select a theme"
-msgstr "Selezionare un tema"
-
-#: ../templates/system/theme.php:12
-msgid "Color"
-msgstr "Colore"
-
-#: ../templates/system/theme.php:18
-msgid "Dark Mode"
-msgstr "Modalità scura"
-
-#: ../templates/system/theme.php:25
-msgid "Use the dark mode from the current theme"
-msgstr "Utilizzare la modalità scura del tema corrente"
-
-#: ../templates/system/theme.php:28
-msgid "System Theme"
-msgstr "Tema del sistema"
-
-#: ../templates/system/theme.php:35
-msgid "Uses the color mode of your system"
-msgstr "Utilizza la modalità colore del sistema"
-
-#: ../templates/system/theme.php:40
-msgid "Alert messages"
-msgstr "Messaggi di avviso"
-
-#: ../templates/system/theme.php:44
-msgid "Automatically close alerts after a specified timeout"
-msgstr "Chiudere automaticamente gli avvisi dopo un timeout specificato."
-
-#: ../templates/system/theme.php:50
-msgid "Alert close timeout (milliseconds)"
-msgstr "Timeout di chiusura dell'avviso (millisecondi)"
-
-#: ../templates/system/advanced.php:9
-msgid "Web server port"
-msgstr "Porta del server web"
-
-#: ../templates/system/advanced.php:15
-msgid "Web server bind address"
-msgstr "Indirizzo di bind del server web"
-
-#: ../templates/system/advanced.php:21
-msgid "Diagnostic log size limit (KB)"
-msgstr "Limite di dimensione del log diagnostico (KB)"
-
-#: ../templates/system/advanced.php:28
-msgid "SSL Certificate (HTTPS)"
-msgstr "Certificato SSL (HTTPS)"
-
-#: ../templates/system/advanced.php:30
+#: ../templates/hostapd/security.php:32
 #, php-format
-msgid "An SSL Certificate has been created for this system. To download and install it on your system, use the button below and the <a href=\"%s\" target=\"_blank\">documentation</a> to install the certificate on your device."
-msgstr "È stato creato un certificato SSL per questo sistema. Per scaricarlo e installarlo sul tuo sistema, utilizza il pulsante qui sotto e segui le istruzioni riportate <a href=\"%s\" target=\"_blank\">nella documentazione</a> per installare il certificato sul tuo dispositivo."
+msgid "Scan this QR code directly or %s %sprint a sign%s for your users."
+msgstr "Scansionate questo codice QR direttamente o %s %sstampate un cartello%s per i vostri utenti."
 
-#: ../templates/system/advanced.php:31
-msgid "Download rootCA.pem"
-msgstr "Scarica rootCA.pem"
+#: ../templates/hostapd/schedule.php:9
+msgid "Turn the hotspot off on a schedule"
+msgstr "Spegnere l'hotspot secondo una pianificazione"
 
-#: ../templates/system/advanced.php:33
+#: ../templates/hostapd/schedule.php:12
 #, php-format
-msgid "To install an SSL Certificate and access the RaspAP Admin Panel via HTTPS, please refer to the <a href=\"%s\" target=\"_blank\">documentation</a>."
-msgstr "Per installare un certificato SSL e accedere al pannello di amministrazione di RaspAP tramite HTTPS, consultare la <a href=\"%s\" target=\"_blank\">documentazione</a>."
+msgid "Device time: %s (%s)"
+msgstr "Ora del dispositivo: %s (%s)"
 
-#: ../templates/system/advanced.php:40
-msgid "Restart lighttpd"
-msgstr "Riavviare lighttpd"
+#: ../templates/hostapd/schedule.php:13
+msgid "The hotspot turns off at the off time on the selected days and turns on again at the on time. If the on time is earlier than the off time, the hotspot turns on the next day. The times are in the time zone of this device."
+msgstr "L'hotspot si spegne all'orario di spegnimento nei giorni selezionati e si riaccende all'orario di accensione. Se l'orario di accensione è precedente a quello di spegnimento, l'hotspot si riaccende il giorno successivo. Gli orari sono nel fuso orario di questo dispositivo."
 
-#: ../templates/system/tools.php:3
-msgid "System tools"
-msgstr "Strumenti di sistema"
+#: ../templates/hostapd/schedule.php:14
+msgid "The schedule applies when you save it: if the current time is in an off period, the hotspot turns off at once."
+msgstr "La pianificazione si applica al salvataggio: se l'ora attuale rientra in un periodo di spegnimento, l'hotspot si spegne subito."
 
-#: ../templates/system/tools.php:10
-#, php-format
-msgid "To generate a system <a href=\"%s\" target=\"_blank\">debug log</a>, click or tap the button below."
-msgstr "Per generare un <a href=\"%s\" target=\"_blank\">registro di debug</a> del sistema, fare clic o toccare il pulsante sottostante."
+#: ../templates/hostapd/schedule.php:20
+msgid "Off at"
+msgstr "Spegnimento alle"
 
-#: ../templates/system/tools.php:13
-msgid "Debug log information contains the RaspAP version, current state and configuration of AP related services, installed system packages, Linux kernel version and networking details. No passwords or other sensitive data are included."
-msgstr "Le informazioni del registro di debug contengono la versione di RaspAP, lo stato attuale e la configurazione dei servizi relativi all'AP, i pacchetti di sistema installati, la versione del kernel Linux e i dettagli di rete. Non sono incluse password o altri dati sensibili."
+#: ../templates/hostapd/schedule.php:24
+msgid "On at"
+msgstr "Accensione alle"
 
-#: ../templates/system/tools.php:24
-#, php-format
-msgid "To <a href=\"%s\" target=\"_blank\">inspect adapters</a> attached to this device, click or tap the button below."
-msgstr "Per <a href=\"%s\" target=\"_blank\">ispezionare gli adattatori</a> collegati a questo dispositivo, fare clic o toccare il pulsante sottostante."
-
-#: ../templates/system/tools.php:27
-msgid "The adapter inspection tool returns details about external WLAN devices including drivers, supported modes and so on."
-msgstr "Lo strumento di ispezione degli adattatori fornisce dettagli sui dispositivi WLAN esterni, compresi i driver, le modalità supportate e così via."
-
-#: ../templates/system/tools.php:38
-#, php-format
-msgid "To reset RaspAP to its <a href=\"%s\" target=\"_blank\">initial configuration</a>, click or tap the button below."
-msgstr "Per ripristinare la <a href=\"%s\" target=\"_blank\">configurazione iniziale</a> di RaspAP, fare clic o toccare il pulsante sottostante."
-
-#: ../templates/system/tools.php:40
-msgid "Restores all access point (AP) service settings to their default values. This applies to hostapd, dhcpcd and dnsmasq."
-msgstr "Ripristina tutte le impostazioni dei servizi del punto di accesso (AP) ai valori predefiniti. Questo vale per hostapd, dhcpcd e dnsmasq."
-
-#: ../templates/system/tools.php:42
-msgid "Custom files for optional components such as Ad Blocking, WireGuard or OpenVPN will remain on the system."
-msgstr "I file personalizzati per i componenti opzionali come Ad Blocking, WireGuard o OpenVPN rimarranno sul sistema."
-
-#: ../templates/system/tools.php:47
-msgid "Perform reset"
-msgstr "Eseguire il reset"
-
-#: ../templates/system/basic.php:10
-msgid "System Information"
-msgstr "Informazioni sul sistema"
-
-#: ../templates/system/basic.php:36
-msgid "Hostname"
-msgstr "Nome host"
-
-#: ../templates/system/basic.php:40
-msgid "Pi Revision"
-msgstr "Revisione Pi"
-
-#: ../templates/system/basic.php:44
-msgid "OS"
-msgstr "OS"
-
-#: ../templates/system/basic.php:48
-msgid "Kernel"
-msgstr "Kernel"
-
-#: ../templates/system/basic.php:52
-msgid "Uptime"
-msgstr "Tempo di attività"
-
-#: ../templates/system/basic.php:56
-msgid "System Time"
-msgstr "Tempo del sistema"
-
-#: ../templates/system/basic.php:65
-msgid "Memory Used"
-msgstr "Memoria utilizzata"
-
-#: ../templates/system/basic.php:77
-msgid "Storage Used"
-msgstr "Stoccaggio utilizzato"
-
-#: ../templates/system/basic.php:89
-msgid "CPU Load"
-msgstr "Carico della CPU"
-
-#: ../templates/system/basic.php:101
-msgid "CPU Temp"
-msgstr "Temperatura della CPU"
-
-#: ../templates/hostapd/logging.php:4
-msgid "Enable this option to log <code>hostapd</code> activity."
-msgstr "Attivare questa opzione per registrare l'attività di <code>hostapd</code>."
-
-#: ../templates/hostapd/logging.php:15
-msgid "Log level"
-msgstr "Livello di registro"
-
-#: ../templates/hostapd/logging.php:16
-msgid "Higher levels reduce log verbosity. Informational is recommended."
-msgstr "Livelli più alti riducono la verbosità dei registri. Si consiglia di utilizzare il livello informativo."
+#: ../templates/hostapd/schedule.php:30
+msgid "Days"
+msgstr "Giorni"
 
 #: ../templates/hostapd/advanced.php:9
 msgid "Bridged AP mode"
@@ -3440,6 +3246,22 @@ msgstr "Configura l'opzione <code>max_num_sta</code> di hostapd. Il valore prede
 msgid "Country Code"
 msgstr "Codice Paese"
 
+#: ../templates/hostapd/logging.php:4
+msgid "Enable this option to log <code>hostapd</code> activity."
+msgstr "Attivare questa opzione per registrare l'attività di <code>hostapd</code>."
+
+#: ../templates/hostapd/logging.php:9 ../templates/wg/logging.php:9
+msgid "Logfile output"
+msgstr "Output del file di registro"
+
+#: ../templates/hostapd/logging.php:15
+msgid "Log level"
+msgstr "Livello di registro"
+
+#: ../templates/hostapd/logging.php:16
+msgid "Higher levels reduce log verbosity. Informational is recommended."
+msgstr "Livelli più alti riducono la verbosità dei registri. Si consiglia di utilizzare il livello informativo."
+
 #: ../templates/hostapd/basic.php:14
 msgid "Please provide a valid SSID."
 msgstr "Indicare un SSID valido."
@@ -3457,78 +3279,463 @@ msgstr "Gli standard wireless non compatibili con l'adattatore possono essere di
 msgid "Based on the selected interface, 802.11%s is suggested."
 msgstr "In base all'interfaccia selezionata, viene suggerito 802.11%s."
 
-#: ../templates/hostapd/security.php:2
-msgid "Security settings"
-msgstr "Impostazioni di sicurezza"
+#: ../templates/hostapd/basic.php:30 ../templates/wifi_stations/network.php:61
+msgid "Channel"
+msgstr "Canale"
 
-#: ../templates/hostapd/security.php:6
-msgid "Security type"
-msgstr "Tipo di sicurezza"
+#: ../templates/adblock/custom.php:10
+msgid "Enable custom blocklist"
+msgstr "Abilita la lista di blocco personalizzata"
 
-#: ../templates/hostapd/security.php:10
-msgid "Encryption Type"
-msgstr "Tipo di crittografia"
+#: ../templates/adblock/custom.php:14
+msgid "Define custom hosts to be blocked by entering an IPv4 or IPv6 address followed by any whitespace (spaces or tabs) and the host name."
+msgstr "Definire gli host personalizzati da bloccare inserendo un indirizzo IPv4 o IPv6 seguito da eventuali spazi bianchi (spazi o tabulazioni) e dal nome dell'host."
 
-#: ../templates/hostapd/security.php:14
-msgid "802.11w"
-msgstr "802.11w"
+#: ../templates/adblock/custom.php:15
+msgid "<b>IPv4 example:</b> 0.0.0.0 badhost.com"
+msgstr "<b>Esempio IPv4:</b> 0.0.0.0 badhost.com"
 
-#: ../templates/hostapd/security.php:15
-msgid "802.11w extends strong cryptographic protection to a select set of robust management frames, including Deauthentication, Disassociation and certain categories of Action Management frames. Collectively, this is known as Management Frame Protection (MFP)."
-msgstr "802.11w estende una forte protezione crittografica a una serie selezionata di frame di gestione robusti, tra cui Deautenticazione, Dissociazione e alcune categorie di frame di gestione delle azioni. Nel complesso, questa protezione è nota come Management Frame Protection (MFP)."
+#: ../templates/adblock/custom.php:17
+msgid "This option adds an <code>addn-hosts</code> directive to the dnsmasq configuration."
+msgstr "Questa opzione aggiunge una direttiva <code>addn-hosts</code> alla configurazione di dnsmasq."
 
-#: ../templates/hostapd/security.php:19
-msgid "Pre-shared key (PSK)"
-msgstr "Chiave precondivisa (PSK)"
+#: ../templates/adblock/stats.php:3
+msgid "Statistics"
+msgstr "Statistiche"
 
-#: ../templates/hostapd/security.php:24
-msgid "Please provide a valid PSK."
-msgstr "Fornire un PSK valido."
+#: ../templates/adblock/general.php:10
+msgid "Enable blocklists"
+msgstr "Abilitare le liste di blocco"
 
-#: ../templates/hostapd/security.php:32
+#: ../templates/adblock/general.php:13
+msgid "Enable this option if you want RaspAP to <b>block DNS requests for ads, tracking and other virtual garbage</b>. Blocklists are gathered from multiple, actively maintained sources and automatically updated, cleaned, optimized and moderated on a daily basis."
+msgstr "Attivare questa opzione se si desidera che RaspAP <b>blocchi le richieste DNS per annunci, tracciamento e altra spazzatura virtuale</b>. Le liste di blocco sono raccolte da più fonti, mantenute attivamente e aggiornate automaticamente, pulite, ottimizzate e moderate su base giornaliera."
+
+#: ../templates/adblock/general.php:15
+msgid "This option adds <code>conf-file</code> and <code>addn-hosts</code> to the dnsmasq configuration."
+msgstr "Questa opzione aggiunge <code>conf-file</code> e <code>addn-hosts</code> alla configurazione di dnsmasq."
+
+#: ../templates/adblock/general.php:22
+msgid "Hostnames blocklist last updated"
+msgstr "Lista di blocco dei nomi host aggiornata l'ultima volta"
+
+#: ../templates/adblock/general.php:24
+msgid "Domains blocklist last updated"
+msgstr "Ultimo aggiornamento della blocklist dei domini"
+
+#: ../templates/adblock/general.php:29
+msgid "Choose a blocklist provider"
+msgstr "Scegliere un fornitore di liste di blocco"
+
+#: ../templates/adblock/general.php:33
+msgid "Update now"
+msgstr "Aggiornare ora"
+
+#: ../templates/wg/logging.php:6
+msgid "Enable this option to display an updated <code>wg-quick</code> debug log."
+msgstr "Attivare questa opzione per visualizzare un registro di debug aggiornato di <code>wg-quick</code>."
+
+#: ../templates/wg/peers.php:10
+msgid "Enable peer"
+msgstr "Abilita il peer"
+
+#: ../templates/wg/peers.php:13
+msgid "Enable this option to encrypt traffic by creating a tunnel between RaspAP and this peer."
+msgstr "Attivare questa opzione per criptare il traffico creando un tunnel tra RaspAP e questo peer."
+
+#: ../templates/wg/peers.php:14
+msgid "This option adds <code>client.conf</code> to the WireGuard configuration."
+msgstr "Questa opzione aggiunge <code>client.conf</code> alla configurazione di WireGuard."
+
+#: ../templates/wg/peers.php:20
+msgid "Peer public key"
+msgstr "Chiave pubblica del peer"
+
+#: ../templates/wg/peers.php:33
+msgid "Use a pre-shared key"
+msgstr "Usa una chiave precondivisa"
+
+#: ../templates/wg/peers.php:36
+msgid "Adds a 256-bit symmetric key to both sides of the tunnel for post-quantum resistance."
+msgstr "Aggiunge a entrambi i lati del tunnel una chiave simmetrica a 256 bit per la resistenza post-quantistica."
+
+#: ../templates/wg/peers.php:37
+msgid "Transfer the peer configuration to your device over a trusted connection."
+msgstr "Trasferire la configurazione del peer sul dispositivo tramite una connessione attendibile."
+
+#: ../templates/wg/peers.php:41
+msgid "Generated on save"
+msgstr "Generata al salvataggio"
+
+#: ../templates/wg/peers.php:42
+msgid "Generate a new pre-shared key"
+msgstr "Genera una nuova chiave precondivisa"
+
+#: ../templates/wg/peers.php:49 ../templates/wg/general.php:123
+msgid "Local Port"
+msgstr "Porto locale"
+
+#: ../templates/wg/peers.php:63
+msgid "Endpoint address"
+msgstr "Indirizzo del punto finale"
+
+#: ../templates/wg/peers.php:70
+msgid "Allowed IPs"
+msgstr "IP consentiti"
+
+#: ../templates/wg/peers.php:77
+msgid "Persistent keepalive"
+msgstr "Keepalive persistente"
+
+#: ../templates/wg/peers.php:88
+msgid "Scan this QR code with your client to connect to this tunnel"
+msgstr "Scansionare questo codice QR con il proprio client per connettersi a questo tunnel"
+
+#: ../templates/wg/peers.php:89
+msgid "or download the <code>client.conf</code> file to your device."
+msgstr "o scaricare il file <code>client.conf</code> sul dispositivo."
+
+#: ../templates/wg/configs.php:6
+msgid "Currently available WireGuard file configurations are displayed below."
+msgstr "Le configurazioni di file WireGuard attualmente disponibili sono visualizzate di seguito."
+
+#: ../templates/wg/configs.php:7
+msgid "Activating a configuration will restart the <code>wg-quick</code> service."
+msgstr "L'attivazione di una configurazione riavvia il servizio <code>wg-quick</code>."
+
+#: ../templates/wg/general.php:5
+msgid "Tunnel settings"
+msgstr "Impostazioni del tunnel"
+
+#: ../templates/wg/general.php:12
+msgid "Configuration Method"
+msgstr "Metodo di configurazione"
+
+#: ../templates/wg/general.php:15
+msgid "Upload file"
+msgstr "Caricare il file"
+
+#: ../templates/wg/general.php:19
+msgid "Create manually"
+msgstr "Creare manualmente"
+
+#: ../templates/wg/general.php:27
+msgid "Upload a WireGuard config"
+msgstr "Caricare una configurazione WireGuard"
+
+#: ../templates/wg/general.php:29
+msgid "This option uploads and installs an existing WireGuard <code>.conf</code> file on this device."
+msgstr "Questa opzione carica e installa un file <code>.conf</code> WireGuard esistente sul dispositivo."
+
+#: ../templates/wg/general.php:38
+msgid "Apply iptables rules to the selected interface"
+msgstr "Applicare le regole iptables all'interfaccia selezionata"
+
+#: ../templates/wg/general.php:39
+msgid "Recommended if you wish to forward network traffic from the wg0 interface to clients connected on a desired interface. The active AP interface is the default."
+msgstr "Consigliato se si desidera inoltrare il traffico di rete dall'interfaccia wg0 ai client connessi su un'interfaccia desiderata. L'interfaccia AP attiva è quella predefinita."
+
+#: ../templates/wg/general.php:41
+msgid "This option adds <strong>iptables</strong> <code>Postup</code> and <code>PostDown</code> rules for the interface selected below."
+msgstr "Questa opzione aggiunge regole <strong>iptables</strong> <code>Postup</code> e <code>PostDown</code> per l'interfaccia selezionata di seguito."
+
+#: ../templates/wg/general.php:50
+msgid "Enable kill switch"
+msgstr "Abilitazione del kill switch"
+
+#: ../templates/wg/general.php:51
+msgid "Recommended if you wish to prevent the flow of unencrypted packets through non-WireGuard interfaces."
+msgstr "Consigliato se si desidera impedire il flusso di pacchetti non criptati attraverso interfacce non WireGuard."
+
+#: ../templates/wg/general.php:53
+msgid "This option adds <strong>iptables</strong> <code>PostUp</code> and <code>PreDown</code> rules for the configured interface."
+msgstr "Questa opzione aggiunge regole <strong>iptables</strong> <code>PostUp</code> e <code>PreDown</code> per l'interfaccia configurata."
+
+#: ../templates/wg/general.php:59
+msgid "Allow NTP outside the tunnel"
+msgstr ""
+
+#: ../templates/wg/general.php:60
+msgid "Lets the device set its clock while the tunnel is down. A WireGuard handshake fails when the clock is behind."
+msgstr ""
+
+#: ../templates/wg/general.php:65
+msgid "Allow DNS to the uplink DNS servers outside the tunnel"
+msgstr ""
+
+#: ../templates/wg/general.php:66
+msgid "Lets the device resolve names (for example NTP servers) while the tunnel is down. The DNS requests of this device go outside the tunnel. AP clients are not affected."
+msgstr ""
+
+#: ../templates/wg/general.php:71
+msgid "Allow captive portal login"
+msgstr ""
+
+#: ../templates/wg/general.php:72
+msgid "When the uplink network needs a login (for example in a hotel), AP clients can open the login page while the tunnel is down. The dashboard shows a button that allows the login for 5 minutes. During this time, the HTTP and DNS requests of AP clients go outside the tunnel. HTTPS stays blocked, so a login page that uses only HTTPS does not work."
+msgstr ""
+
+#: ../templates/wg/general.php:77
+msgid "Allow the login automatically"
+msgstr ""
+
+#: ../templates/wg/general.php:78
+msgid "Allows the login without a click when the device finds a captive portal, until the tunnel works again. A network that blocks the tunnel and shows a false login page can then see the HTTP and DNS requests of AP clients."
+msgstr ""
+
+#: ../templates/wg/general.php:88
+msgid "Select WireGuard configuration file (.conf)"
+msgstr "Selezionare il file di configurazione di WireGuard (.conf)"
+
+#: ../templates/wg/general.php:98
+msgid "Create a local WireGuard config"
+msgstr "Creare una configurazione WireGuard locale"
+
+#: ../templates/wg/general.php:102
+msgid "Enable server"
+msgstr "Abilitazione del server"
+
+#: ../templates/wg/general.php:106
+msgid "Enable this option to secure network traffic by creating an encrypted tunnel between RaspAP and configured peers."
+msgstr "Attivare questa opzione per proteggere il traffico di rete creando un tunnel crittografato tra RaspAP e i peer configurati."
+
+#: ../templates/wg/general.php:107
+msgid "This setting generates a new WireGuard <code>.conf</code> file on this device."
+msgstr "Questa impostazione genera un nuovo file <code>.conf</code> di WireGuard su questo dispositivo."
+
+#: ../templates/wg/general.php:114
+msgid "Local public key"
+msgstr "Chiave pubblica locale"
+
+#: ../templates/wifi_stations/network.php:57
+msgid "Not configured"
+msgstr "Non configurato"
+
+#: ../templates/wifi_stations/network.php:70
+msgid "RSSI"
+msgstr "RSSI"
+
+#: ../templates/wifi_stations/network.php:92
+msgid "Passphrase"
+msgstr "Passphrase"
+
+#: ../templates/wifi_stations/network.php:107
+msgid "Disconnect"
+msgstr "Disconnessione"
+
+#: ../templates/wifi_stations/network.php:112
+msgid "Add"
+msgstr "Aggiungi"
+
+#: ../templates/about/general.php:8
+msgid "RaspAP"
+msgstr "RaspAP"
+
+#: ../templates/about/general.php:20
 #, php-format
-msgid "Scan this QR code directly or %s %sprint a sign%s for your users."
-msgstr "Scansionate questo codice QR direttamente o %s %sstampate un cartello%s per i vostri utenti."
+msgid "RaspAP is a co-creation of %1$s and %2$s with the contributions of our %3$s and %4$s. Learn more about joining the project as a %5$s, %6$s or %7$s."
+msgstr ""
 
-#: ../ajax/networking/get_nl80211_band.php:37
+#: ../templates/about/general.php:23
+msgid "developer community"
+msgstr "comunità di sviluppatori"
+
+#: ../templates/about/general.php:24
+msgid "language translators"
+msgstr "traduttori di lingua"
+
+#: ../templates/about/general.php:25
+msgid "code contributor"
+msgstr "collaboratore di codice"
+
+#: ../templates/about/general.php:26
+msgid "translator"
+msgstr "traduttore"
+
+#: ../templates/about/general.php:27
+msgid "financial sponsor"
+msgstr "sponsor finanziario"
+
+#: ../templates/system/plugins.php:8
+msgid "The following user plugins are available to extend RaspAP's functionality."
+msgstr "Per estendere le funzionalità di RaspAP sono disponibili i seguenti plugin utente."
+
+#: ../templates/system/plugins.php:12
+msgid "Choose <strong>Details</strong> for more information and to install a plugin."
+msgstr "Scegliere <strong>Dettagli</strong> per ulteriori informazioni e per installare un plugin."
+
+#: ../templates/system/theme.php:3
+msgid "Theme settings"
+msgstr "Impostazioni del tema"
+
+#: ../templates/system/theme.php:8
+msgid "Select a theme"
+msgstr "Selezionare un tema"
+
+#: ../templates/system/theme.php:12
+msgid "Color"
+msgstr "Colore"
+
+#: ../templates/system/theme.php:18
+msgid "Dark Mode"
+msgstr "Modalità scura"
+
+#: ../templates/system/theme.php:25
+msgid "Use the dark mode from the current theme"
+msgstr "Utilizzare la modalità scura del tema corrente"
+
+#: ../templates/system/theme.php:28
+msgid "System Theme"
+msgstr "Tema del sistema"
+
+#: ../templates/system/theme.php:35
+msgid "Uses the color mode of your system"
+msgstr "Utilizza la modalità colore del sistema"
+
+#: ../templates/system/theme.php:40
+msgid "Alert messages"
+msgstr "Messaggi di avviso"
+
+#: ../templates/system/theme.php:44
+msgid "Automatically close alerts after a specified timeout"
+msgstr "Chiudere automaticamente gli avvisi dopo un timeout specificato."
+
+#: ../templates/system/theme.php:50
+msgid "Alert close timeout (milliseconds)"
+msgstr "Timeout di chiusura dell'avviso (millisecondi)"
+
+#: ../templates/system/tools.php:3
+msgid "System tools"
+msgstr "Strumenti di sistema"
+
+#: ../templates/system/tools.php:10
 #, php-format
-msgid "The selected interface (%s) has support for the 2.4 GHz wireless band only."
-msgstr "L'interfaccia selezionata (%s) supporta solo la banda wireless a 2,4 GHz."
+msgid "To generate a system <a href=\"%s\" target=\"_blank\">debug log</a>, click or tap the button below."
+msgstr "Per generare un <a href=\"%s\" target=\"_blank\">registro di debug</a> del sistema, fare clic o toccare il pulsante sottostante."
 
-#: ../ajax/networking/get_nl80211_band.php:40
+#: ../templates/system/tools.php:13
+msgid "Debug log information contains the RaspAP version, current state and configuration of AP related services, installed system packages, Linux kernel version and networking details. No passwords or other sensitive data are included."
+msgstr "Le informazioni del registro di debug contengono la versione di RaspAP, lo stato attuale e la configurazione dei servizi relativi all'AP, i pacchetti di sistema installati, la versione del kernel Linux e i dettagli di rete. Non sono incluse password o altri dati sensibili."
+
+#: ../templates/system/tools.php:24
 #, php-format
-msgid "The selected interface (%s) has support for the 5 GHz wireless band only."
-msgstr "L'interfaccia selezionata (%s) supporta solo la banda wireless a 5 GHz."
+msgid "To <a href=\"%s\" target=\"_blank\">inspect adapters</a> attached to this device, click or tap the button below."
+msgstr "Per <a href=\"%s\" target=\"_blank\">ispezionare gli adattatori</a> collegati a questo dispositivo, fare clic o toccare il pulsante sottostante."
 
-#: ../ajax/networking/get_nl80211_band.php:43
+#: ../templates/system/tools.php:27
+msgid "The adapter inspection tool returns details about external WLAN devices including drivers, supported modes and so on."
+msgstr "Lo strumento di ispezione degli adattatori fornisce dettagli sui dispositivi WLAN esterni, compresi i driver, le modalità supportate e così via."
+
+#: ../templates/system/tools.php:38
 #, php-format
-msgid "The selected interface (%s) has support for both the 2.4 and 5 GHz wireless bands."
-msgstr "L'interfaccia selezionata (%s) supporta entrambe le bande wireless da 2,4 e 5 GHz."
+msgid "To reset RaspAP to its <a href=\"%s\" target=\"_blank\">initial configuration</a>, click or tap the button below."
+msgstr "Per ripristinare la <a href=\"%s\" target=\"_blank\">configurazione iniziale</a> di RaspAP, fare clic o toccare il pulsante sottostante."
 
-#: ../ajax/networking/get_nl80211_band.php:46
+#: ../templates/system/tools.php:40
+msgid "Restores all access point (AP) service settings to their default values. This applies to hostapd, dhcpcd and dnsmasq."
+msgstr "Ripristina tutte le impostazioni dei servizi del punto di accesso (AP) ai valori predefiniti. Questo vale per hostapd, dhcpcd e dnsmasq."
+
+#: ../templates/system/tools.php:42
+msgid "Custom files for optional components such as Ad Blocking, WireGuard or OpenVPN will remain on the system."
+msgstr "I file personalizzati per i componenti opzionali come Ad Blocking, WireGuard o OpenVPN rimarranno sul sistema."
+
+#: ../templates/system/tools.php:47
+msgid "Perform reset"
+msgstr "Eseguire il reset"
+
+#: ../templates/system/advanced.php:9
+msgid "Web server port"
+msgstr "Porta del server web"
+
+#: ../templates/system/advanced.php:15
+msgid "Web server bind address"
+msgstr "Indirizzo di bind del server web"
+
+#: ../templates/system/advanced.php:21
+msgid "Allowed networks"
+msgstr "Reti consentite"
+
+#: ../templates/system/advanced.php:23
+msgid "Allow access to the web interface only from these IP addresses or networks in CIDR notation, separated by commas. Other clients get a \"403 Forbidden\" response. Leave empty to allow access from all networks."
+msgstr "Consentire l'accesso all'interfaccia web solo da questi indirizzi IP o reti in notazione CIDR, separati da virgole. Gli altri client ricevono la risposta \"403 Forbidden\". Lasciare vuoto per consentire l'accesso da tutte le reti."
+
+#: ../templates/system/advanced.php:28
+msgid "Diagnostic log size limit (KB)"
+msgstr "Limite di dimensione del log diagnostico (KB)"
+
+#: ../templates/system/advanced.php:35
+msgid "SSL Certificate (HTTPS)"
+msgstr "Certificato SSL (HTTPS)"
+
+#: ../templates/system/advanced.php:37
 #, php-format
-msgid "The selected interface (%s) does not support wireless mode operation."
-msgstr "L'interfaccia selezionata (%s) non supporta il funzionamento in modalità wireless."
+msgid "An SSL Certificate has been created for this system. To download and install it on your system, use the button below and the <a href=\"%s\" target=\"_blank\">documentation</a> to install the certificate on your device."
+msgstr "È stato creato un certificato SSL per questo sistema. Per scaricarlo e installarlo sul tuo sistema, utilizza il pulsante qui sotto e segui le istruzioni riportate <a href=\"%s\" target=\"_blank\">nella documentazione</a> per installare il certificato sul tuo dispositivo."
 
-#: ../app/lib/signprint.php:18
-msgid "Printable Wi-Fi sign"
-msgstr "Cartello Wi-Fi stampabile"
+#: ../templates/system/advanced.php:38
+msgid "Download rootCA.pem"
+msgstr "Scarica rootCA.pem"
 
-#: ../app/lib/signprint.php:35
-msgid "Wi-Fi Connect"
-msgstr "Wi-Fi Connect"
+#: ../templates/system/advanced.php:40
+#, php-format
+msgid "To install an SSL Certificate and access the RaspAP Admin Panel via HTTPS, please refer to the <a href=\"%s\" target=\"_blank\">documentation</a>."
+msgstr "Per installare un certificato SSL e accedere al pannello di amministrazione di RaspAP tramite HTTPS, consultare la <a href=\"%s\" target=\"_blank\">documentazione</a>."
 
-#: ../app/lib/signprint.php:52
-msgid "To connect with your phone or tablet, scan the QR code above with your camera app."
-msgstr "Per collegarsi con il telefono o il tablet, scansionare il codice QR qui sopra con l'app della fotocamera."
+#: ../templates/system/advanced.php:47
+msgid "Restart lighttpd"
+msgstr "Riavviare lighttpd"
 
-#: ../app/lib/signprint.php:53
-msgid "For other devices, use the login credentials below."
-msgstr "Per altri dispositivi, utilizzare le credenziali di accesso riportate di seguito."
+#: ../templates/system/basic.php:10
+msgid "System Information"
+msgstr "Informazioni sul sistema"
 
-#: ../app/lib/signprint.php:63
-msgid "Network"
-msgstr "Rete"
+#: ../templates/system/basic.php:36
+msgid "Hostname"
+msgstr "Nome host"
+
+#: ../templates/system/basic.php:40
+msgid "Pi Revision"
+msgstr "Revisione Pi"
+
+#: ../templates/system/basic.php:44
+msgid "OS"
+msgstr "OS"
+
+#: ../templates/system/basic.php:48
+msgid "Kernel"
+msgstr "Kernel"
+
+#: ../templates/system/basic.php:52
+msgid "Uptime"
+msgstr "Tempo di attività"
+
+#: ../templates/system/basic.php:56
+msgid "System Time"
+msgstr "Tempo del sistema"
+
+#: ../templates/system/basic.php:65
+msgid "Memory Used"
+msgstr "Memoria utilizzata"
+
+#: ../templates/system/basic.php:77
+msgid "Storage Used"
+msgstr "Stoccaggio utilizzato"
+
+#: ../templates/system/basic.php:89
+msgid "CPU Load"
+msgstr "Carico della CPU"
+
+#: ../templates/system/basic.php:101
+msgid "CPU Temp"
+msgstr "Temperatura della CPU"
+
+#: ../templates/system/language.php:3
+msgid "Language settings"
+msgstr "Impostazioni della lingua"
+
+#: ../templates/system/language.php:6
+msgid "Select a language"
+msgstr "Selezionare una lingua"
 
 #~ msgid "This toggles the <code>gateway</code>/<code>nogateway</code> option for this interface in the DHCPCD configuration."
 #~ msgstr "Consente di attivare l'opzione <code>gateway/nogateway</code> per questa interfaccia nella configurazione del DHCPCD."

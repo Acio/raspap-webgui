@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: raspap\n"
 "Report-Msgid-Bugs-To: Bill Zimmerman <billzimmerman@gmail.com>\n"
-"POT-Creation-Date: 2026-11-11 23:37+0000\n"
+"POT-Creation-Date: 2026-12-20 16:21+0000\n"
 "PO-Revision-Date: 2026-07-05 23:45\n"
 "Last-Translator: \n"
 "Language-Team: Vietnamese\n"
@@ -17,272 +17,40 @@ msgstr ""
 "X-Crowdin-File: /master/locale/messages.pot\n"
 "X-Crowdin-File-ID: 12\n"
 
-#: ../includes/login.php:71
-msgid "The new password must have at least 8 characters"
-msgstr ""
+#: ../app/lib/signprint.php:18
+msgid "Printable Wi-Fi sign"
+msgstr "Biển báo Wi-Fi có thể in"
 
-#: ../includes/login.php:74
-msgid "New passwords do not match"
-msgstr ""
+#: ../app/lib/signprint.php:35
+msgid "Wi-Fi Connect"
+msgstr "Kết nối Wi-Fi"
 
-#: ../includes/login.php:82
-msgid "Failed to save the new password"
-msgstr ""
+#: ../app/lib/signprint.php:52
+msgid "To connect with your phone or tablet, scan the QR code above with your camera app."
+msgstr "Để kết nối với điện thoại hoặc máy tính bảng của bạn, hãy quét mã QR ở trên bằng ứng dụng máy ảnh."
 
-#: ../includes/networking.php:52 ../includes/networking.php:55
-msgid "not configured"
-msgstr "chưa được cấu hình"
+#: ../app/lib/signprint.php:53
+msgid "For other devices, use the login credentials below."
+msgstr "Đối với các thiết bị khác, hãy sử dụng thông tin đăng nhập dưới đây."
 
-#: ../includes/networking.php:137
-#, php-format
-msgid "Attempting to enable routing between %s and %s interfaces"
-msgstr "Đang cố gắng kích hoạt định tuyến giữa các giao diện %s và %s"
+#: ../app/lib/signprint.php:63
+msgid "Network"
+msgstr "Mạng"
 
-#: ../includes/networking.php:147
-#, php-format
-msgid "Attempting to restart routing between %s and %s interfaces"
-msgstr "Đang cố gắng khởi động lại quá trình định tuyến giữa các giao diện %s và %s"
-
-#: ../includes/networking.php:151
-#, php-format
-msgid "Attempting to disable routing between %s and %s interfaces"
-msgstr "Đang cố gắng vô hiệu hóa định tuyến giữa các giao diện %s và %s"
-
-#: ../includes/networking.php:253
-#, php-format
-msgid "DHCP configuration for %s enabled"
-msgstr "Đã bật cấu hình DHCP cho %s"
-
-#: ../includes/networking.php:260
-#, php-format
-msgid "DHCP configuration for %s added"
-msgstr "Đã thêm cấu hình DHCP cho %s"
-
-#: ../includes/networking.php:266
-#, php-format
-msgid "DHCP configuration for %s updated"
-msgstr "Cấu hình DHCP cho %s đã được cập nhật"
-
-#: ../includes/networking.php:272
-#, php-format
-msgid "No default DHCP configuration exists for the %s interface"
-msgstr "Không có cấu hình DHCP mặc định nào cho giao diện %s"
-
-#: ../includes/networking.php:273
-#, php-format
-msgid "Configure a static IP and DHCP for this interface in DHCP Server settings"
-msgstr "Cấu hình địa chỉ IP tĩnh và DHCP cho giao diện này trong cài đặt Máy chủ DHCP"
-
-#: ../includes/networking.php:307
-#, php-format
-msgid "DHCP configuration for %s removed"
-msgstr ""
-
-#: ../includes/networking.php:309
-#, php-format
-msgid "Failed to remove DHCP configuration for %s"
-msgstr ""
-
-#: ../includes/networking.php:333
-#, php-format
-msgid "Dnsmasq configuration for %s added"
-msgstr ""
-
-#: ../includes/networking.php:352
-#, php-format
-msgid "Dnsmasq configuration for %s removed"
-msgstr ""
-
-#: ../includes/networking.php:354
-#, php-format
-msgid "Failed to remove dnsmasq configuration for %s"
-msgstr ""
-
-#: ../includes/system.php:71
-#, php-format
-msgid "Changing log limit size to %s KB"
-msgstr "Thay đổi giới hạn kích thước nhật ký thành %s KB"
-
-#: ../includes/system.php:90
-#, php-format
-msgid "Changing alert close timeout to %s ms"
-msgstr "Thay đổi thời gian chờ đóng cảnh báo thành %s ms"
-
-#: ../includes/configure_client.php:60
-#: ../templates/wifi_stations/network.php:45 ../templates/wifi_stations.php:75
-#, php-format
-msgid "%s is also the hotspot of this device."
-msgstr ""
-
-#: ../includes/configure_client.php:66
-#, php-format
-msgid "%s is the hotspot of this device."
-msgstr ""
-
-#: ../includes/configure_client.php:178
-#, php-format
-msgid "%s has no passphrase that NetworkManager can use. Enter the passphrase and click Update."
-msgstr ""
-
-#: ../includes/provider.php:73
-msgid "No VPN provider is configured"
-msgstr ""
-
-#: ../includes/provider.php:77
-#, php-format
-msgid "Expected %s binary not found at: %s"
-msgstr "Không tìm thấy tệp nhị phân %s tại địa chỉ: %s"
-
-#: ../includes/provider.php:78
-#, php-format
-msgid "Visit the <a href=\"%s\" target=\"_blank\">installation instructions</a> for %s's Linux CLI."
-msgstr "Hãy tham khảo <a href=\"%s\" target=\"_blank\">hướng dẫn cài đặt</a> cho giao diện dòng lệnh (CLI) của %strên hệ điều hành Linux."
-
-#: ../includes/provider.php:82
-#, php-format
-msgid "Unable to execute %s binary found at: %s"
-msgstr "Không thể thực thi tệp nhị phân %s được tìm thấy tại: %s"
-
-#: ../includes/provider.php:83
-msgid "Check that binary is executable and permissions exist in raspap.sudoers"
-msgstr "Kiểm tra xem tệp nhị phân có thể thực thi được không và xem có quyền truy cập trong tệp raspap.sudoers hay không"
-
-#: ../includes/provider.php:128
-#, php-format
-msgid "Attempting to connect to %s"
-msgstr "Đang cố gắng kết nối với %s"
-
-#: ../includes/provider.php:331
-msgid "Select a country..."
-msgstr "Chọn quốc gia..."
-
-#: ../includes/provider.php:400
-#, php-format
-msgid "Account information not available from %s's Linux CLI."
-msgstr "Thông tin tài khoản không thể truy cập được từ giao diện dòng lệnh Linux của %s."
-
-#: ../includes/footer.php:6
-#, php-format
-msgid "Created by the <a href=\"%s\" target=\"_blank\" rel=\"noopener\">%s</a>"
-msgstr "Được tạo bởi <a href=\"%s\" target=\"_blank\" rel=\"noopener\">%s</a>"
-
-#: ../includes/footer.php:6
-msgid "RaspAP Team"
-msgstr "Nhóm RaspAP"
-
-#: ../includes/footer.php:9
-msgid "Get Insiders"
-msgstr ""
-
-#: ../includes/footer.php:17
-msgid "Session Expired"
-msgstr "Phiên làm việc đã hết hạn"
-
-#: ../includes/footer.php:20
-msgid "Your session has expired. Please login to continue."
-msgstr "Phiên làm việc của bạn đã hết hạn. Vui lòng đăng nhập để tiếp tục."
-
-#: ../includes/footer.php:23 ../templates/login.php:61
-#: ../templates/admin.php:18
-msgid "Login"
-msgstr "Đăng nhập"
-
-#: ../includes/restapi.php:61
-#, php-format
-msgid "RestAPI docs are accessible <a href=\"%s\" target=\"_blank\">here %s</a>"
-msgstr "Bạn có thể truy cập tài liệu về RestAPI <a href=\"%s\" target=\"_blank\">tại đây %s</a>"
-
-#: ../includes/functions.php:1131
-#, php-format
-msgid "Too many failed logins. Try again in %d minute."
-msgid_plural "Too many failed logins. Try again in %d minutes."
-msgstr[0] ""
-
-#: ../includes/functions.php:1242
-#: ../plugins-available/Captive/templates/main.php:51
-#: ../plugins-available/Tailscale/templates/main.php:71
-#: ../templates/wifi_stations/network.php:48 ../templates/provider.php:36
-#: ../templates/restapi.php:46
-msgid "Status"
-msgstr "Trạng thái"
-
-#: ../includes/functions.php:1244 ../src/RaspAP/UI/Sidebar.php:19
-#: ../templates/hostapd.php:14
-msgid "Hotspot"
-msgstr "Điểm phát sóng"
-
-#: ../includes/functions.php:1247
-msgid "Mem Use"
-msgstr "Dung lượng bộ nhớ"
-
-#: ../includes/functions.php:1250
-msgid "CPU"
-msgstr "Bộ xử lý"
-
-#: ../includes/functions.php:1319
-msgid "Open the login page"
-msgstr ""
-
-#: ../includes/functions.php:1322
-msgid "The uplink network needs a login (captive portal). The VPN tunnel can not connect until the login."
-msgstr ""
-
-#: ../includes/functions.php:1324
-msgid "Allow the login for 5 minutes"
-msgstr ""
-
-#: ../includes/functions.php:1326
-msgid "The uplink network needs a login (captive portal). On a device that is connected to the hotspot, open a website that starts with http://. The login page of the network then opens. After the login, the VPN tunnel connects again."
-msgstr ""
-
-#: ../includes/functions.php:1330
-#, php-format
-msgid "The login is allowed until %s."
-msgstr ""
-
-#: ../includes/functions.php:1332
-msgid "End the login now"
-msgstr ""
-
-#: ../includes/dashboard.php:74
-#, php-format
-msgid "%d WLAN %s"
-msgstr "%d WLAN %s"
-
-#: ../includes/dashboard.php:80
-#, php-format
-msgid "%d LAN %s"
-msgstr "%d Mạng LAN %s"
-
-#: ../includes/dashboard.php:92
-#, php-format
-msgid "%d VPN"
-msgid_plural "%d VPNs"
-msgstr[0] ""
-
-#: ../includes/dashboard.php:93
-msgid "VPN"
-msgstr "VPN"
-
-#: ../includes/adblock.php:31
-msgid "Invalid custom IP address found on line "
-msgstr "Phát hiện địa chỉ IP tùy chỉnh không hợp lệ ở dòng "
-
-#: ../includes/adblock.php:35
-msgid "Invalid custom host found on line "
-msgstr "Phát hiện máy chủ tùy chỉnh không hợp lệ ở dòng "
-
-#: ../src/RaspAP/Plugins/PluginInstaller.php:592
-msgid "Installed"
-msgstr "Đã cài đặt"
-
-#: ../src/RaspAP/Plugins/PluginInstaller.php:596
-msgid "Details"
-msgstr "Chi tiết"
+#: ../app/lib/signprint.php:65 ../templates/login.php:54
+#: ../templates/openvpn/general.php:34 ../templates/admin/login.php:21
+#: ../templates/networking/mobile.php:21
+msgid "Password"
+msgstr "Mật khẩu"
 
 #: ../src/RaspAP/UI/Sidebar.php:18 ../templates/dashboard.php:8
 msgid "Dashboard"
 msgstr "Bảng điều khiển"
+
+#: ../src/RaspAP/UI/Sidebar.php:19 ../includes/functions.php:1256
+#: ../templates/hostapd.php:14
+msgid "Hotspot"
+msgstr "Điểm phát sóng"
 
 #: ../src/RaspAP/UI/Sidebar.php:22 ../templates/dhcp.php:14
 msgid "DHCP Server"
@@ -292,8 +60,8 @@ msgstr "Máy chủ DHCP"
 msgid "Ad Blocking"
 msgstr "Chặn quảng cáo"
 
-#: ../src/RaspAP/UI/Sidebar.php:28 ../templates/networking.php:8
-#: ../templates/dashboard.php:24 ../templates/dashboard.php:25
+#: ../src/RaspAP/UI/Sidebar.php:28 ../templates/dashboard.php:24
+#: ../templates/dashboard.php:25 ../templates/networking.php:8
 msgid "Networking"
 msgstr "Kết nối mạng"
 
@@ -317,8 +85,8 @@ msgstr "Lượng dữ liệu sử dụng"
 msgid "RestAPI"
 msgstr "RestAPI"
 
-#: ../src/RaspAP/UI/Sidebar.php:49 ../templates/system.php:7
-#: ../templates/dashboard.php:44 ../templates/dashboard.php:45
+#: ../src/RaspAP/UI/Sidebar.php:49 ../templates/dashboard.php:44
+#: ../templates/dashboard.php:45 ../templates/system.php:7
 msgid "System"
 msgstr "Hệ thống"
 
@@ -338,6 +106,23 @@ msgstr "Không tìm thấy địa chỉ IPv6"
 msgid "client"
 msgid_plural "clients"
 msgstr[0] "khách hàng"
+
+#: ../src/RaspAP/Plugins/PluginInstaller.php:737
+msgid "Installed"
+msgstr "Đã cài đặt"
+
+#: ../src/RaspAP/Plugins/PluginInstaller.php:741
+msgid "Details"
+msgstr "Chi tiết"
+
+#: ../src/RaspAP/Networking/VpnConflict.php:37
+msgid "WireGuard and OpenVPN are both set to send all traffic through their tunnel. Use only one of them at a time."
+msgstr ""
+
+#: ../src/RaspAP/Networking/VpnConflict.php:45
+#, php-format
+msgid "Both connect to the same server (%s), so one tunnel runs through the other."
+msgstr ""
 
 #: ../src/RaspAP/Networking/NetDeviceHandler.php:44
 msgid "Unknown device"
@@ -366,14 +151,69 @@ msgstr ""
 msgid "Settings changed for device %s. Changes will take effect after reconnecting the device."
 msgstr ""
 
-#: ../src/RaspAP/Networking/VpnConflict.php:37
-msgid "WireGuard and OpenVPN are both set to send all traffic through their tunnel. Use only one of them at a time."
-msgstr ""
+#: ../src/RaspAP/Networking/Hotspot/WiFiManager.php:565
+msgid "Signal strength"
+msgstr "Cường độ tín hiệu"
 
-#: ../src/RaspAP/Networking/VpnConflict.php:45
-#, php-format
-msgid "Both connect to the same server (%s), so one tunnel runs through the other."
-msgstr ""
+#: ../src/RaspAP/Networking/Hotspot/HotspotSchedule.php:47
+msgid "Mon"
+msgstr "T2"
+
+#: ../src/RaspAP/Networking/Hotspot/HotspotSchedule.php:48
+msgid "Tue"
+msgstr "T3"
+
+#: ../src/RaspAP/Networking/Hotspot/HotspotSchedule.php:49
+msgid "Wed"
+msgstr "T4"
+
+#: ../src/RaspAP/Networking/Hotspot/HotspotSchedule.php:50
+msgid "Thu"
+msgstr "T5"
+
+#: ../src/RaspAP/Networking/Hotspot/HotspotSchedule.php:51
+msgid "Fri"
+msgstr "T6"
+
+#: ../src/RaspAP/Networking/Hotspot/HotspotSchedule.php:52
+msgid "Sat"
+msgstr "T7"
+
+#: ../src/RaspAP/Networking/Hotspot/HotspotSchedule.php:53
+msgid "Sun"
+msgstr "CN"
+
+#: ../src/RaspAP/Networking/Hotspot/HotspotSchedule.php:72
+msgid "Enter the off and on times of the hotspot schedule as HH:MM"
+msgstr "Nhập giờ tắt và giờ bật của lịch điểm phát sóng theo định dạng HH:MM"
+
+#: ../src/RaspAP/Networking/Hotspot/HotspotSchedule.php:76
+msgid "The off and on times of the hotspot schedule must be different"
+msgstr "Giờ tắt và giờ bật của lịch điểm phát sóng phải khác nhau"
+
+#: ../src/RaspAP/Networking/Hotspot/HotspotSchedule.php:81
+msgid "Invalid day in the hotspot schedule"
+msgstr "Ngày không hợp lệ trong lịch điểm phát sóng"
+
+#: ../src/RaspAP/Networking/Hotspot/HotspotSchedule.php:86
+msgid "Select at least one day for the hotspot schedule"
+msgstr "Chọn ít nhất một ngày cho lịch điểm phát sóng"
+
+#: ../src/RaspAP/Networking/Hotspot/HotspotSchedule.php:155
+msgid "Unable to save the hotspot schedule"
+msgstr "Không thể lưu lịch điểm phát sóng"
+
+#: ../src/RaspAP/Networking/Hotspot/HotspotSchedule.php:160
+msgid "Unable to apply the hotspot schedule"
+msgstr "Không thể áp dụng lịch điểm phát sóng"
+
+#: ../src/RaspAP/Networking/Hotspot/HotspotSchedule.php:164
+msgid "Hotspot schedule saved"
+msgstr "Đã lưu lịch điểm phát sóng"
+
+#: ../src/RaspAP/Networking/Hotspot/HotspotSchedule.php:166
+msgid "Hotspot schedule turned off"
+msgstr "Đã tắt lịch điểm phát sóng"
 
 #: ../src/RaspAP/Networking/Hotspot/HotspotService.php:111
 msgid "WPA and WPA2"
@@ -399,6 +239,18 @@ msgstr "Đã bật (đối với các ứng dụng khách được hỗ trợ)"
 msgid "Required (for supported clients)"
 msgstr "Bắt buộc (đối với các khách hàng được hỗ trợ)"
 
+#: ../src/RaspAP/Networking/Hotspot/DnsmasqManager.php:327
+msgid "A DNS server for the DHCP clients is required when the dnsmasq DNS server is disabled"
+msgstr "Cần có máy chủ DNS cho các máy khách DHCP khi máy chủ DNS của dnsmasq bị tắt"
+
+#: ../src/RaspAP/Networking/Hotspot/DnsmasqManager.php:335
+msgid "Invalid MAC address: "
+msgstr "Địa chỉ MAC không hợp lệ: "
+
+#: ../src/RaspAP/Networking/Hotspot/DnsmasqManager.php:338
+msgid "Duplicate IP address entered: "
+msgstr "Đã nhập địa chỉ IP trùng lặp: "
+
 #: ../src/RaspAP/Networking/Hotspot/HostapdManager.php:40
 msgid "Verbose debugging"
 msgstr "Ghi nhật ký gỡ lỗi chi tiết"
@@ -419,10 +271,6 @@ msgstr "Thông báo"
 msgid "Warning"
 msgstr "Cảnh báo"
 
-#: ../src/RaspAP/Networking/Hotspot/WiFiManager.php:565
-msgid "Signal strength"
-msgstr "Cường độ tín hiệu"
-
 #: ../src/RaspAP/Networking/Hotspot/DhcpcdManager.php:128
 #, php-format
 msgid "DHCP configuration for %s enabled."
@@ -438,6 +286,7 @@ msgid "Metric value configured for the %s interface."
 msgstr "Giá trị hệ mét được cấu hình cho giao diện %s."
 
 #: ../src/RaspAP/Networking/Hotspot/DhcpcdManager.php:228
+#: ../includes/dhcp.php:142 ../includes/networking.php:129
 msgid "Invalid interface name."
 msgstr "Tên giao diện không hợp lệ."
 
@@ -478,13 +327,387 @@ msgstr "Giá trị đơn vị đo lường không hợp lệ, không phải là 
 msgid "DHCP configuration for %s updated."
 msgstr "Đã cập nhật cấu hình DHCP cho %s."
 
-#: ../src/RaspAP/Networking/Hotspot/DnsmasqManager.php:293
-msgid "Invalid MAC address: "
-msgstr "Địa chỉ MAC không hợp lệ: "
+#: ../plugins-available/Tailscale/Tailscale.php:53
+msgid "Tailscale VPN"
+msgstr "VPN Tailscale"
 
-#: ../src/RaspAP/Networking/Hotspot/DnsmasqManager.php:296
-msgid "Duplicate IP address entered: "
-msgstr "Đã nhập địa chỉ IP trùng lặp: "
+#: ../plugins-available/Tailscale/Tailscale.php:238
+#, php-format
+msgid "Expected tailscale binary not found at: %s"
+msgstr "Không tìm thấy tệp nhị phân tailscale dự kiến tại: %s"
+
+#: ../plugins-available/Tailscale/Tailscale.php:239
+#, php-format
+msgid "Visit the <a href=\"%s\" target=\"_blank\">installation instructions</a> or reinstall the Tailscale plugin."
+msgstr "Hãy tham khảo <a href=\"%s\" target=\"_blank\">hướng dẫn cài đặt</a> hoặc cài đặt lại plugin Tailscale."
+
+#: ../plugins-available/Tailscale/Tailscale.php:251
+msgid "A Tailscale VPN exit node extension for RaspAP"
+msgstr "Tiện ích mở rộng nút thoát VPN Tailscale cho RaspAP"
+
+#: ../plugins-available/Tailscale/Tailscale.php:252
+#: ../plugins-available/Wireshark/Wireshark.php:185
+#: ../plugins-available/Captive/Captive.php:133
+msgid "Bill Z"
+msgstr "Bill Z"
+
+#: ../plugins-available/Tailscale/Tailscale.php:395
+#: ../plugins-available/Tailscale/templates/main.php:44
+msgid "Start Tailscale"
+msgstr "Bắt đầu sử dụng Tailscale"
+
+#: ../plugins-available/Tailscale/Tailscale.php:398
+#: ../plugins-available/Tailscale/templates/main.php:4
+#: ../plugins-available/Captive/templates/tabs/clientlist.php:6
+#: ../templates/dashboard.php:12 ../templates/dhcp/summary.php:9
+#: ../templates/networking/devices.php:4 ../templates/networking/general.php:4
+#: ../templates/system/basic.php:63
+msgid "Refresh"
+msgstr "Làm mới"
+
+#: ../plugins-available/Tailscale/Tailscale.php:401
+#, php-format
+msgid "Unable to retrieve Tailscale login. Choose <strong>%s</strong> to continue."
+msgstr "Không thể truy xuất thông tin đăng nhập Tailscale. Vui lòng chọn <strong>%s</strong> để tiếp tục."
+
+#: ../plugins-available/Tailscale/Tailscale.php:781
+msgid "Not connected: Login required."
+msgstr "Chưa kết nối: Cần đăng nhập."
+
+#: ../plugins-available/Tailscale/templates/main.php:7
+msgid "Back"
+msgstr "Quay lại"
+
+#: ../plugins-available/Tailscale/templates/main.php:10
+#: ../plugins-available/Tailscale/templates/main.php:13
+msgid "Next"
+msgstr "Tiếp theo"
+
+#: ../plugins-available/Tailscale/templates/main.php:16
+#: ../plugins-available/Wireshark/templates/main.php:3
+#: ../plugins-available/Captive/templates/main.php:3 ../templates/openvpn.php:3
+#: ../templates/adblock.php:3 ../templates/provider.php:3
+#: ../templates/hostapd.php:3 ../templates/dhcp.php:3
+#: ../templates/wireguard.php:3 ../templates/restapi.php:3
+#: ../templates/admin/general.php:2 ../templates/networking/wlanrouting.php:3
+#: ../templates/networking/mobile.php:29 ../templates/system/theme.php:56
+#: ../templates/system/advanced.php:46 ../templates/system/language.php:11
+msgid "Save settings"
+msgstr "Lưu cài đặt"
+
+#: ../plugins-available/Tailscale/templates/main.php:19
+msgid "Revoke Exit Node"
+msgstr "Hủy bỏ nút thoát"
+
+#: ../plugins-available/Tailscale/templates/main.php:22
+#: ../templates/admin/general.php:4
+msgid "Logout"
+msgstr "Đăng xuất"
+
+#: ../plugins-available/Tailscale/templates/main.php:25
+msgid "Stop Using Exit Node"
+msgstr "Ngừng sử dụng nút thoát"
+
+#: ../plugins-available/Tailscale/templates/main.php:48
+msgid "Stop Tailscale"
+msgstr "Ngừng sử dụng Tailscale"
+
+#: ../plugins-available/Tailscale/templates/main.php:70
+#: ../plugins-available/Wireshark/templates/main.php:45
+#: ../templates/provider.php:35 ../templates/wireguard.php:46
+#: ../templates/restapi.php:45
+msgid "Settings"
+msgstr "Cài đặt"
+
+#: ../plugins-available/Tailscale/templates/main.php:71
+#: ../plugins-available/Captive/templates/main.php:51
+#: ../includes/functions.php:1254 ../templates/provider.php:36
+#: ../templates/restapi.php:46 ../templates/wifi_stations/network.php:48
+msgid "Status"
+msgstr "Trạng thái"
+
+#: ../plugins-available/Tailscale/templates/main.php:72
+#: ../plugins-available/Tailscale/templates/tabs/about.php:3
+#: ../plugins-available/Wireshark/templates/main.php:47
+#: ../plugins-available/Wireshark/templates/tabs/about.php:3
+#: ../plugins-available/Captive/templates/main.php:53
+#: ../plugins-available/Captive/templates/tabs/about.php:3
+#: ../templates/about.php:21
+msgid "About"
+msgstr "Giới thiệu"
+
+#: ../plugins-available/Tailscale/templates/main.php:89
+#: ../plugins-available/Wireshark/templates/main.php:69
+msgid "Information provided by "
+msgstr "Thông tin do "
+
+#: ../plugins-available/Tailscale/templates/dialogs/active.php:1
+msgid "Exit node activated"
+msgstr "Nút thoát đã được kích hoạt"
+
+#: ../plugins-available/Tailscale/templates/dialogs/active.php:4
+#, php-format
+msgid "The device <code>%s</code> is connected with the address <code>%s</code> and offers an <strong>exit node</strong>."
+msgstr "Thiết bị <code>%s</code> được kết nối với địa chỉ <code>%s</code> và cung cấp một <strong>nút thoát</strong>."
+
+#: ../plugins-available/Tailscale/templates/dialogs/active.php:13
+#, php-format
+msgid "See the %s on how to use this exit node with your devices."
+msgstr "Xem hướng dẫn tại %s để biết cách sử dụng nút thoát này với các thiết bị của bạn."
+
+#: ../plugins-available/Tailscale/templates/dialogs/exit.php:1
+msgid "Configure new exit node"
+msgstr "Cấu hình nút thoát mới"
+
+#: ../plugins-available/Tailscale/templates/dialogs/exit.php:3
+#, php-format
+msgid "For security reasons, you must opt in to enable exit node functionality. The first step is to advertise <code>%s</code> as an exit node in your tailnet. In the next step, you'll allow this device to be an exit node."
+msgstr "Vì lý do bảo mật, bạn phải chủ động kích hoạt chức năng nút thoát. Bước đầu tiên là đăng ký <code>%s</code> là một nút thoát trong mạng con của bạn. Trong bước tiếp theo, bạn sẽ cho phép thiết bị này trở thành một nút thoát."
+
+#: ../plugins-available/Tailscale/templates/dialogs/exit.php:10
+#, php-format
+msgid "Advertise <code>%s</code> as an exit node"
+msgstr "Quảng cáo <code>%s</code> làm nút thoát"
+
+#: ../plugins-available/Tailscale/templates/dialogs/exit.php:12
+msgid "This effectively configures Tailscale  as a VPN to mask your real location, access region-restricted content, or enhance privacy when connecting from untrusted networks."
+msgstr "Điều này giúp cấu hình Tailscale thành một mạng VPN để che giấu vị trí thực của bạn, truy cập nội dung bị giới hạn theo khu vực hoặc tăng cường bảo mật khi kết nối từ các mạng không đáng tin cậy."
+
+#: ../plugins-available/Tailscale/templates/dialogs/exit.php:16
+msgid "This option lets Tailscale know your device is ready to route traffic."
+msgstr "Tùy chọn này cho Tailscale biết rằng thiết bị của bạn đã sẵn sàng để định tuyến lưu lượng truy cập."
+
+#: ../plugins-available/Tailscale/templates/dialogs/exit.php:23
+msgid "Enable optimized UDP throughput"
+msgstr "Bật thông lượng UDP được tối ưu hóa"
+
+#: ../plugins-available/Tailscale/templates/dialogs/exit.php:25
+msgid "Recommended for Tailscale exit nodes with Linux 6.2 or later kernels, this uses UDP generic receive offload (GRO) forwarding to reduce CPU overhead."
+msgstr "Được khuyến nghị cho các nút thoát Tailscale chạy nhân Linux 6.2 trở lên, phương pháp này sử dụng tính năng chuyển tiếp UDP Generic Receive Offload (GRO) để giảm tải cho CPU."
+
+#: ../plugins-available/Tailscale/templates/dialogs/exit.php:29
+msgid "This option enables transport layer offloads for better performance."
+msgstr "Tùy chọn này cho phép chuyển giao tác vụ ở lớp truyền tải để nâng cao hiệu suất."
+
+#: ../plugins-available/Tailscale/templates/dialogs/exit.php:36
+#: ../plugins-available/Tailscale/templates/dialogs/config.php:39
+msgid "Choose <strong>Next</strong> to continue."
+msgstr "Nhấn vào \" <strong>Tiếp theo</strong> \" để tiếp tục."
+
+#: ../plugins-available/Tailscale/templates/dialogs/approve.php:1
+msgid "Allow exit node"
+msgstr "Cho phép nút thoát"
+
+#: ../plugins-available/Tailscale/templates/dialogs/approve.php:3
+#, php-format
+msgid "The device <code>%s</code> is pending approval as an exit node."
+msgstr "Thiết bị <code>%s</code> đang chờ phê duyệt để trở thành nút thoát."
+
+#: ../plugins-available/Tailscale/templates/dialogs/approve.php:7
+#: ../plugins-available/Tailscale/templates/dialogs/subnet.php:7
+msgid "Open Tailscale Machines"
+msgstr "Mở các máy Tailscale"
+
+#: ../plugins-available/Tailscale/templates/dialogs/approve.php:12
+#, php-format
+msgid "Locate the <code>%s</code> <strong>Exit Node</strong> badge in the machines list."
+msgstr "Tìm biểu tượng <code>%s</code> biểu tượng <strong>Nút thoát</strong> trong danh sách máy."
+
+#: ../plugins-available/Tailscale/templates/dialogs/approve.php:13
+#, php-format
+msgid "From the %s icon menu of the exit node, open the %s panel."
+msgstr "Từ menu biểu tượng %s của nút thoát, hãy mở bảng điều khiển %s."
+
+#: ../plugins-available/Tailscale/templates/dialogs/approve.php:13
+#: ../plugins-available/Tailscale/templates/dialogs/subnet.php:13
+msgid "Edit route settings"
+msgstr "Chỉnh sửa cài đặt lộ trình"
+
+#: ../plugins-available/Tailscale/templates/dialogs/approve.php:14
+msgid "Enable the <strong>Use as exit node</strong> option."
+msgstr "Bật tùy chọn <strong>“Sử dụng làm nút thoát</strong> ”."
+
+#: ../plugins-available/Tailscale/templates/dialogs/approve.php:19
+#: ../plugins-available/Tailscale/templates/dialogs/subnet.php:19
+msgid "Choose <strong>Next</strong> when you've completed these steps."
+msgstr "Khi đã hoàn tất các bước này, hãy chọn <strong>Tiếp theo</strong>."
+
+#: ../plugins-available/Tailscale/templates/dialogs/select.php:1
+msgid "Select an exit node"
+msgstr "Chọn một nút thoát"
+
+#: ../plugins-available/Tailscale/templates/dialogs/select.php:6
+#, php-format
+msgid "To use <code>%s</code> as a VPN gateway, configure Tailscale to use an exit node. Tailscale's suggested node is indicated with a star."
+msgstr "Để sử dụng <code>%s</code> làm cổng VPN, hãy cấu hình Tailscale để sử dụng một nút thoát. Nút được Tailscale đề xuất được đánh dấu bằng một ngôi sao."
+
+#: ../plugins-available/Tailscale/templates/dialogs/select.php:11
+#, php-format
+msgid "Advertise a <strong>subnet route</strong> for the active <code>%s</code> AP interface"
+msgstr "Quảng bá <strong>tuyến mạng con</strong> cho giao diện <code>%s</code> giao diện AP đang hoạt động"
+
+#: ../plugins-available/Tailscale/templates/dialogs/select.php:13
+msgid "Subnet routes let you extend your Tailscale network (known as a tailnet) to include devices that don't or can't run the Tailscale client."
+msgstr "Các tuyến mạng con cho phép bạn mở rộng mạng Tailscale (còn gọi là tailnet) để bao gồm các thiết bị không chạy hoặc không thể chạy ứng dụng khách Tailscale."
+
+#: ../plugins-available/Tailscale/templates/dialogs/select.php:17
+msgid "A subnet route acts as a gateway between your tailnet and a physical subnet. The subnet of the active AP interface is preconfigured below; edit if necessary."
+msgstr "Một tuyến mạng con đóng vai trò là cổng kết nối giữa mạng tailnet của bạn và một mạng con vật lý. Mạng con của giao diện AP đang hoạt động đã được cấu hình sẵn như dưới đây; hãy chỉnh sửa nếu cần thiết."
+
+#: ../plugins-available/Tailscale/templates/dialogs/select.php:25
+msgid "Route LAN traffic through the exit node."
+msgstr "Chuyển tiếp lưu lượng mạng LAN qua nút đầu ra."
+
+#: ../plugins-available/Tailscale/templates/dialogs/select.php:28
+msgid "This will direct all LAN traffic to go through your exit node only."
+msgstr "Điều này sẽ định hướng toàn bộ lưu lượng mạng LAN chỉ đi qua nút thoát của bạn."
+
+#: ../plugins-available/Tailscale/templates/dialogs/select.php:35
+msgid "Use Tailscale DNS settings (default)."
+msgstr "Sử dụng cài đặt DNS của Tailscale (mặc định)."
+
+#: ../plugins-available/Tailscale/templates/dialogs/select.php:38
+msgid "Uncheck to use local DNS. This sets <code>--accept-dns=false</code>."
+msgstr "Bỏ chọn để sử dụng DNS cục bộ. Thao tác này sẽ thiết lập <code>--accept-dns=false</code>."
+
+#: ../plugins-available/Tailscale/templates/dialogs/select.php:45
+msgid "Do not use Tailscale subnets (default on Linux)."
+msgstr "Không sử dụng các mạng con Tailscale (mặc định trên Linux)."
+
+#: ../plugins-available/Tailscale/templates/dialogs/select.php:48
+msgid "If subnet routes exist for your tailnet, you can route your device's traffic to a subnet router. Enabling this sets <code>--accept-routes=true</code>."
+msgstr "Nếu có các tuyến mạng con dành cho mạng cuối của bạn, bạn có thể định tuyến lưu lượng truy cập của thiết bị đến một bộ định tuyến mạng con. Việc bật tính năng này sẽ thiết lập <code>--accept-routes=true</code>."
+
+#: ../plugins-available/Tailscale/templates/dialogs/select.php:55
+msgid "If keys expire for a device, connections to/from the given endpoint will stop working."
+msgstr "Nếu khóa của một thiết bị hết hạn, các kết nối đến/từ điểm cuối đó sẽ ngừng hoạt động."
+
+#: ../plugins-available/Tailscale/templates/dialogs/select.php:58
+msgid "This option uses <code>--force-reauth</code> to renew the keys for this device."
+msgstr "Tùy chọn này sử dụng <code>--force-reauth</code> để gia hạn khóa cho thiết bị này."
+
+#: ../plugins-available/Tailscale/templates/dialogs/select.php:63
+#, php-format
+msgid "Choose <strong>Next</strong> to configure <code>%s</code> to use the selected exit node with these options."
+msgstr "Chọn <strong>Tiếp theo</strong> để cấu hình <code>%s</code> để sử dụng nút thoát đã chọn với các tùy chọn này."
+
+#: ../plugins-available/Tailscale/templates/dialogs/select.php:66
+msgid "No exit nodes found on your tailnet. Choose <strong>Back</strong> to continue."
+msgstr "Không tìm thấy nút thoát nào trên mạng đuôi của bạn. Chọn <strong>Quay lại</strong> để tiếp tục."
+
+#: ../plugins-available/Tailscale/templates/dialogs/using.php:1
+msgid "Using exit node"
+msgstr "Sử dụng nút thoát"
+
+#: ../plugins-available/Tailscale/templates/dialogs/using.php:5
+#, php-format
+msgid "The device <code>%s</code> is configured to use exit node <code>%s</code>. It has the Tailscale MagicDNS address <code>%s</code>."
+msgstr "Thiết bị <code>%s</code> được cấu hình để sử dụng nút thoát <code>%s</code>. Thiết bị này có địa chỉ Tailscale MagicDNS <code>%s</code>."
+
+#: ../plugins-available/Tailscale/templates/dialogs/subnet.php:1
+msgid "Approve subnet route"
+msgstr "Phê duyệt tuyến mạng con"
+
+#: ../plugins-available/Tailscale/templates/dialogs/subnet.php:3
+#, php-format
+msgid "The device <code>%s</code> is advertising a subnet route. For security reasons, you must opt in to enable this."
+msgstr "Thiết bị <code>%s</code> đang quảng bá một tuyến mạng con. Vì lý do bảo mật, bạn phải chọn tham gia để kích hoạt tính năng này."
+
+#: ../plugins-available/Tailscale/templates/dialogs/subnet.php:12
+#, php-format
+msgid "Locate the <code>%s</code> <strong>Subnets</strong> badge in the machines list."
+msgstr "Tìm biểu tượng <code>%s</code> biểu tượng <strong>Subnets</strong> trong danh sách máy."
+
+#: ../plugins-available/Tailscale/templates/dialogs/subnet.php:13
+#, php-format
+msgid "From the %s icon menu of the device, open the %s panel."
+msgstr "Từ menu biểu tượng %s của thiết bị, hãy mở bảng điều khiển %s."
+
+#: ../plugins-available/Tailscale/templates/dialogs/subnet.php:14
+msgid "Check the IP range box that corresponds to the subnet route you want to advertise, then select <strong>Save</strong>."
+msgstr "Chọn ô phạm vi IP tương ứng với tuyến mạng con mà bạn muốn công bố, sau đó nhấn <strong>Lưu</strong>."
+
+#: ../plugins-available/Tailscale/templates/dialogs/config.php:1
+msgid "Configure device"
+msgstr "Cấu hình thiết bị"
+
+#: ../plugins-available/Tailscale/templates/dialogs/config.php:4
+#, php-format
+msgid "The device <code>%s</code> is connected to your tailnet with the address <code>%s</code>."
+msgstr "Thiết bị <code>%s</code> được kết nối với mạng nội bộ của bạn với địa chỉ <code>%s</code>."
+
+#: ../plugins-available/Tailscale/templates/dialogs/config.php:8
+msgid "By default, Tailscale only routes traffic between the devices on which it's been installed. You can also route all your public internet traffic by configuring a device on your network as an <strong>exit node</strong>"
+msgstr "Theo mặc định, Tailscale chỉ định tuyến lưu lượng giữa các thiết bị đã cài đặt ứng dụng này. Bạn cũng có thể định tuyến toàn bộ lưu lượng internet công cộng bằng cách cấu hình một thiết bị trong mạng của mình làm <strong>nút thoát</strong>"
+
+#: ../plugins-available/Tailscale/templates/dialogs/config.php:10
+msgid "When you route all traffic through an exit node, you're effectively using default routes (0.0.0.0/0, ::/0), similar to how you would if you were using a typical VPN."
+msgstr "Khi bạn định tuyến toàn bộ lưu lượng qua một nút thoát, bạn thực chất đang sử dụng các tuyến mặc định (0.0.0.0/0, ::/0), tương tự như cách bạn sẽ làm nếu sử dụng một mạng VPN thông thường."
+
+#: ../plugins-available/Tailscale/templates/dialogs/config.php:14
+msgid "You have the option of configuring this device as an exit node, or using another exit node in your tailnet."
+msgstr "Bạn có thể thiết lập thiết bị này làm nút thoát hoặc sử dụng một nút thoát khác trong mạng cuối của mình."
+
+#: ../plugins-available/Tailscale/templates/dialogs/config.php:21
+msgid "Select an existing exit node on your tailnet"
+msgstr "Chọn một nút thoát hiện có trên mạng con của bạn"
+
+#: ../plugins-available/Tailscale/templates/dialogs/config.php:23
+msgid "This is a typical configuration if you're using this device as a VPN travel router, for example."
+msgstr "Đây là cấu hình điển hình nếu bạn sử dụng thiết bị này làm bộ định tuyến VPN khi đi du lịch, chẳng hạn."
+
+#: ../plugins-available/Tailscale/templates/dialogs/config.php:30
+msgid "Configure this device as a new exit node"
+msgstr "Cấu hình thiết bị này làm nút thoát mới"
+
+#: ../plugins-available/Tailscale/templates/dialogs/config.php:32
+msgid "By configuring this device as an exit node, public internet traffic from devices connected in your tailnet  will be routed through it."
+msgstr "Khi cấu hình thiết bị này làm nút thoát, lưu lượng truy cập internet công cộng từ các thiết bị kết nối trong mạng nội bộ của bạn sẽ được định tuyến qua thiết bị này."
+
+#: ../plugins-available/Tailscale/templates/dialogs/auth.php:1
+msgid "Login to Tailscale"
+msgstr "Đăng nhập vào Tailscale"
+
+#: ../plugins-available/Tailscale/templates/dialogs/auth.php:2
+#, php-format
+msgid "To connect device %s to your tailnet, choose %s."
+msgstr "Để kết nối thiết bị %s với mạng nội bộ của bạn, hãy chọn %s."
+
+#: ../plugins-available/Tailscale/templates/dialogs/auth.php:2
+#: ../plugins-available/Tailscale/templates/dialogs/auth.php:4
+msgid "Open Tailscale Login"
+msgstr "Đăng nhập Tailscale"
+
+#: ../plugins-available/Tailscale/templates/dialogs/auth.php:7
+msgid "After logging in, choose <strong>Next</strong> to continue."
+msgstr "Sau khi đăng nhập, hãy chọn <strong>Tiếp theo</strong> để tiếp tục."
+
+#: ../plugins-available/Tailscale/templates/tabs/basic.php:2
+#: ../plugins-available/Wireshark/templates/tabs/basic.php:2
+#: ../plugins-available/Captive/templates/tabs/basic.php:5
+#: ../templates/admin/general.php:14 ../templates/hostapd/basic.php:2
+msgid "Basic settings"
+msgstr "Cài đặt cơ bản"
+
+#: ../plugins-available/Tailscale/templates/tabs/about.php:5
+#: ../plugins-available/Wireshark/templates/tabs/about.php:5
+#: ../plugins-available/Captive/templates/tabs/about.php:5
+msgid "was created by"
+msgstr "được tạo ra bởi"
+
+#: ../plugins-available/Tailscale/templates/tabs/about.php:8
+#: ../plugins-available/Wireshark/templates/tabs/about.php:8
+#: ../plugins-available/Captive/templates/tabs/about.php:8
+msgid "Plugin description"
+msgstr "Mô tả plugin"
+
+#: ../plugins-available/Tailscale/templates/tabs/status.php:3
+msgid "Tailnet status"
+msgstr "Tình trạng mạng Tailnet"
+
+#: ../plugins-available/Tailscale/templates/tabs/status.php:4
+msgid "Current <code>tailnet</code> status is displayed below."
+msgstr "Tình trạng hiện tại <code>của mạng đuôi</code> được hiển thị bên dưới."
 
 #: ../plugins-available/Wireshark/Wireshark.php:48
 msgid "Wireshark"
@@ -519,12 +742,6 @@ msgstr "Hãy tham khảo <a href=\"%s\" target=\"_blank\">hướng dẫn cài đ
 msgid "A Wireshark (TShark) CLI packet capture for RaspAP"
 msgstr "Một công cụ ghi lại gói tin qua dòng lệnh Wireshark (TShark) dành cho RaspAP"
 
-#: ../plugins-available/Wireshark/Wireshark.php:185
-#: ../plugins-available/Captive/Captive.php:133
-#: ../plugins-available/Tailscale/Tailscale.php:252
-msgid "Bill Z"
-msgstr "Bill Z"
-
 #: ../plugins-available/Wireshark/Wireshark.php:244
 msgid "TShark settings saved successfully"
 msgstr "Cài đặt TShark đã được lưu thành công"
@@ -548,34 +765,80 @@ msgstr "Tệp \"%s\" đã được xóa thành công"
 msgid "Failed to delete file \"%s\""
 msgstr "Không thể xóa tệp \"%s\""
 
-#: ../plugins-available/Wireshark/templates/tabs/about.php:3
-#: ../plugins-available/Wireshark/templates/main.php:47
-#: ../plugins-available/Captive/templates/tabs/about.php:3
-#: ../plugins-available/Captive/templates/main.php:53
-#: ../plugins-available/Tailscale/templates/tabs/about.php:3
-#: ../plugins-available/Tailscale/templates/main.php:72
-#: ../templates/about.php:21
-msgid "About"
-msgstr "Giới thiệu"
+#: ../plugins-available/Wireshark/templates/main.php:20
+msgid "Start capture"
+msgstr "Bắt đầu quay"
 
-#: ../plugins-available/Wireshark/templates/tabs/about.php:5
-#: ../plugins-available/Captive/templates/tabs/about.php:5
-#: ../plugins-available/Tailscale/templates/tabs/about.php:5
-msgid "was created by"
-msgstr "được tạo ra bởi"
+#: ../plugins-available/Wireshark/templates/main.php:24
+msgid "Stop capture"
+msgstr "Dừng ghi hình"
 
-#: ../plugins-available/Wireshark/templates/tabs/about.php:8
-#: ../plugins-available/Captive/templates/tabs/about.php:8
-#: ../plugins-available/Tailscale/templates/tabs/about.php:8
-msgid "Plugin description"
-msgstr "Mô tả plugin"
+#: ../plugins-available/Wireshark/templates/main.php:46
+#: ../plugins-available/Wireshark/templates/tabs/capture.php:3
+msgid "Capture files"
+msgstr "Tệp chụp"
 
-#: ../plugins-available/Wireshark/templates/tabs/basic.php:2
-#: ../plugins-available/Captive/templates/tabs/basic.php:5
-#: ../plugins-available/Tailscale/templates/tabs/basic.php:2
-#: ../templates/admin/general.php:14 ../templates/hostapd/basic.php:2
-msgid "Basic settings"
-msgstr "Cài đặt cơ bản"
+#: ../plugins-available/Wireshark/templates/tabs/capture.php:4
+msgid "Capture files generated by <code>tshark</code> are displayed below."
+msgstr "Các tệp được tạo bởi <code>tshark</code> được hiển thị bên dưới."
+
+#: ../plugins-available/Wireshark/templates/tabs/capture.php:10
+msgid "No capture files found in /tmp directory"
+msgstr "Không tìm thấy tệp ghi lại nào trong thư mục /tmp"
+
+#: ../plugins-available/Wireshark/templates/tabs/capture.php:17
+msgid "Filename"
+msgstr "Tên tệp"
+
+#: ../plugins-available/Wireshark/templates/tabs/capture.php:18
+msgid "Size"
+msgstr "Kích thước"
+
+#: ../plugins-available/Wireshark/templates/tabs/capture.php:19
+msgid "Modified"
+msgstr "Đã sửa đổi"
+
+#: ../plugins-available/Wireshark/templates/tabs/capture.php:20
+msgid "Actions"
+msgstr "Hành động"
+
+#: ../plugins-available/Wireshark/templates/tabs/capture.php:38
+msgid "Download file"
+msgstr "Tải xuống tệp"
+
+#: ../plugins-available/Wireshark/templates/tabs/capture.php:47
+msgid "Delete file"
+msgstr "Xóa tệp"
+
+#: ../plugins-available/Wireshark/templates/tabs/capture.php:64
+#, php-format
+msgid "Total: %d file(s), %s"
+msgstr "Tổng cộng: %d tệp, %s"
+
+#: ../plugins-available/Wireshark/templates/tabs/capture.php:80
+msgid "Confirm deletion"
+msgstr "Xác nhận xóa"
+
+#: ../plugins-available/Wireshark/templates/tabs/capture.php:85
+msgid "Are you sure you want to delete this file?"
+msgstr "Bạn có chắc chắn muốn xóa tệp này không?"
+
+#: ../plugins-available/Wireshark/templates/tabs/capture.php:89
+#: ../plugins-available/Captive/templates/main.php:99
+#: ../templates/openvpn.php:79 ../templates/openvpn.php:97
+#: ../templates/admin.php:90 ../templates/admin.php:119
+#: ../templates/system.php:56 ../templates/system.php:74
+#: ../templates/system.php:109 ../templates/system.php:256
+#: ../templates/system.php:295 ../templates/about.php:58
+#: ../templates/wireguard.php:82 ../templates/wireguard.php:100
+msgid "Cancel"
+msgstr "Hủy"
+
+#: ../plugins-available/Wireshark/templates/tabs/capture.php:91
+#: ../templates/openvpn.php:80 ../templates/wireguard.php:83
+#: ../templates/wifi_stations/network.php:115
+msgid "Delete"
+msgstr "Xóa"
 
 #: ../plugins-available/Wireshark/templates/tabs/basic.php:8
 msgid "Capture interface"
@@ -686,7 +949,7 @@ msgid "HTTP/HTTPS"
 msgstr "HTTP/HTTPS"
 
 #: ../plugins-available/Wireshark/templates/tabs/basic.php:120
-#: ../templates/wg/general.php:133
+#: ../templates/wg/general.php:131
 msgid "DNS"
 msgstr "DNS"
 
@@ -701,107 +964,6 @@ msgstr "SSH"
 #: ../plugins-available/Wireshark/templates/tabs/basic.php:129
 msgid "Exclude SSH"
 msgstr "Loại trừ SSH"
-
-#: ../plugins-available/Wireshark/templates/tabs/capture.php:3
-#: ../plugins-available/Wireshark/templates/main.php:46
-msgid "Capture files"
-msgstr "Tệp chụp"
-
-#: ../plugins-available/Wireshark/templates/tabs/capture.php:4
-msgid "Capture files generated by <code>tshark</code> are displayed below."
-msgstr "Các tệp được tạo bởi <code>tshark</code> được hiển thị bên dưới."
-
-#: ../plugins-available/Wireshark/templates/tabs/capture.php:10
-msgid "No capture files found in /tmp directory"
-msgstr "Không tìm thấy tệp ghi lại nào trong thư mục /tmp"
-
-#: ../plugins-available/Wireshark/templates/tabs/capture.php:17
-msgid "Filename"
-msgstr "Tên tệp"
-
-#: ../plugins-available/Wireshark/templates/tabs/capture.php:18
-msgid "Size"
-msgstr "Kích thước"
-
-#: ../plugins-available/Wireshark/templates/tabs/capture.php:19
-msgid "Modified"
-msgstr "Đã sửa đổi"
-
-#: ../plugins-available/Wireshark/templates/tabs/capture.php:20
-msgid "Actions"
-msgstr "Hành động"
-
-#: ../plugins-available/Wireshark/templates/tabs/capture.php:38
-msgid "Download file"
-msgstr "Tải xuống tệp"
-
-#: ../plugins-available/Wireshark/templates/tabs/capture.php:47
-msgid "Delete file"
-msgstr "Xóa tệp"
-
-#: ../plugins-available/Wireshark/templates/tabs/capture.php:64
-#, php-format
-msgid "Total: %d file(s), %s"
-msgstr "Tổng cộng: %d tệp, %s"
-
-#: ../plugins-available/Wireshark/templates/tabs/capture.php:80
-msgid "Confirm deletion"
-msgstr "Xác nhận xóa"
-
-#: ../plugins-available/Wireshark/templates/tabs/capture.php:85
-msgid "Are you sure you want to delete this file?"
-msgstr "Bạn có chắc chắn muốn xóa tệp này không?"
-
-#: ../plugins-available/Wireshark/templates/tabs/capture.php:89
-#: ../plugins-available/Captive/templates/main.php:99
-#: ../templates/wireguard.php:82 ../templates/wireguard.php:100
-#: ../templates/openvpn.php:79 ../templates/openvpn.php:97
-#: ../templates/about.php:58 ../templates/admin.php:90
-#: ../templates/admin.php:119 ../templates/system.php:56
-#: ../templates/system.php:74 ../templates/system.php:109
-#: ../templates/system.php:253
-msgid "Cancel"
-msgstr "Hủy"
-
-#: ../plugins-available/Wireshark/templates/tabs/capture.php:91
-#: ../templates/wireguard.php:83 ../templates/wifi_stations/network.php:115
-#: ../templates/openvpn.php:80
-msgid "Delete"
-msgstr "Xóa"
-
-#: ../plugins-available/Wireshark/templates/main.php:3
-#: ../plugins-available/Captive/templates/main.php:3
-#: ../plugins-available/Tailscale/templates/main.php:16
-#: ../templates/wireguard.php:3 ../templates/dhcp.php:3
-#: ../templates/openvpn.php:3 ../templates/hostapd.php:3
-#: ../templates/provider.php:3 ../templates/restapi.php:3
-#: ../templates/admin/general.php:2 ../templates/adblock.php:3
-#: ../templates/networking/mobile.php:29
-#: ../templates/networking/wlanrouting.php:3
-#: ../templates/system/language.php:11 ../templates/system/theme.php:56
-#: ../templates/system/advanced.php:39
-msgid "Save settings"
-msgstr "Lưu cài đặt"
-
-#: ../plugins-available/Wireshark/templates/main.php:20
-msgid "Start capture"
-msgstr "Bắt đầu quay"
-
-#: ../plugins-available/Wireshark/templates/main.php:24
-msgid "Stop capture"
-msgstr "Dừng ghi hình"
-
-#: ../plugins-available/Wireshark/templates/main.php:45
-#: ../plugins-available/Tailscale/templates/main.php:70
-#: ../templates/wireguard.php:46 ../templates/provider.php:35
-#: ../templates/restapi.php:45
-msgid "Settings"
-msgstr "Cài đặt"
-
-#: ../plugins-available/Wireshark/templates/main.php:69
-#: ../plugins-available/Tailscale/templates/main.php:89
-msgid "Information provided by "
-msgstr "Thông tin do "
 
 #: ../plugins-available/Captive/Captive.php:71
 #: ../plugins-available/Captive/Captive.php:131
@@ -844,8 +1006,199 @@ msgstr "Cài đặt cổng thông tin đã được lưu thành công"
 msgid "Failed to execute ndsctl."
 msgstr "Không thể thực thi ndsctl."
 
+#: ../plugins-available/Captive/templates/main.php:22
+msgid "Stop portal"
+msgstr "Trang chủ"
+
+#: ../plugins-available/Captive/templates/main.php:26
+msgid "Start portal"
+msgstr "Trang chủ"
+
+#: ../plugins-available/Captive/templates/main.php:48 ../templates/admin.php:20
+#: ../templates/hostapd.php:52 ../templates/system.php:17
+msgid "Basic"
+msgstr "Cơ bản"
+
+#: ../plugins-available/Captive/templates/main.php:49
+msgid "Clients"
+msgstr "Khách hàng"
+
+#: ../plugins-available/Captive/templates/main.php:50
+#: ../templates/hostapd.php:54 ../templates/system.php:20
+#: ../templates/dhcp.php:52
+msgid "Advanced"
+msgstr "Nâng cao"
+
+#: ../plugins-available/Captive/templates/main.php:52
+#: ../plugins-available/Captive/templates/tabs/clientlist.php:4
+msgid "Active clients"
+msgstr "Khách hàng đang hoạt động"
+
+#: ../plugins-available/Captive/templates/main.php:79
+msgid "Information provided by nodogsplash"
+msgstr "Thông tin do nodogsplash cung cấp"
+
+#: ../plugins-available/Captive/templates/main.php:90
+msgid "Stop portal service"
+msgstr "Dừng dịch vụ cổng thông tin"
+
+#: ../plugins-available/Captive/templates/main.php:90
+msgid "Start portal service"
+msgstr "Khởi động dịch vụ cổng thông tin"
+
+#: ../plugins-available/Captive/templates/main.php:95
+msgid "Changing the portal service will momentarily disrupt client traffic. Choose <strong>Proceed</strong> to continue."
+msgstr "Việc thay đổi dịch vụ cổng thông tin sẽ tạm thời làm gián đoạn lưu lượng truy cập của khách hàng. Chọn <strong>Tiếp tục</strong> để tiếp tục."
+
+#: ../plugins-available/Captive/templates/main.php:100
+msgid "Proceed"
+msgstr "Tiếp tục"
+
+#: ../plugins-available/Captive/templates/tabs/advanced.php:5
+#: ../templates/hostapd/advanced.php:2 ../templates/system/advanced.php:3
+msgid "Advanced settings"
+msgstr "Cài đặt nâng cao"
+
+#: ../plugins-available/Captive/templates/tabs/advanced.php:9
+msgid "Gateway IP range"
+msgstr "Phạm vi địa chỉ IP của cổng"
+
+#: ../plugins-available/Captive/templates/tabs/advanced.php:11
+msgid "IP range to manage in CIDR notation. Leave empty for all addresses"
+msgstr "Phạm vi địa chỉ IP cần quản lý theo định dạng CIDR. Để trống nếu muốn áp dụng cho tất cả các địa chỉ"
+
+#: ../plugins-available/Captive/templates/tabs/advanced.php:15
+msgid "Default: 0.0.0.0/0 (all addresses)"
+msgstr "Mặc định: 0.0.0.0/0 (tất cả các địa chỉ)"
+
+#: ../plugins-available/Captive/templates/tabs/advanced.php:21
+msgid "Debug level"
+msgstr "Mức độ gỡ lỗi"
+
+#: ../plugins-available/Captive/templates/tabs/advanced.php:23
+msgid "Amount of logging detail reported by the nodogsplash.service"
+msgstr "Mức độ chi tiết ghi nhật ký được báo cáo bởi dịch vụ nodogsplash.service"
+
+#: ../plugins-available/Captive/templates/tabs/advanced.php:26
+msgid "0 - Errors only"
+msgstr "0 - Chỉ hiển thị lỗi"
+
+#: ../plugins-available/Captive/templates/tabs/advanced.php:29
+msgid "1 - Errors, warnings, infos"
+msgstr "1 - Lỗi, cảnh báo, thông tin"
+
+#: ../plugins-available/Captive/templates/tabs/advanced.php:32
+msgid "2 - Errors, warnings, infos, verbose"
+msgstr "2 - Lỗi, cảnh báo, thông tin, chế độ chi tiết"
+
+#: ../plugins-available/Captive/templates/tabs/advanced.php:35
+msgid "3 - Errors, warnings, infos, verbose, debug"
+msgstr "3 - Lỗi, cảnh báo, thông tin, chế độ chi tiết, chế độ gỡ lỗi"
+
+#: ../plugins-available/Captive/templates/tabs/advanced.php:41
+msgid "Firewall settings"
+msgstr "Cài đặt tường lửa"
+
+#: ../plugins-available/Captive/templates/tabs/advanced.php:49
+msgid "Allow all traffic for authenticated users"
+msgstr "Cho phép tất cả lưu lượng truy cập đối với người dùng đã xác thực"
+
+#: ../plugins-available/Captive/templates/tabs/advanced.php:52
+msgid "When enabled, authenticated users have unrestricted access"
+msgstr "Khi tính năng này được bật, người dùng đã xác thực sẽ có quyền truy cập không giới hạn"
+
+#: ../plugins-available/Captive/templates/tabs/advanced.php:63
+msgid "Allow DNS for pre-authenticated users"
+msgstr "Cho phép DNS đối với người dùng đã được xác thực trước"
+
+#: ../plugins-available/Captive/templates/tabs/advanced.php:66
+msgid "Required for clients to resolve domain names before authentication"
+msgstr "Khách hàng phải giải quyết tên miền trước khi xác thực"
+
+#: ../plugins-available/Captive/templates/tabs/basic.php:9
+msgid "Gateway interface"
+msgstr "Giao diện cổng"
+
+#: ../plugins-available/Captive/templates/tabs/basic.php:10
+msgid "Interface to be managed by the portal"
+msgstr "Giao diện sẽ được quản lý bởi cổng thông tin"
+
+#: ../plugins-available/Captive/templates/tabs/basic.php:12
+msgid "Defaults to the active AP interface, typically <code>wlan0</code>"
+msgstr "Mặc định là giao diện AP đang hoạt động, thường là <code>wlan0</code>"
+
+#: ../plugins-available/Captive/templates/tabs/basic.php:16
+msgid "Gateway name"
+msgstr "Tên cổng"
+
+#: ../plugins-available/Captive/templates/tabs/basic.php:18
+msgid "Name of your gateway (available as $gatewayname variable)"
+msgstr "Tên cổng của bạn (có sẵn dưới dạng biến $gatewayname)"
+
+#: ../plugins-available/Captive/templates/tabs/basic.php:27
+msgid "Gateway address"
+msgstr "Địa chỉ cổng"
+
+#: ../plugins-available/Captive/templates/tabs/basic.php:29
+msgid "IP address of the router. Leave empty for auto-detection"
+msgstr "Địa chỉ IP của bộ định tuyến. Để trống để tự động phát hiện"
+
+#: ../plugins-available/Captive/templates/tabs/basic.php:33
+msgid "Auto-detected from gateway interface if not specified"
+msgstr "Sẽ được tự động phát hiện từ giao diện cổng nếu không được chỉ định"
+
+#: ../plugins-available/Captive/templates/tabs/basic.php:37
+msgid "Gateway port"
+msgstr "Cổng kết nối"
+
+#: ../plugins-available/Captive/templates/tabs/basic.php:39
+msgid "Port for Nodogsplash HTTP server"
+msgstr "Cổng cho máy chủ HTTP Nodogsplash"
+
+#: ../plugins-available/Captive/templates/tabs/clientlist.php:17
+msgid "Client"
+msgstr "Khách hàng"
+
+#: ../plugins-available/Captive/templates/tabs/clientlist.php:21
+msgid "IP"
+msgstr "IP"
+
+#: ../plugins-available/Captive/templates/tabs/clientlist.php:22
+msgid "Token"
+msgstr "Token"
+
+#: ../plugins-available/Captive/templates/tabs/clientlist.php:23
+#: ../templates/networking/diagnostics.php:34 ../templates/wg/peers.php:91
+msgid "Download"
+msgstr "Tải xuống"
+
+#: ../plugins-available/Captive/templates/tabs/clientlist.php:24
+#: ../templates/networking/diagnostics.php:40
+msgid "Upload"
+msgstr "Tải lên"
+
+#: ../plugins-available/Captive/templates/tabs/clientlist.php:25
+msgid "Last activity"
+msgstr "Hoạt động gần đây nhất"
+
+#: ../plugins-available/Captive/templates/tabs/clientlist.php:26
+msgid "Session start"
+msgstr "Bắt đầu phiên làm việc"
+
+#: ../plugins-available/Captive/templates/tabs/clientlist.php:27
+msgid "Session end"
+msgstr "Kết thúc phiên làm việc"
+
+#: ../plugins-available/Captive/templates/tabs/clientlist.php:35
+msgid "Deauthenticate"
+msgstr "Hủy xác thực"
+
+#: ../plugins-available/Captive/templates/tabs/clientlist.php:44
+msgid "No active clients connected."
+msgstr "Không có khách hàng nào đang kết nối."
+
 #: ../plugins-available/Captive/templates/tabs/clients.php:5
-#: ../templates/openvpn/general.php:2 ../templates/openvpn.php:45
+#: ../templates/openvpn.php:45 ../templates/openvpn/general.php:2
 #: ../templates/configure_client.php:21
 msgid "Client settings"
 msgstr "Cài đặt khách hàng"
@@ -947,62 +1300,6 @@ msgstr "Các địa chỉ MAC được phân tách bằng dấu phẩy, giúp b�
 msgid "These devices are not subject to authentication or firewall rules"
 msgstr "Các thiết bị này không phải tuân theo các quy tắc xác thực hoặc tường lửa"
 
-#: ../plugins-available/Captive/templates/tabs/clientlist.php:4
-#: ../plugins-available/Captive/templates/main.php:52
-msgid "Active clients"
-msgstr "Khách hàng đang hoạt động"
-
-#: ../plugins-available/Captive/templates/tabs/clientlist.php:6
-#: ../plugins-available/Tailscale/templates/main.php:4
-#: ../plugins-available/Tailscale/Tailscale.php:425
-#: ../templates/dhcp/summary.php:9 ../templates/dashboard.php:12
-#: ../templates/networking/devices.php:4 ../templates/networking/general.php:4
-#: ../templates/system/basic.php:63
-msgid "Refresh"
-msgstr "Làm mới"
-
-#: ../plugins-available/Captive/templates/tabs/clientlist.php:17
-msgid "Client"
-msgstr "Khách hàng"
-
-#: ../plugins-available/Captive/templates/tabs/clientlist.php:21
-msgid "IP"
-msgstr "IP"
-
-#: ../plugins-available/Captive/templates/tabs/clientlist.php:22
-msgid "Token"
-msgstr "Token"
-
-#: ../plugins-available/Captive/templates/tabs/clientlist.php:23
-#: ../templates/wg/peers.php:73 ../templates/networking/diagnostics.php:34
-msgid "Download"
-msgstr "Tải xuống"
-
-#: ../plugins-available/Captive/templates/tabs/clientlist.php:24
-#: ../templates/networking/diagnostics.php:40
-msgid "Upload"
-msgstr "Tải lên"
-
-#: ../plugins-available/Captive/templates/tabs/clientlist.php:25
-msgid "Last activity"
-msgstr "Hoạt động gần đây nhất"
-
-#: ../plugins-available/Captive/templates/tabs/clientlist.php:26
-msgid "Session start"
-msgstr "Bắt đầu phiên làm việc"
-
-#: ../plugins-available/Captive/templates/tabs/clientlist.php:27
-msgid "Session end"
-msgstr "Kết thúc phiên làm việc"
-
-#: ../plugins-available/Captive/templates/tabs/clientlist.php:35
-msgid "Deauthenticate"
-msgstr "Hủy xác thực"
-
-#: ../plugins-available/Captive/templates/tabs/clientlist.php:44
-msgid "No active clients connected."
-msgstr "Không có khách hàng nào đang kết nối."
-
 #: ../plugins-available/Captive/templates/tabs/status.php:3
 msgid "Portal status"
 msgstr "Trạng thái cổng thông tin"
@@ -1011,839 +1308,510 @@ msgstr "Trạng thái cổng thông tin"
 msgid "Current <code>nodogsplash</code> status is displayed below."
 msgstr "Tình trạng hiện tại <code>của nodogsplash</code> được hiển thị bên dưới."
 
-#: ../plugins-available/Captive/templates/tabs/advanced.php:5
-#: ../templates/system/advanced.php:3 ../templates/hostapd/advanced.php:2
-msgid "Advanced settings"
-msgstr "Cài đặt nâng cao"
+#: ../includes/adblock.php:31
+msgid "Invalid custom IP address found on line "
+msgstr "Phát hiện địa chỉ IP tùy chỉnh không hợp lệ ở dòng "
 
-#: ../plugins-available/Captive/templates/tabs/advanced.php:9
-msgid "Gateway IP range"
-msgstr "Phạm vi địa chỉ IP của cổng"
+#: ../includes/adblock.php:35
+msgid "Invalid custom host found on line "
+msgstr "Phát hiện máy chủ tùy chỉnh không hợp lệ ở dòng "
 
-#: ../plugins-available/Captive/templates/tabs/advanced.php:11
-msgid "IP range to manage in CIDR notation. Leave empty for all addresses"
-msgstr "Phạm vi địa chỉ IP cần quản lý theo định dạng CIDR. Để trống nếu muốn áp dụng cho tất cả các địa chỉ"
+#: ../includes/login.php:45
+msgid "Login failed"
+msgstr "Đăng nhập thất bại"
 
-#: ../plugins-available/Captive/templates/tabs/advanced.php:15
-msgid "Default: 0.0.0.0/0 (all addresses)"
-msgstr "Mặc định: 0.0.0.0/0 (tất cả các địa chỉ)"
+#: ../includes/login.php:71
+msgid "The new password must have at least 8 characters"
+msgstr "Mật khẩu mới phải có ít nhất 8 ký tự"
 
-#: ../plugins-available/Captive/templates/tabs/advanced.php:21
-msgid "Debug level"
-msgstr "Mức độ gỡ lỗi"
+#: ../includes/login.php:74 ../includes/admin.php:26
+msgid "New passwords do not match"
+msgstr "Mật khẩu mới không khớp"
 
-#: ../plugins-available/Captive/templates/tabs/advanced.php:23
-msgid "Amount of logging detail reported by the nodogsplash.service"
-msgstr "Mức độ chi tiết ghi nhật ký được báo cáo bởi dịch vụ nodogsplash.service"
+#: ../includes/login.php:82
+msgid "Failed to save the new password"
+msgstr "Không thể lưu mật khẩu mới"
 
-#: ../plugins-available/Captive/templates/tabs/advanced.php:26
-msgid "0 - Errors only"
-msgstr "0 - Chỉ hiển thị lỗi"
+#: ../includes/admin.php:21
+msgid "Settings cannot be changed in limited privilege user mode"
+msgstr ""
 
-#: ../plugins-available/Captive/templates/tabs/advanced.php:29
-msgid "1 - Errors, warnings, infos"
-msgstr "1 - Lỗi, cảnh báo, thông tin"
+#: ../includes/admin.php:31
+msgid "Old password does not match"
+msgstr "Mật khẩu cũ không khớp"
 
-#: ../plugins-available/Captive/templates/tabs/advanced.php:32
-msgid "2 - Errors, warnings, infos, verbose"
-msgstr "2 - Lỗi, cảnh báo, thông tin, chế độ chi tiết"
+#: ../includes/admin.php:39
+msgid "Username must not be empty"
+msgstr "Tên người dùng không được để trống"
 
-#: ../plugins-available/Captive/templates/tabs/advanced.php:35
-msgid "3 - Errors, warnings, infos, verbose, debug"
-msgstr "3 - Lỗi, cảnh báo, thông tin, chế độ chi tiết, chế độ gỡ lỗi"
+#: ../includes/admin.php:59
+msgid "Admin login failed. Please try again."
+msgstr "Đăng nhập quản trị viên thất bại. Vui lòng thử lại."
 
-#: ../plugins-available/Captive/templates/tabs/advanced.php:41
-msgid "Firewall settings"
-msgstr "Cài đặt tường lửa"
+#: ../includes/admin.php:71
+msgid "Limited privilege user mode enabled"
+msgstr "Đã bật chế độ người dùng với quyền hạn chế"
 
-#: ../plugins-available/Captive/templates/tabs/advanced.php:49
-msgid "Allow all traffic for authenticated users"
-msgstr "Cho phép tất cả lưu lượng truy cập đối với người dùng đã xác thực"
+#: ../includes/admin.php:73
+msgid "Failed to enable limited privilege user mode"
+msgstr "Không thể bật chế độ người dùng với quyền hạn chế"
 
-#: ../plugins-available/Captive/templates/tabs/advanced.php:52
-msgid "When enabled, authenticated users have unrestricted access"
-msgstr "Khi tính năng này được bật, người dùng đã xác thực sẽ có quyền truy cập không giới hạn"
+#: ../includes/provider.php:73
+msgid "No VPN provider is configured"
+msgstr ""
 
-#: ../plugins-available/Captive/templates/tabs/advanced.php:63
-msgid "Allow DNS for pre-authenticated users"
-msgstr "Cho phép DNS đối với người dùng đã được xác thực trước"
-
-#: ../plugins-available/Captive/templates/tabs/advanced.php:66
-msgid "Required for clients to resolve domain names before authentication"
-msgstr "Khách hàng phải giải quyết tên miền trước khi xác thực"
-
-#: ../plugins-available/Captive/templates/tabs/basic.php:9
-msgid "Gateway interface"
-msgstr "Giao diện cổng"
-
-#: ../plugins-available/Captive/templates/tabs/basic.php:10
-msgid "Interface to be managed by the portal"
-msgstr "Giao diện sẽ được quản lý bởi cổng thông tin"
-
-#: ../plugins-available/Captive/templates/tabs/basic.php:12
-msgid "Defaults to the active AP interface, typically <code>wlan0</code>"
-msgstr "Mặc định là giao diện AP đang hoạt động, thường là <code>wlan0</code>"
-
-#: ../plugins-available/Captive/templates/tabs/basic.php:16
-msgid "Gateway name"
-msgstr "Tên cổng"
-
-#: ../plugins-available/Captive/templates/tabs/basic.php:18
-msgid "Name of your gateway (available as $gatewayname variable)"
-msgstr "Tên cổng của bạn (có sẵn dưới dạng biến $gatewayname)"
-
-#: ../plugins-available/Captive/templates/tabs/basic.php:27
-msgid "Gateway address"
-msgstr "Địa chỉ cổng"
-
-#: ../plugins-available/Captive/templates/tabs/basic.php:29
-msgid "IP address of the router. Leave empty for auto-detection"
-msgstr "Địa chỉ IP của bộ định tuyến. Để trống để tự động phát hiện"
-
-#: ../plugins-available/Captive/templates/tabs/basic.php:33
-msgid "Auto-detected from gateway interface if not specified"
-msgstr "Sẽ được tự động phát hiện từ giao diện cổng nếu không được chỉ định"
-
-#: ../plugins-available/Captive/templates/tabs/basic.php:37
-msgid "Gateway port"
-msgstr "Cổng kết nối"
-
-#: ../plugins-available/Captive/templates/tabs/basic.php:39
-msgid "Port for Nodogsplash HTTP server"
-msgstr "Cổng cho máy chủ HTTP Nodogsplash"
-
-#: ../plugins-available/Captive/templates/main.php:22
-msgid "Stop portal"
-msgstr "Trang chủ"
-
-#: ../plugins-available/Captive/templates/main.php:26
-msgid "Start portal"
-msgstr "Trang chủ"
-
-#: ../plugins-available/Captive/templates/main.php:48
-#: ../templates/hostapd.php:52 ../templates/admin.php:20
-#: ../templates/system.php:17
-msgid "Basic"
-msgstr "Cơ bản"
-
-#: ../plugins-available/Captive/templates/main.php:49
-msgid "Clients"
-msgstr "Khách hàng"
-
-#: ../plugins-available/Captive/templates/main.php:50 ../templates/dhcp.php:52
-#: ../templates/hostapd.php:54 ../templates/system.php:20
-msgid "Advanced"
-msgstr "Nâng cao"
-
-#: ../plugins-available/Captive/templates/main.php:79
-msgid "Information provided by nodogsplash"
-msgstr "Thông tin do nodogsplash cung cấp"
-
-#: ../plugins-available/Captive/templates/main.php:90
-msgid "Stop portal service"
-msgstr "Dừng dịch vụ cổng thông tin"
-
-#: ../plugins-available/Captive/templates/main.php:90
-msgid "Start portal service"
-msgstr "Khởi động dịch vụ cổng thông tin"
-
-#: ../plugins-available/Captive/templates/main.php:95
-msgid "Changing the portal service will momentarily disrupt client traffic. Choose <strong>Proceed</strong> to continue."
-msgstr "Việc thay đổi dịch vụ cổng thông tin sẽ tạm thời làm gián đoạn lưu lượng truy cập của khách hàng. Chọn <strong>Tiếp tục</strong> để tiếp tục."
-
-#: ../plugins-available/Captive/templates/main.php:100
-msgid "Proceed"
-msgstr "Tiếp tục"
-
-#: ../plugins-available/Tailscale/templates/dialogs/auth.php:1
-msgid "Login to Tailscale"
-msgstr "Đăng nhập vào Tailscale"
-
-#: ../plugins-available/Tailscale/templates/dialogs/auth.php:2
+#: ../includes/provider.php:77
 #, php-format
-msgid "To connect device %s to your tailnet, choose %s."
-msgstr "Để kết nối thiết bị %s với mạng nội bộ của bạn, hãy chọn %s."
+msgid "Expected %s binary not found at: %s"
+msgstr "Không tìm thấy tệp nhị phân %s tại địa chỉ: %s"
 
-#: ../plugins-available/Tailscale/templates/dialogs/auth.php:2
-#: ../plugins-available/Tailscale/templates/dialogs/auth.php:4
-msgid "Open Tailscale Login"
-msgstr "Đăng nhập Tailscale"
-
-#: ../plugins-available/Tailscale/templates/dialogs/auth.php:7
-msgid "After logging in, choose <strong>Next</strong> to continue."
-msgstr "Sau khi đăng nhập, hãy chọn <strong>Tiếp theo</strong> để tiếp tục."
-
-#: ../plugins-available/Tailscale/templates/dialogs/config.php:1
-msgid "Configure device"
-msgstr "Cấu hình thiết bị"
-
-#: ../plugins-available/Tailscale/templates/dialogs/config.php:4
+#: ../includes/provider.php:78
 #, php-format
-msgid "The device <code>%s</code> is connected to your tailnet with the address <code>%s</code>."
-msgstr "Thiết bị <code>%s</code> được kết nối với mạng nội bộ của bạn với địa chỉ <code>%s</code>."
+msgid "Visit the <a href=\"%s\" target=\"_blank\">installation instructions</a> for %s's Linux CLI."
+msgstr "Hãy tham khảo <a href=\"%s\" target=\"_blank\">hướng dẫn cài đặt</a> cho giao diện dòng lệnh (CLI) của %strên hệ điều hành Linux."
 
-#: ../plugins-available/Tailscale/templates/dialogs/config.php:8
-msgid "By default, Tailscale only routes traffic between the devices on which it's been installed. You can also route all your public internet traffic by configuring a device on your network as an <strong>exit node</strong>"
-msgstr "Theo mặc định, Tailscale chỉ định tuyến lưu lượng giữa các thiết bị đã cài đặt ứng dụng này. Bạn cũng có thể định tuyến toàn bộ lưu lượng internet công cộng bằng cách cấu hình một thiết bị trong mạng của mình làm <strong>nút thoát</strong>"
-
-#: ../plugins-available/Tailscale/templates/dialogs/config.php:10
-msgid "When you route all traffic through an exit node, you're effectively using default routes (0.0.0.0/0, ::/0), similar to how you would if you were using a typical VPN."
-msgstr "Khi bạn định tuyến toàn bộ lưu lượng qua một nút thoát, bạn thực chất đang sử dụng các tuyến mặc định (0.0.0.0/0, ::/0), tương tự như cách bạn sẽ làm nếu sử dụng một mạng VPN thông thường."
-
-#: ../plugins-available/Tailscale/templates/dialogs/config.php:14
-msgid "You have the option of configuring this device as an exit node, or using another exit node in your tailnet."
-msgstr "Bạn có thể thiết lập thiết bị này làm nút thoát hoặc sử dụng một nút thoát khác trong mạng cuối của mình."
-
-#: ../plugins-available/Tailscale/templates/dialogs/config.php:21
-msgid "Select an existing exit node on your tailnet"
-msgstr "Chọn một nút thoát hiện có trên mạng con của bạn"
-
-#: ../plugins-available/Tailscale/templates/dialogs/config.php:23
-msgid "This is a typical configuration if you're using this device as a VPN travel router, for example."
-msgstr "Đây là cấu hình điển hình nếu bạn sử dụng thiết bị này làm bộ định tuyến VPN khi đi du lịch, chẳng hạn."
-
-#: ../plugins-available/Tailscale/templates/dialogs/config.php:30
-msgid "Configure this device as a new exit node"
-msgstr "Cấu hình thiết bị này làm nút thoát mới"
-
-#: ../plugins-available/Tailscale/templates/dialogs/config.php:32
-msgid "By configuring this device as an exit node, public internet traffic from devices connected in your tailnet  will be routed through it."
-msgstr "Khi cấu hình thiết bị này làm nút thoát, lưu lượng truy cập internet công cộng từ các thiết bị kết nối trong mạng nội bộ của bạn sẽ được định tuyến qua thiết bị này."
-
-#: ../plugins-available/Tailscale/templates/dialogs/config.php:39
-#: ../plugins-available/Tailscale/templates/dialogs/exit.php:36
-msgid "Choose <strong>Next</strong> to continue."
-msgstr "Nhấn vào \" <strong>Tiếp theo</strong> \" để tiếp tục."
-
-#: ../plugins-available/Tailscale/templates/dialogs/subnet.php:1
-msgid "Approve subnet route"
-msgstr "Phê duyệt tuyến mạng con"
-
-#: ../plugins-available/Tailscale/templates/dialogs/subnet.php:3
+#: ../includes/provider.php:82
 #, php-format
-msgid "The device <code>%s</code> is advertising a subnet route. For security reasons, you must opt in to enable this."
-msgstr "Thiết bị <code>%s</code> đang quảng bá một tuyến mạng con. Vì lý do bảo mật, bạn phải chọn tham gia để kích hoạt tính năng này."
+msgid "Unable to execute %s binary found at: %s"
+msgstr "Không thể thực thi tệp nhị phân %s được tìm thấy tại: %s"
 
-#: ../plugins-available/Tailscale/templates/dialogs/subnet.php:7
-#: ../plugins-available/Tailscale/templates/dialogs/approve.php:7
-msgid "Open Tailscale Machines"
-msgstr "Mở các máy Tailscale"
+#: ../includes/provider.php:83
+msgid "Check that binary is executable and permissions exist in raspap.sudoers"
+msgstr "Kiểm tra xem tệp nhị phân có thể thực thi được không và xem có quyền truy cập trong tệp raspap.sudoers hay không"
 
-#: ../plugins-available/Tailscale/templates/dialogs/subnet.php:12
+#: ../includes/provider.php:128
 #, php-format
-msgid "Locate the <code>%s</code> <strong>Subnets</strong> badge in the machines list."
-msgstr "Tìm biểu tượng <code>%s</code> biểu tượng <strong>Subnets</strong> trong danh sách máy."
+msgid "Attempting to connect to %s"
+msgstr "Đang cố gắng kết nối với %s"
 
-#: ../plugins-available/Tailscale/templates/dialogs/subnet.php:13
+#: ../includes/provider.php:331
+msgid "Select a country..."
+msgstr "Chọn quốc gia..."
+
+#: ../includes/provider.php:400
 #, php-format
-msgid "From the %s icon menu of the device, open the %s panel."
-msgstr "Từ menu biểu tượng %s của thiết bị, hãy mở bảng điều khiển %s."
+msgid "Account information not available from %s's Linux CLI."
+msgstr "Thông tin tài khoản không thể truy cập được từ giao diện dòng lệnh Linux của %s."
 
-#: ../plugins-available/Tailscale/templates/dialogs/subnet.php:13
-#: ../plugins-available/Tailscale/templates/dialogs/approve.php:13
-msgid "Edit route settings"
-msgstr "Chỉnh sửa cài đặt lộ trình"
-
-#: ../plugins-available/Tailscale/templates/dialogs/subnet.php:14
-msgid "Check the IP range box that corresponds to the subnet route you want to advertise, then select <strong>Save</strong>."
-msgstr "Chọn ô phạm vi IP tương ứng với tuyến mạng con mà bạn muốn công bố, sau đó nhấn <strong>Lưu</strong>."
-
-#: ../plugins-available/Tailscale/templates/dialogs/subnet.php:19
-#: ../plugins-available/Tailscale/templates/dialogs/approve.php:19
-msgid "Choose <strong>Next</strong> when you've completed these steps."
-msgstr "Khi đã hoàn tất các bước này, hãy chọn <strong>Tiếp theo</strong>."
-
-#: ../plugins-available/Tailscale/templates/dialogs/using.php:1
-msgid "Using exit node"
-msgstr "Sử dụng nút thoát"
-
-#: ../plugins-available/Tailscale/templates/dialogs/using.php:5
+#: ../includes/footer.php:6
 #, php-format
-msgid "The device <code>%s</code> is configured to use exit node <code>%s</code>. It has the Tailscale MagicDNS address <code>%s</code>."
-msgstr "Thiết bị <code>%s</code> được cấu hình để sử dụng nút thoát <code>%s</code>. Thiết bị này có địa chỉ Tailscale MagicDNS <code>%s</code>."
+msgid "Created by the <a href=\"%s\" target=\"_blank\" rel=\"noopener\">%s</a>"
+msgstr "Được tạo bởi <a href=\"%s\" target=\"_blank\" rel=\"noopener\">%s</a>"
 
-#: ../plugins-available/Tailscale/templates/dialogs/exit.php:1
-msgid "Configure new exit node"
-msgstr "Cấu hình nút thoát mới"
+#: ../includes/footer.php:6
+msgid "RaspAP Team"
+msgstr "Nhóm RaspAP"
 
-#: ../plugins-available/Tailscale/templates/dialogs/exit.php:3
+#: ../includes/footer.php:9
+msgid "Sponsor"
+msgstr ""
+
+#: ../includes/footer.php:17
+msgid "Session Expired"
+msgstr "Phiên làm việc đã hết hạn"
+
+#: ../includes/footer.php:20
+msgid "Your session has expired. Please login to continue."
+msgstr "Phiên làm việc của bạn đã hết hạn. Vui lòng đăng nhập để tiếp tục."
+
+#: ../includes/footer.php:23 ../templates/login.php:61
+#: ../templates/admin.php:18
+msgid "Login"
+msgstr "Đăng nhập"
+
+#: ../includes/dashboard.php:74
 #, php-format
-msgid "For security reasons, you must opt in to enable exit node functionality. The first step is to advertise <code>%s</code> as an exit node in your tailnet. In the next step, you'll allow this device to be an exit node."
-msgstr "Vì lý do bảo mật, bạn phải chủ động kích hoạt chức năng nút thoát. Bước đầu tiên là đăng ký <code>%s</code> là một nút thoát trong mạng con của bạn. Trong bước tiếp theo, bạn sẽ cho phép thiết bị này trở thành một nút thoát."
+msgid "%d WLAN %s"
+msgstr "%d WLAN %s"
 
-#: ../plugins-available/Tailscale/templates/dialogs/exit.php:10
+#: ../includes/dashboard.php:80
 #, php-format
-msgid "Advertise <code>%s</code> as an exit node"
-msgstr "Quảng cáo <code>%s</code> làm nút thoát"
+msgid "%d LAN %s"
+msgstr "%d Mạng LAN %s"
 
-#: ../plugins-available/Tailscale/templates/dialogs/exit.php:12
-msgid "This effectively configures Tailscale  as a VPN to mask your real location, access region-restricted content, or enhance privacy when connecting from untrusted networks."
-msgstr "Điều này giúp cấu hình Tailscale thành một mạng VPN để che giấu vị trí thực của bạn, truy cập nội dung bị giới hạn theo khu vực hoặc tăng cường bảo mật khi kết nối từ các mạng không đáng tin cậy."
-
-#: ../plugins-available/Tailscale/templates/dialogs/exit.php:16
-msgid "This option lets Tailscale know your device is ready to route traffic."
-msgstr "Tùy chọn này cho Tailscale biết rằng thiết bị của bạn đã sẵn sàng để định tuyến lưu lượng truy cập."
-
-#: ../plugins-available/Tailscale/templates/dialogs/exit.php:23
-msgid "Enable optimized UDP throughput"
-msgstr "Bật thông lượng UDP được tối ưu hóa"
-
-#: ../plugins-available/Tailscale/templates/dialogs/exit.php:25
-msgid "Recommended for Tailscale exit nodes with Linux 6.2 or later kernels, this uses UDP generic receive offload (GRO) forwarding to reduce CPU overhead."
-msgstr "Được khuyến nghị cho các nút thoát Tailscale chạy nhân Linux 6.2 trở lên, phương pháp này sử dụng tính năng chuyển tiếp UDP Generic Receive Offload (GRO) để giảm tải cho CPU."
-
-#: ../plugins-available/Tailscale/templates/dialogs/exit.php:29
-msgid "This option enables transport layer offloads for better performance."
-msgstr "Tùy chọn này cho phép chuyển giao tác vụ ở lớp truyền tải để nâng cao hiệu suất."
-
-#: ../plugins-available/Tailscale/templates/dialogs/approve.php:1
-msgid "Allow exit node"
-msgstr "Cho phép nút thoát"
-
-#: ../plugins-available/Tailscale/templates/dialogs/approve.php:3
+#: ../includes/dashboard.php:92
 #, php-format
-msgid "The device <code>%s</code> is pending approval as an exit node."
-msgstr "Thiết bị <code>%s</code> đang chờ phê duyệt để trở thành nút thoát."
+msgid "%d VPN"
+msgid_plural "%d VPNs"
+msgstr[0] ""
 
-#: ../plugins-available/Tailscale/templates/dialogs/approve.php:12
+#: ../includes/dashboard.php:93
+msgid "VPN"
+msgstr "VPN"
+
+#: ../includes/functions.php:1143
 #, php-format
-msgid "Locate the <code>%s</code> <strong>Exit Node</strong> badge in the machines list."
-msgstr "Tìm biểu tượng <code>%s</code> biểu tượng <strong>Nút thoát</strong> trong danh sách máy."
+msgid "Too many failed logins. Try again in %d minute."
+msgid_plural "Too many failed logins. Try again in %d minutes."
+msgstr[0] "Quá nhiều lần đăng nhập thất bại. Vui lòng thử lại sau %d phút."
 
-#: ../plugins-available/Tailscale/templates/dialogs/approve.php:13
+#: ../includes/functions.php:1259
+msgid "Mem Use"
+msgstr "Dung lượng bộ nhớ"
+
+#: ../includes/functions.php:1262
+msgid "CPU"
+msgstr "Bộ xử lý"
+
+#: ../includes/functions.php:1331
+msgid "Open the login page"
+msgstr ""
+
+#: ../includes/functions.php:1334
+msgid "The uplink network needs a login (captive portal). The VPN tunnel can not connect until the login."
+msgstr ""
+
+#: ../includes/functions.php:1336
+msgid "Allow the login for 5 minutes"
+msgstr ""
+
+#: ../includes/functions.php:1338
+msgid "The uplink network needs a login (captive portal). On a device that is connected to the hotspot, open a website that starts with http://. The login page of the network then opens. After the login, the VPN tunnel connects again."
+msgstr ""
+
+#: ../includes/functions.php:1342
 #, php-format
-msgid "From the %s icon menu of the exit node, open the %s panel."
-msgstr "Từ menu biểu tượng %s của nút thoát, hãy mở bảng điều khiển %s."
+msgid "The login is allowed until %s."
+msgstr ""
 
-#: ../plugins-available/Tailscale/templates/dialogs/approve.php:14
-msgid "Enable the <strong>Use as exit node</strong> option."
-msgstr "Bật tùy chọn <strong>“Sử dụng làm nút thoát</strong> ”."
+#: ../includes/functions.php:1344
+msgid "End the login now"
+msgstr ""
 
-#: ../plugins-available/Tailscale/templates/dialogs/select.php:1
-msgid "Select an exit node"
-msgstr "Chọn một nút thoát"
-
-#: ../plugins-available/Tailscale/templates/dialogs/select.php:6
+#: ../includes/system.php:73
 #, php-format
-msgid "To use <code>%s</code> as a VPN gateway, configure Tailscale to use an exit node. Tailscale's suggested node is indicated with a star."
-msgstr "Để sử dụng <code>%s</code> làm cổng VPN, hãy cấu hình Tailscale để sử dụng một nút thoát. Nút được Tailscale đề xuất được đánh dấu bằng một ngôi sao."
+msgid "Changing log limit size to %s KB"
+msgstr "Thay đổi giới hạn kích thước nhật ký thành %s KB"
 
-#: ../plugins-available/Tailscale/templates/dialogs/select.php:11
+#: ../includes/system.php:81
 #, php-format
-msgid "Advertise a <strong>subnet route</strong> for the active <code>%s</code> AP interface"
-msgstr "Quảng bá <strong>tuyến mạng con</strong> cho giao diện <code>%s</code> giao diện AP đang hoạt động"
+msgid "Invalid value for allowed networks (at most %d IP addresses or networks in CIDR notation)"
+msgstr "Giá trị mạng được phép không hợp lệ (tối đa %d địa chỉ IP hoặc mạng theo ký hiệu CIDR)"
 
-#: ../plugins-available/Tailscale/templates/dialogs/select.php:13
-msgid "Subnet routes let you extend your Tailscale network (known as a tailnet) to include devices that don't or can't run the Tailscale client."
-msgstr "Các tuyến mạng con cho phép bạn mở rộng mạng Tailscale (còn gọi là tailnet) để bao gồm các thiết bị không chạy hoặc không thể chạy ứng dụng khách Tailscale."
-
-#: ../plugins-available/Tailscale/templates/dialogs/select.php:17
-msgid "A subnet route acts as a gateway between your tailnet and a physical subnet. The subnet of the active AP interface is preconfigured below; edit if necessary."
-msgstr "Một tuyến mạng con đóng vai trò là cổng kết nối giữa mạng tailnet của bạn và một mạng con vật lý. Mạng con của giao diện AP đang hoạt động đã được cấu hình sẵn như dưới đây; hãy chỉnh sửa nếu cần thiết."
-
-#: ../plugins-available/Tailscale/templates/dialogs/select.php:25
-msgid "Route LAN traffic through the exit node."
-msgstr "Chuyển tiếp lưu lượng mạng LAN qua nút đầu ra."
-
-#: ../plugins-available/Tailscale/templates/dialogs/select.php:28
-msgid "This will direct all LAN traffic to go through your exit node only."
-msgstr "Điều này sẽ định hướng toàn bộ lưu lượng mạng LAN chỉ đi qua nút thoát của bạn."
-
-#: ../plugins-available/Tailscale/templates/dialogs/select.php:35
-msgid "Use Tailscale DNS settings (default)."
-msgstr "Sử dụng cài đặt DNS của Tailscale (mặc định)."
-
-#: ../plugins-available/Tailscale/templates/dialogs/select.php:38
-msgid "Uncheck to use local DNS. This sets <code>--accept-dns=false</code>."
-msgstr "Bỏ chọn để sử dụng DNS cục bộ. Thao tác này sẽ thiết lập <code>--accept-dns=false</code>."
-
-#: ../plugins-available/Tailscale/templates/dialogs/select.php:45
-msgid "Do not use Tailscale subnets (default on Linux)."
-msgstr "Không sử dụng các mạng con Tailscale (mặc định trên Linux)."
-
-#: ../plugins-available/Tailscale/templates/dialogs/select.php:48
-msgid "If subnet routes exist for your tailnet, you can route your device's traffic to a subnet router. Enabling this sets <code>--accept-routes=true</code>."
-msgstr "Nếu có các tuyến mạng con dành cho mạng cuối của bạn, bạn có thể định tuyến lưu lượng truy cập của thiết bị đến một bộ định tuyến mạng con. Việc bật tính năng này sẽ thiết lập <code>--accept-routes=true</code>."
-
-#: ../plugins-available/Tailscale/templates/dialogs/select.php:55
-msgid "If keys expire for a device, connections to/from the given endpoint will stop working."
-msgstr "Nếu khóa của một thiết bị hết hạn, các kết nối đến/từ điểm cuối đó sẽ ngừng hoạt động."
-
-#: ../plugins-available/Tailscale/templates/dialogs/select.php:58
-msgid "This option uses <code>--force-reauth</code> to renew the keys for this device."
-msgstr "Tùy chọn này sử dụng <code>--force-reauth</code> để gia hạn khóa cho thiết bị này."
-
-#: ../plugins-available/Tailscale/templates/dialogs/select.php:63
+#: ../includes/system.php:85
 #, php-format
-msgid "Choose <strong>Next</strong> to configure <code>%s</code> to use the selected exit node with these options."
-msgstr "Chọn <strong>Tiếp theo</strong> để cấu hình <code>%s</code> để sử dụng nút thoát đã chọn với các tùy chọn này."
+msgid "Your address %s is not in the allowed networks"
+msgstr "Địa chỉ %s của bạn không nằm trong các mạng được phép"
 
-#: ../plugins-available/Tailscale/templates/dialogs/select.php:66
-msgid "No exit nodes found on your tailnet. Choose <strong>Back</strong> to continue."
-msgstr "Không tìm thấy nút thoát nào trên mạng đuôi của bạn. Chọn <strong>Quay lại</strong> để tiếp tục."
-
-#: ../plugins-available/Tailscale/templates/dialogs/active.php:1
-msgid "Exit node activated"
-msgstr "Nút thoát đã được kích hoạt"
-
-#: ../plugins-available/Tailscale/templates/dialogs/active.php:4
+#: ../includes/system.php:111
 #, php-format
-msgid "The device <code>%s</code> is connected with the address <code>%s</code> and offers an <strong>exit node</strong>."
-msgstr "Thiết bị <code>%s</code> được kết nối với địa chỉ <code>%s</code> và cung cấp một <strong>nút thoát</strong>."
+msgid "Changing alert close timeout to %s ms"
+msgstr "Thay đổi thời gian chờ đóng cảnh báo thành %s ms"
 
-#: ../plugins-available/Tailscale/templates/dialogs/active.php:13
+#: ../includes/networking.php:52 ../includes/networking.php:55
+msgid "not configured"
+msgstr "chưa được cấu hình"
+
+#: ../includes/networking.php:143
 #, php-format
-msgid "See the %s on how to use this exit node with your devices."
-msgstr "Xem hướng dẫn tại %s để biết cách sử dụng nút thoát này với các thiết bị của bạn."
+msgid "Attempting to enable routing between %s and %s interfaces"
+msgstr "Đang cố gắng kích hoạt định tuyến giữa các giao diện %s và %s"
 
-#: ../plugins-available/Tailscale/templates/tabs/status.php:3
-msgid "Tailnet status"
-msgstr "Tình trạng mạng Tailnet"
-
-#: ../plugins-available/Tailscale/templates/tabs/status.php:4
-msgid "Current <code>tailnet</code> status is displayed below."
-msgstr "Tình trạng hiện tại <code>của mạng đuôi</code> được hiển thị bên dưới."
-
-#: ../plugins-available/Tailscale/templates/main.php:7
-msgid "Back"
-msgstr "Quay lại"
-
-#: ../plugins-available/Tailscale/templates/main.php:10
-#: ../plugins-available/Tailscale/templates/main.php:13
-msgid "Next"
-msgstr "Tiếp theo"
-
-#: ../plugins-available/Tailscale/templates/main.php:19
-msgid "Revoke Exit Node"
-msgstr "Hủy bỏ nút thoát"
-
-#: ../plugins-available/Tailscale/templates/main.php:22
-#: ../templates/admin/general.php:4
-msgid "Logout"
-msgstr "Đăng xuất"
-
-#: ../plugins-available/Tailscale/templates/main.php:25
-msgid "Stop Using Exit Node"
-msgstr "Ngừng sử dụng nút thoát"
-
-#: ../plugins-available/Tailscale/templates/main.php:44
-#: ../plugins-available/Tailscale/Tailscale.php:422
-msgid "Start Tailscale"
-msgstr "Bắt đầu sử dụng Tailscale"
-
-#: ../plugins-available/Tailscale/templates/main.php:48
-msgid "Stop Tailscale"
-msgstr "Ngừng sử dụng Tailscale"
-
-#: ../plugins-available/Tailscale/Tailscale.php:52
-msgid "Tailscale VPN"
-msgstr "VPN Tailscale"
-
-#: ../plugins-available/Tailscale/Tailscale.php:237
+#: ../includes/networking.php:153
 #, php-format
-msgid "Expected tailscale binary not found at: %s"
-msgstr "Không tìm thấy tệp nhị phân tailscale dự kiến tại: %s"
+msgid "Attempting to restart routing between %s and %s interfaces"
+msgstr "Đang cố gắng khởi động lại quá trình định tuyến giữa các giao diện %s và %s"
 
-#: ../plugins-available/Tailscale/Tailscale.php:238
+#: ../includes/networking.php:157
 #, php-format
-msgid "Visit the <a href=\"%s\" target=\"_blank\">installation instructions</a> or reinstall the Tailscale plugin."
-msgstr "Hãy tham khảo <a href=\"%s\" target=\"_blank\">hướng dẫn cài đặt</a> hoặc cài đặt lại plugin Tailscale."
+msgid "Attempting to disable routing between %s and %s interfaces"
+msgstr "Đang cố gắng vô hiệu hóa định tuyến giữa các giao diện %s và %s"
 
-#: ../plugins-available/Tailscale/Tailscale.php:251
-msgid "A Tailscale VPN exit node extension for RaspAP"
-msgstr "Tiện ích mở rộng nút thoát VPN Tailscale cho RaspAP"
-
-#: ../plugins-available/Tailscale/Tailscale.php:428
+#: ../includes/networking.php:259
 #, php-format
-msgid "Unable to retrieve Tailscale login. Choose <strong>%s</strong> to continue."
-msgstr "Không thể truy xuất thông tin đăng nhập Tailscale. Vui lòng chọn <strong>%s</strong> để tiếp tục."
+msgid "DHCP configuration for %s enabled"
+msgstr "Đã bật cấu hình DHCP cho %s"
 
-#: ../plugins-available/Tailscale/Tailscale.php:808
-msgid "Not connected: Login required."
-msgstr "Chưa kết nối: Cần đăng nhập."
+#: ../includes/networking.php:266
+#, php-format
+msgid "DHCP configuration for %s added"
+msgstr "Đã thêm cấu hình DHCP cho %s"
 
-#: ../templates/wireguard.php:21
-msgid "Stop WireGuard"
-msgstr "Tắt WireGuard"
+#: ../includes/networking.php:272
+#, php-format
+msgid "DHCP configuration for %s updated"
+msgstr "Cấu hình DHCP cho %s đã được cập nhật"
 
-#: ../templates/wireguard.php:25
-msgid "Start WireGuard"
-msgstr "Khởi động WireGuard"
+#: ../includes/networking.php:278
+#, php-format
+msgid "No default DHCP configuration exists for the %s interface"
+msgstr "Không có cấu hình DHCP mặc định nào cho giao diện %s"
 
-#: ../templates/wireguard.php:47 ../templates/wg/peers.php:5
-msgid "Peer"
-msgstr "Đồng nghiệp"
+#: ../includes/networking.php:279
+#, php-format
+msgid "Configure a static IP and DHCP for this interface in DHCP Server settings"
+msgstr "Cấu hình địa chỉ IP tĩnh và DHCP cho giao diện này trong cài đặt Máy chủ DHCP"
 
+#: ../includes/networking.php:313
+#, php-format
+msgid "DHCP configuration for %s removed"
+msgstr ""
+
+#: ../includes/networking.php:315
+#, php-format
+msgid "Failed to remove DHCP configuration for %s"
+msgstr ""
+
+#: ../includes/networking.php:339
+#, php-format
+msgid "Dnsmasq configuration for %s added"
+msgstr ""
+
+#: ../includes/networking.php:358
+#, php-format
+msgid "Dnsmasq configuration for %s removed"
+msgstr ""
+
+#: ../includes/networking.php:360
+#, php-format
+msgid "Failed to remove dnsmasq configuration for %s"
+msgstr ""
+
+#: ../includes/restapi.php:61
+#, php-format
+msgid "RestAPI docs are accessible <a href=\"%s\" target=\"_blank\">here %s</a>"
+msgstr "Bạn có thể truy cập tài liệu về RestAPI <a href=\"%s\" target=\"_blank\">tại đây %s</a>"
+
+#: ../includes/configure_client.php:60 ../templates/wifi_stations.php:75
+#: ../templates/wifi_stations/network.php:45
+#, php-format
+msgid "%s is also the hotspot of this device."
+msgstr ""
+
+#: ../includes/configure_client.php:66
+#, php-format
+msgid "%s is the hotspot of this device."
+msgstr ""
+
+#: ../includes/configure_client.php:178
+#, php-format
+msgid "%s has no passphrase that NetworkManager can use. Enter the passphrase and click Update."
+msgstr ""
+
+#: ../ajax/networking/get_nl80211_band.php:37
+#, php-format
+msgid "The selected interface (%s) has support for the 2.4 GHz wireless band only."
+msgstr "Giao diện đã chọn (%s) chỉ hỗ trợ băng tần không dây 2,4 GHz."
+
+#: ../ajax/networking/get_nl80211_band.php:40
+#, php-format
+msgid "The selected interface (%s) has support for the 5 GHz wireless band only."
+msgstr "Giao diện đã chọn (%s) chỉ hỗ trợ băng tần không dây 5 GHz."
+
+#: ../ajax/networking/get_nl80211_band.php:43
+#, php-format
+msgid "The selected interface (%s) has support for both the 2.4 and 5 GHz wireless bands."
+msgstr "Thiết bị được chọn (%s) hỗ trợ cả hai dải tần số không dây 2,4 GHz và 5 GHz."
+
+#: ../ajax/networking/get_nl80211_band.php:46
+#, php-format
+msgid "The selected interface (%s) does not support wireless mode operation."
+msgstr "Giao diện đã chọn (%s) không hỗ trợ chế độ hoạt động không dây."
+
+#: ../templates/openvpn.php:21
+msgid "Start OpenVPN"
+msgstr "Khởi động OpenVPN"
+
+#: ../templates/openvpn.php:25
+msgid "Stop OpenVPN"
+msgstr "Tắt OpenVPN"
+
+#: ../templates/openvpn.php:46 ../templates/openvpn/configs.php:4
 #: ../templates/wireguard.php:48 ../templates/wg/configs.php:4
-#: ../templates/openvpn/configs.php:4 ../templates/openvpn.php:46
 msgid "Configurations"
 msgstr "Cài đặt"
 
-#: ../templates/wireguard.php:49 ../templates/wg/logging.php:5
-#: ../templates/openvpn/logging.php:3 ../templates/dhcp.php:55
-#: ../templates/openvpn.php:47 ../templates/hostapd.php:55
-#: ../templates/adblock/logging.php:3 ../templates/dhcp/logging.php:3
-#: ../templates/adblock.php:46 ../templates/hostapd/logging.php:3
+#: ../templates/openvpn.php:47 ../templates/adblock.php:46
+#: ../templates/hostapd.php:56 ../templates/dhcp.php:55
+#: ../templates/openvpn/logging.php:3 ../templates/wireguard.php:49
+#: ../templates/dhcp/logging.php:3 ../templates/hostapd/logging.php:3
+#: ../templates/adblock/logging.php:3 ../templates/wg/logging.php:5
 msgid "Logging"
 msgstr "Ghi nhật ký"
 
-#: ../templates/wireguard.php:66
-msgid "Information provided by wireguard"
-msgstr "Thông tin do WireGuard cung cấp"
+#: ../templates/openvpn.php:63
+msgid "Information provided by openvpn"
+msgstr "Thông tin do OpenVPN cung cấp"
 
-#: ../templates/wireguard.php:76
-msgid "Delete WireGuard configuration"
-msgstr "Xóa cấu hình WireGuard"
+#: ../templates/openvpn.php:73
+msgid "Delete OpenVPN client"
+msgstr "Xóa ứng dụng OpenVPN"
 
-#: ../templates/wireguard.php:79
-msgid "Delete this configuration? This cannot be undone."
-msgstr "Xóa cấu hình này? Thao tác này không thể hoàn tác."
+#: ../templates/openvpn.php:76
+msgid "Delete client configuration? This cannot be undone."
+msgstr "Xóa cấu hình khách hàng? Thao tác này không thể hoàn tác."
 
-#: ../templates/wireguard.php:94
-msgid "Activate WireGuard configuration"
-msgstr "Kích hoạt cấu hình WireGuard"
+#: ../templates/openvpn.php:91
+msgid "Activate OpenVPN client"
+msgstr "Kích hoạt ứng dụng OpenVPN"
 
-#: ../templates/wireguard.php:97
-msgid "Activate this configuration? This will restart the wg-quick service."
-msgstr "Bạn có muốn kích hoạt cấu hình này không? Thao tác này sẽ khởi động lại dịch vụ wg-quick."
+#: ../templates/openvpn.php:94
+msgid "Activate client configuration? This will restart the openvpn-client service."
+msgstr "Kích hoạt cấu hình máy khách? Thao tác này sẽ khởi động lại dịch vụ openvpn-client."
 
-#: ../templates/wireguard.php:101 ../templates/openvpn.php:98
+#: ../templates/openvpn.php:98 ../templates/wireguard.php:101
 msgid "Activate"
 msgstr "Kích hoạt"
 
-#: ../templates/wifi_stations/network.php:41 ../templates/wifi_stations.php:73
-#: ../templates/networking/general.php:34
+#: ../templates/adblock.php:20
+msgid "Restart Ad Blocking"
+msgstr "Khởi động lại tính năng chặn quảng cáo"
+
+#: ../templates/adblock.php:24
+msgid "Start Ad Blocking"
+msgstr "Bắt đầu chặn quảng cáo"
+
+#: ../templates/adblock.php:44 ../templates/adblock/general.php:5
+msgid "Blocklist settings"
+msgstr "Cài đặt danh sách chặn"
+
+#: ../templates/adblock.php:45 ../templates/adblock/custom.php:3
+msgid "Custom blocklist"
+msgstr "Danh sách chặn tùy chỉnh"
+
+#: ../templates/adblock.php:63
+msgid "Information provided by adblock"
+msgstr "Thông tin do Adblock cung cấp"
+
+#: ../templates/wifi_stations.php:3
+msgid "No Wifi stations found"
+msgstr "Không tìm thấy điểm truy cập Wi-Fi nào"
+
+#: ../templates/wifi_stations.php:4
+msgid "Click 'Rescan' to search for nearby Wifi stations."
+msgstr "Nhấp vào 'Quét lại' để tìm kiếm các điểm phát sóng Wi-Fi gần đó."
+
+#: ../templates/wifi_stations.php:6
+msgid "Click 'Reinitialize' to force reinitialize <code>wpa_supplicant</code>."
+msgstr "Nhấp vào 'Khởi động lại' để buộc khởi động lại <code>wpa_supplicant</code>."
+
+#: ../templates/wifi_stations.php:10
+msgid "Reinitialize"
+msgstr "Khởi tạo lại"
+
+#: ../templates/wifi_stations.php:18 ../templates/wifi_stations.php:82
+#: ../templates/configure_client.php:12
+msgid "Connected"
+msgstr "Kết nối"
+
+#: ../templates/wifi_stations.php:29
+msgid "Known"
+msgstr "Được biết"
+
+#: ../templates/wifi_stations.php:40
+msgid "Nearby"
+msgstr "Gần đây"
+
+#: ../templates/wifi_stations.php:51
+msgid "Other NetworkManager connections"
+msgstr ""
+
+#: ../templates/wifi_stations.php:52
+msgid "These connections were not created in RaspAP. RaspAP can connect to them, but does not change or delete them."
+msgstr ""
+
+#: ../templates/wifi_stations.php:57 ../templates/dashboard.php:57
+#: ../templates/dashboard.php:63 ../templates/hostapd/basic.php:11
+msgid "SSID"
+msgstr "SSID"
+
+#: ../templates/wifi_stations.php:58
+msgid "Connect automatically"
+msgstr ""
+
+#: ../templates/wifi_stations.php:59
+msgid "Priority"
+msgstr ""
+
+#: ../templates/wifi_stations.php:69
+msgid "Same network as a RaspAP network"
+msgstr ""
+
+#: ../templates/wifi_stations.php:73 ../templates/networking/general.php:34
 #: ../templates/networking/general.php:52
+#: ../templates/wifi_stations/network.php:41
 msgid "Access point"
 msgstr ""
 
-#: ../templates/wifi_stations/network.php:57
-msgid "Not configured"
-msgstr "Chưa được cấu hình"
+#: ../templates/wifi_stations.php:78 ../templates/dhcp/summary.php:55
+#: ../templates/dhcp/summary.php:61
+msgid "Yes"
+msgstr "Đúng vậy"
 
-#: ../templates/wifi_stations/network.php:61 ../templates/hostapd/basic.php:30
-msgid "Channel"
-msgstr "Kênh"
+#: ../templates/wifi_stations.php:78
+msgid "No"
+msgstr ""
 
-#: ../templates/wifi_stations/network.php:70
-msgid "RSSI"
-msgstr "RSSI"
-
-#: ../templates/wifi_stations/network.php:88 ../templates/hostapd.php:53
-msgid "Security"
-msgstr "Bảo mật"
-
-#: ../templates/wifi_stations/network.php:92
-msgid "Passphrase"
-msgstr "Cụm mật khẩu"
-
-#: ../templates/wifi_stations/network.php:105
-#: ../templates/networking/devices.php:55
-msgid "Update"
-msgstr "Cập nhật"
-
-#: ../templates/wifi_stations/network.php:107
-msgid "Disconnect"
-msgstr "Ngắt kết nối"
-
-#: ../templates/wifi_stations/network.php:109 ../templates/wifi_stations.php:84
-#: ../templates/wifi_stations.php:86
+#: ../templates/wifi_stations.php:84 ../templates/wifi_stations.php:86
+#: ../templates/wifi_stations/network.php:109
 msgid "Connect"
 msgstr "Kết nối"
 
-#: ../templates/wifi_stations/network.php:112
-msgid "Add"
-msgstr "Thêm"
+#: ../templates/provider/status.php:3
+#, php-format
+msgid "%s status"
+msgstr "%s trạng thái"
 
-#: ../templates/wg/configs.php:6
-msgid "Currently available WireGuard file configurations are displayed below."
-msgstr "Dưới đây là các tệp cấu hình WireGuard hiện có."
+#: ../templates/provider/status.php:5
+#, php-format
+msgid "Installed Linux CLI: <code>%s</code>"
+msgstr "Đã cài đặt giao diện dòng lệnh Linux: <code>%s</code>"
 
-#: ../templates/wg/configs.php:7
-msgid "Activating a configuration will restart the <code>wg-quick</code> service."
-msgstr "Việc kích hoạt cấu hình sẽ khởi động lại dịch vụ <code>wg-quick</code>."
+#: ../templates/provider/status.php:6
+#, php-format
+msgid "Current <code>%s</code> connection status is displayed below."
+msgstr "Trạng thái kết nối hiện tại <code>%s</code> trạng thái kết nối hiện tại được hiển thị bên dưới."
 
-#: ../templates/wg/peers.php:10
-msgid "Enable peer"
-msgstr "Bật chế độ ngang hàng"
+#: ../templates/provider/general.php:2
+#, php-format
+msgid "%s settings"
+msgstr "%s cài đặt"
 
-#: ../templates/wg/peers.php:13
-msgid "Enable this option to encrypt traffic by creating a tunnel between RaspAP and this peer."
-msgstr "Bật tùy chọn này để mã hóa lưu lượng truy cập bằng cách tạo một đường hầm giữa RaspAP và thiết bị đối tác này."
-
-#: ../templates/wg/peers.php:14
-msgid "This option adds <code>client.conf</code> to the WireGuard configuration."
-msgstr "Tùy chọn này sẽ thêm tệ <code>p client.conf</code> vào cấu hình WireGuard."
-
-#: ../templates/wg/peers.php:20
-msgid "Peer public key"
-msgstr "Khóa công khai của đối tác"
-
-#: ../templates/wg/peers.php:31 ../templates/wg/general.php:125
-msgid "Local Port"
-msgstr "Cảng địa phương"
-
-#: ../templates/wg/peers.php:38 ../templates/wg/general.php:129
-#: ../templates/dhcp/clients.php:20 ../templates/dhcp/settings.php:39
-#: ../templates/dashboard.php:54 ../templates/dashboard.php:60
-#: ../templates/networking/general.php:13
-msgid "IP Address"
-msgstr "Địa chỉ IP"
-
-#: ../templates/wg/peers.php:45
-msgid "Endpoint address"
-msgstr "Địa chỉ điểm cuối"
-
-#: ../templates/wg/peers.php:52
-msgid "Allowed IPs"
-msgstr "Các địa chỉ IP được phép"
-
-#: ../templates/wg/peers.php:59
-msgid "Persistent keepalive"
-msgstr "Giữ kết nối liên tục"
-
-#: ../templates/wg/peers.php:70
-msgid "Scan this QR code with your client to connect to this tunnel"
-msgstr "Hãy quét mã QR này bằng ứng dụng của bạn để kết nối với đường hầm này"
-
-#: ../templates/wg/peers.php:71
-msgid "or download the <code>client.conf</code> file to your device."
-msgstr "hoặc tải tệp <code>client.conf</code> về thiết bị của bạn."
-
-#: ../templates/wg/logging.php:6
-msgid "Enable this option to display an updated <code>wg-quick</code> debug log."
-msgstr "Bật tùy chọn này để hiển thị nhật ký gỡ lỗi <code>wg-quick</code> đã được cập nhật."
-
-#: ../templates/wg/logging.php:9 ../templates/hostapd/logging.php:9
-msgid "Logfile output"
-msgstr "Nội dung tệp nhật ký"
-
-#: ../templates/wg/general.php:5
-msgid "Tunnel settings"
-msgstr "Cài đặt đường hầm"
-
-#: ../templates/wg/general.php:8 ../templates/openvpn/general.php:8
-#: ../templates/provider/general.php:9
+#: ../templates/provider/general.php:9 ../templates/openvpn/general.php:8
+#: ../templates/wg/general.php:8
 msgid "IPv4 Address"
 msgstr "Địa chỉ IPv4"
 
-#: ../templates/wg/general.php:12
-msgid "Configuration Method"
-msgstr "Phương pháp cấu hình"
+#: ../templates/provider/general.php:24
+msgid "Account details"
+msgstr "Thông tin tài khoản"
 
-#: ../templates/wg/general.php:15
-msgid "Upload file"
-msgstr "Tải lên tệp"
+#: ../templates/provider/general.php:28
+msgid "My account"
+msgstr "Tài khoản của tôi"
 
-#: ../templates/wg/general.php:19
-msgid "Create manually"
-msgstr "Tạo thủ công"
+#: ../templates/provider/general.php:36
+msgid "Server location"
+msgstr "Vị trí máy chủ"
 
-#: ../templates/wg/general.php:27
-msgid "Upload a WireGuard config"
-msgstr "Tải lên tệp cấu hình WireGuard"
+#: ../templates/provider/general.php:38
+msgid "Choosing <strong>Save settings</strong> will connect to the selected country."
+msgstr "Khi chọn \" <strong>Lưu cài đặt</strong> \", hệ thống sẽ kết nối với quốc gia đã chọn."
 
-#: ../templates/wg/general.php:29
-msgid "This option uploads and installs an existing WireGuard <code>.conf</code> file on this device."
-msgstr "Tùy chọn này sẽ tải lên và cài đặt tệp <code>.conf</code> của WireGuard đã có sẵn trên thiết bị này."
+#: ../templates/provider/general.php:41
+#, php-format
+msgid "Choosing <strong>Connect %s</strong> will connect to a recommended server."
+msgstr "Chọn <strong>Connect %s</strong> sẽ kết nối với máy chủ được đề xuất."
 
-#: ../templates/wg/general.php:38
-msgid "Apply iptables rules to the selected interface"
-msgstr "Áp dụng các quy tắc iptables cho giao diện đã chọn"
+#: ../templates/provider/general.php:43
+msgid "Country"
+msgstr "Quốc gia"
 
-#: ../templates/wg/general.php:39
-msgid "Recommended if you wish to forward network traffic from the wg0 interface to clients connected on a desired interface. The active AP interface is the default."
-msgstr "Được khuyến nghị nếu bạn muốn chuyển tiếp lưu lượng mạng từ giao diện wg0 sang các thiết bị khách kết nối với giao diện mong muốn. Giao diện AP đang hoạt động là giao diện mặc định."
+#: ../templates/restapi/status.php:3
+msgid "RestAPI status"
+msgstr "Trạng thái RestAPI"
 
-#: ../templates/wg/general.php:41
-msgid "This option adds <strong>iptables</strong> <code>Postup</code> and <code>PostDown</code> rules for the interface selected below."
-msgstr "Tùy chọn này sẽ thêm các quy tắc <code>Postup</code> và <code>PostDown</code> <strong>của iptables</strong> cho giao diện được chọn bên dưới."
+#: ../templates/restapi/status.php:4
+msgid "Current <code>restapi.service</code> status is displayed below."
+msgstr "Tình trạng hiện tại của <code>restapi.service</code> được hiển thị bên dưới."
 
-#: ../templates/wg/general.php:50
-msgid "Enable kill switch"
-msgstr "Bật công tắc ngắt khẩn cấp"
+#: ../templates/restapi/general.php:12
+msgid "API Key"
+msgstr "Khóa API"
 
-#: ../templates/wg/general.php:51
-msgid "Recommended if you wish to prevent the flow of unencrypted packets through non-WireGuard interfaces."
-msgstr "Được khuyến nghị nếu bạn muốn ngăn chặn việc truyền các gói tin không được mã hóa qua các giao diện không phải WireGuard."
-
-#: ../templates/wg/general.php:53
-msgid "This option adds <strong>iptables</strong> <code>PostUp</code> and <code>PreDown</code> rules for the configured interface."
-msgstr "Tùy chọn này sẽ thêm các quy tắc <code>PostUp</code> và <code>PreDown</code> <strong>của iptables</strong> cho giao diện đã được cấu hình."
-
-#: ../templates/wg/general.php:59
-msgid "Allow NTP outside the tunnel"
-msgstr ""
-
-#: ../templates/wg/general.php:60
-msgid "Lets the device set its clock while the tunnel is down. A WireGuard handshake fails when the clock is behind."
-msgstr ""
-
-#: ../templates/wg/general.php:65
-msgid "Allow DNS to the uplink DNS servers outside the tunnel"
-msgstr ""
-
-#: ../templates/wg/general.php:66
-msgid "Lets the device resolve names (for example NTP servers) while the tunnel is down. The DNS requests of this device go outside the tunnel. AP clients are not affected."
-msgstr ""
-
-#: ../templates/wg/general.php:71
-msgid "Allow captive portal login"
-msgstr ""
-
-#: ../templates/wg/general.php:72
-msgid "When the uplink network needs a login (for example in a hotel), AP clients can open the login page while the tunnel is down. The dashboard shows a button that allows the login for 5 minutes. During this time, the HTTP and DNS requests of AP clients go outside the tunnel. HTTPS stays blocked, so a login page that uses only HTTPS does not work."
-msgstr ""
-
-#: ../templates/wg/general.php:77
-msgid "Allow the login automatically"
-msgstr ""
-
-#: ../templates/wg/general.php:78
-msgid "Allows the login without a click when the device finds a captive portal, until the tunnel works again. A network that blocks the tunnel and shows a false login page can then see the HTTP and DNS requests of AP clients."
-msgstr ""
-
-#: ../templates/wg/general.php:85 ../templates/openvpn/general.php:64
-msgid "Configuration File"
-msgstr "Tệp cấu hình"
-
-#: ../templates/wg/general.php:88
-msgid "Select WireGuard configuration file (.conf)"
-msgstr "Chọn tệp cấu hình WireGuard (.conf)"
-
-#: ../templates/wg/general.php:98
-msgid "Create a local WireGuard config"
-msgstr "Tạo tệp cấu hình WireGuard cục bộ"
-
-#: ../templates/wg/general.php:102
-msgid "Enable server"
-msgstr "Bật máy chủ"
-
-#: ../templates/wg/general.php:106
-msgid "Enable this option to secure network traffic by creating an encrypted tunnel between RaspAP and configured peers."
-msgstr "Bật tùy chọn này để bảo mật lưu lượng mạng bằng cách tạo một đường hầm mã hóa giữa RaspAP và các thiết bị đối tác đã được cấu hình."
-
-#: ../templates/wg/general.php:107
-msgid "This setting generates a new WireGuard <code>.conf</code> file on this device."
-msgstr "Cài đặt này sẽ tạo một tệp <code>.conf</code> mới của WireGuard trên thiết bị này."
-
-#: ../templates/wg/general.php:114
-msgid "Local public key"
-msgstr "Khóa công khai cục bộ"
-
-#: ../templates/openvpn/configs.php:6
-msgid "Currently available OpenVPN client configurations are displayed below."
-msgstr "Dưới đây là các cấu hình máy khách OpenVPN hiện có."
-
-#: ../templates/openvpn/configs.php:7
-msgid "Activating a configuration will restart the <code>openvpn-client</code> service."
-msgstr "Việc kích hoạt cấu hình sẽ khởi động lại dịch vụ <code>openvpn-client</code>."
-
-#: ../templates/openvpn/logging.php:4
-msgid "Enable this option to log <code>openvpn</code> activity."
-msgstr "Bật tùy chọn này để ghi lại hoạt động <code>của OpenVPN</code>."
-
-#: ../templates/openvpn/logging.php:8
-msgid "Enable logging"
-msgstr "Bật tính năng ghi nhật ký"
-
-#: ../templates/openvpn/logging.php:9 ../templates/dhcp/logging.php:13
-#: ../templates/hostapd/logging.php:10
-msgid "Clear log"
-msgstr "Xóa nhật ký"
-
-#: ../templates/openvpn/general.php:13
-msgid "Authentification Method"
-msgstr "Phương thức xác thực"
-
-#: ../templates/openvpn/general.php:16
-msgid "Username and password"
-msgstr "Tên đăng nhập và mật khẩu"
-
-#: ../templates/openvpn/general.php:20
-msgid "Certificates"
-msgstr "Chứng chỉ"
-
-#: ../templates/openvpn/general.php:26
-msgid "Enter username and password"
-msgstr "Nhập tên người dùng và mật khẩu"
-
-#: ../templates/openvpn/general.php:30 ../templates/login.php:51
-#: ../templates/admin/login.php:12 ../templates/admin/general.php:15
-#: ../templates/networking/mobile.php:17
-msgid "Username"
-msgstr "Tên người dùng"
-
-#: ../templates/openvpn/general.php:34 ../templates/login.php:54
-#: ../templates/admin/login.php:21 ../templates/networking/mobile.php:21
-#: ../app/lib/signprint.php:65
-msgid "Password"
-msgstr "Mật khẩu"
-
-#: ../templates/openvpn/general.php:42
-msgid "Certificates in the configuration file"
-msgstr "Chứng chỉ trong tệp cấu hình"
-
-#: ../templates/openvpn/general.php:44
-msgid "RaspAP supports certificates by including them in the configuration file."
-msgstr "RaspAP hỗ trợ chứng chỉ bằng cách thêm chúng vào tệp cấu hình."
-
-#: ../templates/openvpn/general.php:47
-msgid "Signing certification authority (CA) certificate (e.g. <code>ca.crt</code>): enclosed in <code>&lt;ca> ... &lt;/ca></code> tags."
-msgstr "Chứng chỉ của cơ quan chứng nhận (CA) (ví dụ: <code>ca.crt</code>): được đính kèm trong các thẻ <code> `&lt;ca>` ... ` &lt;/ca>`</code>."
-
-#: ../templates/openvpn/general.php:48
-msgid "Client certificate (public key) (e.g. <code>client.crt</code>): enclosed in <code>&lt;cert> ... &lt;/cert></code> tags."
-msgstr "Chứng chỉ khách hàng (khóa công khai) (ví dụ: <code>client.crt</code>): được bao gồm trong các thẻ <code> `&lt;cert> ...` và ` &lt;/cert></code> `."
-
-#: ../templates/openvpn/general.php:49
-msgid "Private key of the client certificate (e.g. <code>client.key</code>): enclosed in <code>&lt;key> ... &lt;/key></code> tags."
-msgstr "Khóa riêng của chứng chỉ khách hàng (ví dụ: <code>client.key</code>): được bao gồm trong các thẻ <code> `&lt;key>` ... ` &lt;/key></code> `."
-
-#: ../templates/openvpn/general.php:54
-msgid "Private key password"
-msgstr ""
-
-#: ../templates/openvpn/general.php:56
-msgid "Optional. Required only if the private key in the configuration file is encrypted."
-msgstr ""
-
-#: ../templates/openvpn/general.php:67
-msgid "Select OpenVPN configuration file (.ovpn)"
-msgstr "Chọn tệp cấu hình OpenVPN (.ovpn)"
-
-#: ../templates/dhcp.php:21
-msgid "Stop dnsmasq"
-msgstr "Dừng dnsmasq"
-
-#: ../templates/dhcp.php:24
-msgid "Restart dnsmasq"
-msgstr "Khởi động lại dnsmasq"
-
-#: ../templates/dhcp.php:28
-msgid "Start dnsmasq"
-msgstr "Khởi động dnsmasq"
-
-#: ../templates/dhcp.php:50 ../templates/networking.php:20
-#: ../templates/dhcp/summary.php:2
-msgid "Summary"
-msgstr "Tóm tắt"
-
-#: ../templates/dhcp.php:51
-msgid "Server settings"
-msgstr "Cài đặt máy chủ"
-
-#: ../templates/dhcp.php:53
-msgid "Static Leases"
-msgstr "Hợp đồng thuê cố định"
-
-#: ../templates/dhcp.php:54 ../templates/dhcp/clients.php:2
-msgid "Client list"
-msgstr "Danh sách khách hàng"
-
-#: ../templates/dhcp.php:72
-msgid "Information provided by Dnsmasq"
-msgstr "Thông tin do Dnsmasq cung cấp"
+#: ../templates/restapi/general.php:17
+msgid "Please provide a valid API key."
+msgstr "Vui lòng cung cấp một khóa API hợp lệ."
 
 #: ../templates/login.php:14
 msgid "Set a new password"
@@ -1867,7 +1835,13 @@ msgstr "Nhập lại mật khẩu mới"
 
 #: ../templates/login.php:41
 msgid "Save password"
-msgstr ""
+msgstr "Lưu mật khẩu"
+
+#: ../templates/login.php:51 ../templates/openvpn/general.php:30
+#: ../templates/admin/login.php:12 ../templates/admin/general.php:15
+#: ../templates/networking/mobile.php:17
+msgid "Username"
+msgstr "Tên người dùng"
 
 #: ../templates/login.php:62
 msgid "Forgot password"
@@ -1876,166 +1850,6 @@ msgstr "Quên mật khẩu"
 #: ../templates/login.php:64
 msgid "Scan for Login Help"
 msgstr "Quét để nhận trợ giúp đăng nhập"
-
-#: ../templates/networking.php:22
-msgid "Devices"
-msgstr "Thiết bị"
-
-#: ../templates/networking.php:23
-msgid "Mobile Data"
-msgstr "Dữ liệu di động"
-
-#: ../templates/networking.php:24
-msgid "WLAN Routing"
-msgstr "Định tuyến WLAN"
-
-#: ../templates/networking.php:25
-msgid "Diagnostics"
-msgstr "Chẩn đoán"
-
-#: ../templates/networking.php:41
-msgid "Information provided by /sys/class/net"
-msgstr "Thông tin được cung cấp bởi /sys/class/net"
-
-#: ../templates/openvpn.php:21
-msgid "Start OpenVPN"
-msgstr "Khởi động OpenVPN"
-
-#: ../templates/openvpn.php:25
-msgid "Stop OpenVPN"
-msgstr "Tắt OpenVPN"
-
-#: ../templates/openvpn.php:63
-msgid "Information provided by openvpn"
-msgstr "Thông tin do OpenVPN cung cấp"
-
-#: ../templates/openvpn.php:73
-msgid "Delete OpenVPN client"
-msgstr "Xóa ứng dụng OpenVPN"
-
-#: ../templates/openvpn.php:76
-msgid "Delete client configuration? This cannot be undone."
-msgstr "Xóa cấu hình khách hàng? Thao tác này không thể hoàn tác."
-
-#: ../templates/openvpn.php:91
-msgid "Activate OpenVPN client"
-msgstr "Kích hoạt ứng dụng OpenVPN"
-
-#: ../templates/openvpn.php:94
-msgid "Activate client configuration? This will restart the openvpn-client service."
-msgstr "Kích hoạt cấu hình máy khách? Thao tác này sẽ khởi động lại dịch vụ openvpn-client."
-
-#: ../templates/about.php:22
-msgid "Sponsors"
-msgstr ""
-
-#: ../templates/about.php:23
-msgid "Contributing"
-msgstr "Đóng góp"
-
-#: ../templates/about.php:48 ../templates/about/general.php:11
-msgid "Check for update"
-msgstr "Kiểm tra bản cập nhật"
-
-#: ../templates/about.php:51
-msgid "New release check in progress..."
-msgstr "Đang tiến hành kiểm tra bản phát hành mới..."
-
-#: ../templates/about.php:54
-msgid "A new release is available: Version"
-msgstr "Phiên bản mới đã được phát hành: Phiên bản"
-
-#: ../templates/about.php:55
-msgid "Installed version is the latest release."
-msgstr "Phiên bản đã cài đặt là phiên bản mới nhất."
-
-#: ../templates/about.php:56
-msgid "Install this update now?"
-msgstr "Bạn có muốn cài đặt bản cập nhật này ngay bây giờ không?"
-
-#: ../templates/about.php:57
-msgid "Unable to check for updates. Verify your internet connection and try again."
-msgstr ""
-
-#: ../templates/about.php:58 ../templates/about.php:59
-#: ../templates/about.php:86 ../templates/system.php:271
-msgid "OK"
-msgstr "Được rồi"
-
-#: ../templates/about.php:71
-msgid "Update in progress"
-msgstr "Đang cập nhật"
-
-#: ../templates/about.php:74
-msgid "Application is being updated..."
-msgstr "Ứng dụng đang được cập nhật..."
-
-#: ../templates/about.php:75
-msgid "Configuring update"
-msgstr "Cấu hình cập nhật"
-
-#: ../templates/about.php:76
-msgid "Updating sources"
-msgstr "Cập nhật nguồn"
-
-#: ../templates/about.php:77
-msgid "Installing package updates"
-msgstr "Cập nhật các gói phần mềm"
-
-#: ../templates/about.php:78
-msgid "Downloading latest files"
-msgstr "Tải xuống các tệp mới nhất"
-
-#: ../templates/about.php:79
-msgid "Installing application"
-msgstr "Cài đặt ứng dụng"
-
-#: ../templates/about.php:80
-msgid "Update complete"
-msgstr "Cập nhật hoàn tất"
-
-#: ../templates/about.php:82
-msgid "An error occurred. Check the log at <code>/tmp/raspap_install.log</code>"
-msgstr "Đã xảy ra lỗi. Vui lòng kiểm tra tệp nhật ký tại <code>/tmp/raspap_install.log</code>"
-
-#: ../templates/about.php:83
-msgid "Success. Refresh this page to confirm the new version."
-msgstr "Thành công. Vui lòng làm mới trang này để xác nhận phiên bản mới."
-
-#: ../templates/hostapd.php:22
-msgid "Start hotspot"
-msgstr "Bật điểm phát sóng"
-
-#: ../templates/hostapd.php:22
-msgid "Starting hotspot"
-msgstr "Kích hoạt điểm phát sóng"
-
-#: ../templates/hostapd.php:26
-msgid "Stop hotspot"
-msgstr "Ngăn chặn điểm nóng"
-
-#: ../templates/hostapd.php:29
-msgid "Restart hotspot"
-msgstr "Khởi động lại điểm phát sóng"
-
-#: ../templates/hostapd.php:29
-msgid "Restarting hotspot"
-msgstr "Khởi động lại điểm phát sóng"
-
-#: ../templates/hostapd.php:73
-msgid "Information provided by hostapd"
-msgstr "Thông tin do hostapd cung cấp"
-
-#: ../templates/hostapd.php:87
-msgid "Executing RaspAP service start"
-msgstr "Khởi động dịch vụ RaspAP"
-
-#: ../templates/hostapd.php:93 ../templates/system.php:56
-#: ../templates/system.php:74 ../templates/system.php:109
-#: ../templates/system.php:127 ../templates/system.php:159
-#: ../templates/configure_client.php:75
-msgid "Close"
-msgstr "Đóng"
 
 #: ../templates/admin.php:7
 msgid "Authentication"
@@ -2081,6 +1895,144 @@ msgstr "Thao tác này sẽ lưu thông tin đăng nhập của người dùng c
 msgid "Save and logout"
 msgstr "Lưu và đăng xuất"
 
+#: ../templates/provider.php:5
+#, php-format
+msgid "Connect %s"
+msgstr "Kết nối %s"
+
+#: ../templates/provider.php:7
+#, php-format
+msgid "Disconnect %s"
+msgstr "Ngắt kết nối %s"
+
+#: ../templates/provider.php:51
+#, php-format
+msgid "Information provided by %s"
+msgstr "Thông tin được cung cấp bởi %s"
+
+#: ../templates/dashboard.php:24
+msgid "Ethernet"
+msgstr "Ethernet"
+
+#: ../templates/dashboard.php:28 ../templates/dashboard.php:29
+msgid "WiFi Client"
+msgstr "Thiết bị kết nối WiFi"
+
+#: ../templates/dashboard.php:28
+msgid "Repeater"
+msgstr "Bộ lặp"
+
+#: ../templates/dashboard.php:32 ../templates/dashboard.php:33
+msgid "Tethering"
+msgstr "Chia sẻ kết nối"
+
+#: ../templates/dashboard.php:36 ../templates/dashboard.php:37
+msgid "Cellular"
+msgstr "Di động"
+
+#: ../templates/dashboard.php:48
+msgid "Public"
+msgstr "Công khai"
+
+#: ../templates/dashboard.php:49
+msgid "Local"
+msgstr "Địa phương"
+
+#: ../templates/dashboard.php:54 ../templates/dashboard.php:60
+#: ../templates/dhcp/settings.php:39 ../templates/dhcp/clients.php:20
+#: ../templates/networking/general.php:13 ../templates/wg/peers.php:56
+#: ../templates/wg/general.php:127
+msgid "IP Address"
+msgstr "Địa chỉ IP"
+
+#: ../templates/dashboard.php:55 ../templates/dashboard.php:61
+msgid "Netmask"
+msgstr "Mặt nạ mạng"
+
+#: ../templates/dashboard.php:56 ../templates/dashboard.php:62
+#: ../templates/dhcp/clients.php:19
+msgid "MAC Address"
+msgstr "Địa chỉ MAC"
+
+#: ../templates/dashboard.php:75
+msgid "AP"
+msgstr "AP"
+
+#: ../templates/dashboard.php:83
+msgid "Bridged"
+msgstr "Kết nối"
+
+#: ../templates/dashboard.php:91
+msgid "Adblock"
+msgstr "Chặn quảng cáo"
+
+#: ../templates/dashboard.php:108
+msgid "Firewall"
+msgstr "Tường lửa"
+
+#: ../templates/dashboard.php:114
+msgid "5G"
+msgstr "5G"
+
+#: ../templates/dashboard.php:115
+msgid "2.4G"
+msgstr "2,4 GHz"
+
+#: ../templates/dashboard.php:164 ../templates/system.php:40
+msgid "Information provided by raspap.sysinfo"
+msgstr "Thông tin do raspap.sysinfo cung cấp"
+
+#: ../templates/hostapd.php:22
+msgid "Start hotspot"
+msgstr "Bật điểm phát sóng"
+
+#: ../templates/hostapd.php:22
+msgid "Starting hotspot"
+msgstr "Kích hoạt điểm phát sóng"
+
+#: ../templates/hostapd.php:26
+msgid "Stop hotspot"
+msgstr "Ngăn chặn điểm nóng"
+
+#: ../templates/hostapd.php:29
+msgid "Restart hotspot"
+msgstr "Khởi động lại điểm phát sóng"
+
+#: ../templates/hostapd.php:29
+msgid "Restarting hotspot"
+msgstr "Khởi động lại điểm phát sóng"
+
+#: ../templates/hostapd.php:53 ../templates/wifi_stations/network.php:88
+msgid "Security"
+msgstr "Bảo mật"
+
+#: ../templates/hostapd.php:55 ../templates/hostapd/schedule.php:3
+msgid "Schedule"
+msgstr "Lịch"
+
+#: ../templates/hostapd.php:75
+msgid "Information provided by hostapd"
+msgstr "Thông tin do hostapd cung cấp"
+
+#: ../templates/hostapd.php:89
+msgid "Executing RaspAP service start"
+msgstr "Khởi động dịch vụ RaspAP"
+
+#: ../templates/hostapd.php:95 ../templates/system.php:56
+#: ../templates/system.php:74 ../templates/system.php:109
+#: ../templates/system.php:127 ../templates/system.php:159
+#: ../templates/configure_client.php:75
+msgid "Close"
+msgstr "Đóng"
+
+#: ../templates/exception.php:6 ../templates/exception.php:17
+msgid "RaspAP Exception"
+msgstr "Lỗi RaspAP"
+
+#: ../templates/exception.php:20
+msgid "An exception occurred"
+msgstr "Đã xảy ra một lỗi"
+
 #: ../templates/system.php:18
 msgid "Language"
 msgstr "Ngôn ngữ"
@@ -2096,10 +2048,6 @@ msgstr "Công cụ"
 #: ../templates/system.php:23 ../templates/system/plugins.php:3
 msgid "Plugins"
 msgstr "Plugin"
-
-#: ../templates/system.php:40 ../templates/dashboard.php:164
-msgid "Information provided by raspap.sysinfo"
-msgstr "Thông tin do raspap.sysinfo cung cấp"
 
 #: ../templates/system.php:50
 msgid "System reset"
@@ -2221,226 +2169,347 @@ msgstr "Những người làm theo"
 msgid "Non-privileged users"
 msgstr "Người dùng không có quyền truy cập đặc quyền"
 
-#: ../templates/system.php:265
+#: ../templates/system.php:254
+msgid "Uninstall"
+msgstr "Gỡ cài đặt"
+
+#: ../templates/system.php:268
 msgid "Installing plugin"
 msgstr "Cài đặt plugin"
 
-#: ../templates/system.php:268
+#: ../templates/system.php:271
 msgid "Plugin install completed."
 msgstr "Việc cài đặt plugin đã hoàn tất."
 
-#: ../templates/system.php:268
+#: ../templates/system.php:271
 msgid "Plugin installation in progress..."
 msgstr "Đang cài đặt plugin..."
 
-#: ../templates/configure_client.php:12 ../templates/wifi_stations.php:18
-#: ../templates/wifi_stations.php:82
-msgid "Connected"
-msgstr "Kết nối"
+#: ../templates/system.php:274 ../templates/system.php:297
+#: ../templates/about.php:58 ../templates/about.php:59
+#: ../templates/about.php:86
+msgid "OK"
+msgstr "Được rồi"
 
-#: ../templates/configure_client.php:12
-msgid "Disconnected"
-msgstr "Không kết nối"
+#: ../templates/system.php:285
+msgid "Uninstall plugin"
+msgstr "Gỡ cài đặt plugin"
 
-#: ../templates/configure_client.php:24
-msgid "Rescan"
-msgstr "Quét lại"
-
-#: ../templates/configure_client.php:31 ../templates/dhcp/summary.php:18
-#: ../templates/dhcp/settings.php:5 ../templates/networking/devices.php:17
-#: ../templates/networking/general.php:12 ../templates/hostapd/basic.php:5
-msgid "Interface"
-msgstr "Giao diện"
-
-#: ../templates/configure_client.php:34
-msgid "Set"
-msgstr "Bộ"
-
-#: ../templates/configure_client.php:43
-msgid "Reconnect when the uplink stops working"
-msgstr ""
-
-#: ../templates/configure_client.php:44
-msgid "Checks the gateway of the WiFi client uplink every 30 seconds. When the gateway does not answer 3 times in a series, the client connects to the network again. At most one reconnect in 10 minutes."
-msgstr ""
-
-#: ../templates/configure_client.php:59
-msgid "<strong>Note:</strong> WEP access points appear as 'Open'. RaspAP does not currently support connecting to WEP"
-msgstr "<strong>Lưu ý:</strong> Các điểm truy cập WEP sẽ hiển thị là 'Mở'. Hiện tại, RaspAP chưa hỗ trợ kết nối với WEP"
-
-#: ../templates/configure_client.php:69
-msgid "Configuring WiFi Client"
-msgstr "Cấu hình máy khách WiFi"
-
-#: ../templates/configure_client.php:72
-msgid "Configuring Wifi Client Interface..."
-msgstr "Đang cấu hình giao diện máy khách Wi-Fi..."
-
-#: ../templates/about/general.php:8
-msgid "RaspAP"
-msgstr "RaspAP"
-
-#: ../templates/about/general.php:20
+#: ../templates/system.php:289
 #, php-format
-msgid "RaspAP is a co-creation of %1$s and %2$s with the contributions of our %3$s and %4$s. Learn more about joining the project as a %5$s, %6$s or %7$s."
+msgid "Uninstall the %s plugin?"
+msgstr "Gỡ cài đặt plugin %s?"
+
+#: ../templates/system.php:290
+msgid "The plugin's services are stopped and disabled, and its files, JavaScript files and sudoers rules are removed. Packages, repository keys, users and configuration files that the plugin installed are kept."
+msgstr "Các dịch vụ của plugin sẽ bị dừng và vô hiệu hóa, đồng thời các tệp, tệp JavaScript và quy tắc sudoers của plugin sẽ bị xóa. Các gói, khóa kho lưu trữ, người dùng và tệp cấu hình do plugin cài đặt sẽ được giữ lại."
+
+#: ../templates/system.php:292
+msgid "Plugin uninstall completed."
+msgstr "Đã gỡ cài đặt plugin xong."
+
+#: ../templates/system.php:292
+msgid "Plugin uninstall in progress..."
+msgstr "Đang gỡ cài đặt plugin..."
+
+#: ../templates/system.php:296
+msgid "Uninstall now"
+msgstr "Gỡ cài đặt ngay"
+
+#: ../templates/dhcp.php:21
+msgid "Stop dnsmasq"
+msgstr "Dừng dnsmasq"
+
+#: ../templates/dhcp.php:24
+msgid "Restart dnsmasq"
+msgstr "Khởi động lại dnsmasq"
+
+#: ../templates/dhcp.php:28
+msgid "Start dnsmasq"
+msgstr "Khởi động dnsmasq"
+
+#: ../templates/dhcp.php:50 ../templates/networking.php:20
+#: ../templates/dhcp/summary.php:2
+msgid "Summary"
+msgstr "Tóm tắt"
+
+#: ../templates/dhcp.php:51
+msgid "Server settings"
+msgstr "Cài đặt máy chủ"
+
+#: ../templates/dhcp.php:53
+msgid "Static Leases"
+msgstr "Hợp đồng thuê cố định"
+
+#: ../templates/dhcp.php:54 ../templates/dhcp/clients.php:2
+msgid "Client list"
+msgstr "Danh sách khách hàng"
+
+#: ../templates/dhcp.php:72
+msgid "Information provided by Dnsmasq"
+msgstr "Thông tin do Dnsmasq cung cấp"
+
+#: ../templates/about.php:22
+msgid "Sponsors"
 msgstr ""
 
-#: ../templates/about/general.php:23
-msgid "developer community"
-msgstr "cộng đồng nhà phát triển"
+#: ../templates/about.php:23
+msgid "Contributing"
+msgstr "Đóng góp"
 
-#: ../templates/about/general.php:24
-msgid "language translators"
-msgstr "công cụ dịch ngôn ngữ"
+#: ../templates/about.php:48 ../templates/about/general.php:11
+msgid "Check for update"
+msgstr "Kiểm tra bản cập nhật"
 
-#: ../templates/about/general.php:25
-msgid "code contributor"
-msgstr "người đóng góp mã nguồn"
+#: ../templates/about.php:51
+msgid "New release check in progress..."
+msgstr "Đang tiến hành kiểm tra bản phát hành mới..."
 
-#: ../templates/about/general.php:26
-msgid "translator"
-msgstr "người dịch"
+#: ../templates/about.php:54
+msgid "A new release is available: Version"
+msgstr "Phiên bản mới đã được phát hành: Phiên bản"
 
-#: ../templates/about/general.php:27
-msgid "financial sponsor"
-msgstr "nhà tài trợ tài chính"
+#: ../templates/about.php:55
+msgid "Installed version is the latest release."
+msgstr "Phiên bản đã cài đặt là phiên bản mới nhất."
 
-#: ../templates/exception.php:6 ../templates/exception.php:17
-msgid "RaspAP Exception"
-msgstr "Lỗi RaspAP"
+#: ../templates/about.php:56
+msgid "Install this update now?"
+msgstr "Bạn có muốn cài đặt bản cập nhật này ngay bây giờ không?"
 
-#: ../templates/exception.php:20
-msgid "An exception occurred"
-msgstr "Đã xảy ra một lỗi"
-
-#: ../templates/adblock/custom.php:3 ../templates/adblock.php:45
-msgid "Custom blocklist"
-msgstr "Danh sách chặn tùy chỉnh"
-
-#: ../templates/adblock/custom.php:10
-msgid "Enable custom blocklist"
-msgstr "Bật danh sách chặn tùy chỉnh"
-
-#: ../templates/adblock/custom.php:14
-msgid "Define custom hosts to be blocked by entering an IPv4 or IPv6 address followed by any whitespace (spaces or tabs) and the host name."
-msgstr "Định nghĩa các máy chủ tùy chỉnh cần chặn bằng cách nhập địa chỉ IPv4 hoặc IPv6, tiếp theo là một khoảng trắng (khoảng cách hoặc tab) và tên máy chủ."
-
-#: ../templates/adblock/custom.php:15
-msgid "<b>IPv4 example:</b> 0.0.0.0 badhost.com"
-msgstr "<b>Ví dụ về IPv4:</b> 0.0.0.0 badhost.com"
-
-#: ../templates/adblock/custom.php:17
-msgid "This option adds an <code>addn-hosts</code> directive to the dnsmasq configuration."
-msgstr "Tùy chọn này thêm chỉ thị <code>addn-hosts</code> vào tệp cấu hình dnsmasq."
-
-#: ../templates/adblock/stats.php:3
-msgid "Statistics"
-msgstr "Thống kê"
-
-#: ../templates/adblock/general.php:5 ../templates/adblock.php:44
-msgid "Blocklist settings"
-msgstr "Cài đặt danh sách chặn"
-
-#: ../templates/adblock/general.php:10
-msgid "Enable blocklists"
-msgstr "Bật danh sách chặn"
-
-#: ../templates/adblock/general.php:13
-msgid "Enable this option if you want RaspAP to <b>block DNS requests for ads, tracking and other virtual garbage</b>. Blocklists are gathered from multiple, actively maintained sources and automatically updated, cleaned, optimized and moderated on a daily basis."
-msgstr "Hãy bật tùy chọn này nếu bạn muốn RaspAP <b>chặn các yêu cầu DNS liên quan đến quảng cáo, theo dõi và các nội dung rác kỹ thuật số khác</b>. Danh sách chặn được thu thập từ nhiều nguồn khác nhau, được duy trì thường xuyên và được tự động cập nhật, lọc, tối ưu hóa và kiểm duyệt hàng ngày."
-
-#: ../templates/adblock/general.php:15
-msgid "This option adds <code>conf-file</code> and <code>addn-hosts</code> to the dnsmasq configuration."
-msgstr "Tùy chọn này sẽ thêm <code>tệp cấu hình</code> và <code>các máy chủ bổ sung</code> vào cấu hình dnsmasq."
-
-#: ../templates/adblock/general.php:22
-msgid "Hostnames blocklist last updated"
-msgstr "Danh sách chặn tên máy chủ được cập nhật lần cuối"
-
-#: ../templates/adblock/general.php:24
-msgid "Domains blocklist last updated"
-msgstr "Danh sách chặn tên miền được cập nhật lần cuối"
-
-#: ../templates/adblock/general.php:29
-msgid "Choose a blocklist provider"
-msgstr "Chọn nhà cung cấp danh sách chặn"
-
-#: ../templates/adblock/general.php:33
-msgid "Update now"
-msgstr "Cập nhật ngay"
-
-#: ../templates/wifi_stations.php:3
-msgid "No Wifi stations found"
-msgstr "Không tìm thấy điểm truy cập Wi-Fi nào"
-
-#: ../templates/wifi_stations.php:4
-msgid "Click 'Rescan' to search for nearby Wifi stations."
-msgstr "Nhấp vào 'Quét lại' để tìm kiếm các điểm phát sóng Wi-Fi gần đó."
-
-#: ../templates/wifi_stations.php:6
-msgid "Click 'Reinitialize' to force reinitialize <code>wpa_supplicant</code>."
-msgstr "Nhấp vào 'Khởi động lại' để buộc khởi động lại <code>wpa_supplicant</code>."
-
-#: ../templates/wifi_stations.php:10
-msgid "Reinitialize"
-msgstr "Khởi tạo lại"
-
-#: ../templates/wifi_stations.php:29
-msgid "Known"
-msgstr "Được biết"
-
-#: ../templates/wifi_stations.php:40
-msgid "Nearby"
-msgstr "Gần đây"
-
-#: ../templates/wifi_stations.php:51
-msgid "Other NetworkManager connections"
+#: ../templates/about.php:57
+msgid "Unable to check for updates. Verify your internet connection and try again."
 msgstr ""
 
-#: ../templates/wifi_stations.php:52
-msgid "These connections were not created in RaspAP. RaspAP can connect to them, but does not change or delete them."
+#: ../templates/about.php:71
+msgid "Update in progress"
+msgstr "Đang cập nhật"
+
+#: ../templates/about.php:74
+msgid "Application is being updated..."
+msgstr "Ứng dụng đang được cập nhật..."
+
+#: ../templates/about.php:75
+msgid "Configuring update"
+msgstr "Cấu hình cập nhật"
+
+#: ../templates/about.php:76
+msgid "Updating sources"
+msgstr "Cập nhật nguồn"
+
+#: ../templates/about.php:77
+msgid "Installing package updates"
+msgstr "Cập nhật các gói phần mềm"
+
+#: ../templates/about.php:78
+msgid "Downloading latest files"
+msgstr "Tải xuống các tệp mới nhất"
+
+#: ../templates/about.php:79
+msgid "Installing application"
+msgstr "Cài đặt ứng dụng"
+
+#: ../templates/about.php:80
+msgid "Update complete"
+msgstr "Cập nhật hoàn tất"
+
+#: ../templates/about.php:82
+msgid "An error occurred. Check the log at <code>/tmp/raspap_install.log</code>"
+msgstr "Đã xảy ra lỗi. Vui lòng kiểm tra tệp nhật ký tại <code>/tmp/raspap_install.log</code>"
+
+#: ../templates/about.php:83
+msgid "Success. Refresh this page to confirm the new version."
+msgstr "Thành công. Vui lòng làm mới trang này để xác nhận phiên bản mới."
+
+#: ../templates/networking.php:22
+msgid "Devices"
+msgstr "Thiết bị"
+
+#: ../templates/networking.php:23
+msgid "Mobile Data"
+msgstr "Dữ liệu di động"
+
+#: ../templates/networking.php:24
+msgid "WLAN Routing"
+msgstr "Định tuyến WLAN"
+
+#: ../templates/networking.php:25
+msgid "Diagnostics"
+msgstr "Chẩn đoán"
+
+#: ../templates/networking.php:41
+msgid "Information provided by /sys/class/net"
+msgstr "Thông tin được cung cấp bởi /sys/class/net"
+
+#: ../templates/openvpn/logging.php:4
+msgid "Enable this option to log <code>openvpn</code> activity."
+msgstr "Bật tùy chọn này để ghi lại hoạt động <code>của OpenVPN</code>."
+
+#: ../templates/openvpn/logging.php:8
+msgid "Enable logging"
+msgstr "Bật tính năng ghi nhật ký"
+
+#: ../templates/openvpn/logging.php:9 ../templates/dhcp/logging.php:13
+#: ../templates/hostapd/logging.php:10
+msgid "Clear log"
+msgstr "Xóa nhật ký"
+
+#: ../templates/openvpn/configs.php:6
+msgid "Currently available OpenVPN client configurations are displayed below."
+msgstr "Dưới đây là các cấu hình máy khách OpenVPN hiện có."
+
+#: ../templates/openvpn/configs.php:7
+msgid "Activating a configuration will restart the <code>openvpn-client</code> service."
+msgstr "Việc kích hoạt cấu hình sẽ khởi động lại dịch vụ <code>openvpn-client</code>."
+
+#: ../templates/openvpn/general.php:13
+msgid "Authentification Method"
+msgstr "Phương thức xác thực"
+
+#: ../templates/openvpn/general.php:16
+msgid "Username and password"
+msgstr "Tên đăng nhập và mật khẩu"
+
+#: ../templates/openvpn/general.php:20
+msgid "Certificates"
+msgstr "Chứng chỉ"
+
+#: ../templates/openvpn/general.php:26
+msgid "Enter username and password"
+msgstr "Nhập tên người dùng và mật khẩu"
+
+#: ../templates/openvpn/general.php:42
+msgid "Certificates in the configuration file"
+msgstr "Chứng chỉ trong tệp cấu hình"
+
+#: ../templates/openvpn/general.php:44
+msgid "RaspAP supports certificates by including them in the configuration file."
+msgstr "RaspAP hỗ trợ chứng chỉ bằng cách thêm chúng vào tệp cấu hình."
+
+#: ../templates/openvpn/general.php:47
+msgid "Signing certification authority (CA) certificate (e.g. <code>ca.crt</code>): enclosed in <code>&lt;ca> ... &lt;/ca></code> tags."
+msgstr "Chứng chỉ của cơ quan chứng nhận (CA) (ví dụ: <code>ca.crt</code>): được đính kèm trong các thẻ <code> `&lt;ca>` ... ` &lt;/ca>`</code>."
+
+#: ../templates/openvpn/general.php:48
+msgid "Client certificate (public key) (e.g. <code>client.crt</code>): enclosed in <code>&lt;cert> ... &lt;/cert></code> tags."
+msgstr "Chứng chỉ khách hàng (khóa công khai) (ví dụ: <code>client.crt</code>): được bao gồm trong các thẻ <code> `&lt;cert> ...` và ` &lt;/cert></code> `."
+
+#: ../templates/openvpn/general.php:49
+msgid "Private key of the client certificate (e.g. <code>client.key</code>): enclosed in <code>&lt;key> ... &lt;/key></code> tags."
+msgstr "Khóa riêng của chứng chỉ khách hàng (ví dụ: <code>client.key</code>): được bao gồm trong các thẻ <code> `&lt;key>` ... ` &lt;/key></code> `."
+
+#: ../templates/openvpn/general.php:54
+msgid "Private key password"
 msgstr ""
 
-#: ../templates/wifi_stations.php:57 ../templates/dashboard.php:57
-#: ../templates/dashboard.php:63 ../templates/hostapd/basic.php:11
-msgid "SSID"
-msgstr "SSID"
-
-#: ../templates/wifi_stations.php:58
-msgid "Connect automatically"
+#: ../templates/openvpn/general.php:56
+msgid "Optional. Required only if the private key in the configuration file is encrypted."
 msgstr ""
 
-#: ../templates/wifi_stations.php:59
-msgid "Priority"
-msgstr ""
+#: ../templates/openvpn/general.php:64 ../templates/wg/general.php:85
+msgid "Configuration File"
+msgstr "Tệp cấu hình"
 
-#: ../templates/wifi_stations.php:69
-msgid "Same network as a RaspAP network"
-msgstr ""
+#: ../templates/openvpn/general.php:67
+msgid "Select OpenVPN configuration file (.ovpn)"
+msgstr "Chọn tệp cấu hình OpenVPN (.ovpn)"
 
-#: ../templates/wifi_stations.php:78 ../templates/dhcp/summary.php:55
-#: ../templates/dhcp/summary.php:61
-msgid "Yes"
-msgstr "Đúng vậy"
+#: ../templates/wireguard.php:21
+msgid "Stop WireGuard"
+msgstr "Tắt WireGuard"
 
-#: ../templates/wifi_stations.php:78
-msgid "No"
-msgstr ""
+#: ../templates/wireguard.php:25
+msgid "Start WireGuard"
+msgstr "Khởi động WireGuard"
 
-#: ../templates/provider.php:5
-#, php-format
-msgid "Connect %s"
-msgstr "Kết nối %s"
+#: ../templates/wireguard.php:47 ../templates/wg/peers.php:5
+msgid "Peer"
+msgstr "Đồng nghiệp"
 
-#: ../templates/provider.php:7
-#, php-format
-msgid "Disconnect %s"
-msgstr "Ngắt kết nối %s"
+#: ../templates/wireguard.php:66
+msgid "Information provided by wireguard"
+msgstr "Thông tin do WireGuard cung cấp"
 
-#: ../templates/provider.php:51
-#, php-format
-msgid "Information provided by %s"
-msgstr "Thông tin được cung cấp bởi %s"
+#: ../templates/wireguard.php:76
+msgid "Delete WireGuard configuration"
+msgstr "Xóa cấu hình WireGuard"
+
+#: ../templates/wireguard.php:79
+msgid "Delete this configuration? This cannot be undone."
+msgstr "Xóa cấu hình này? Thao tác này không thể hoàn tác."
+
+#: ../templates/wireguard.php:94
+msgid "Activate WireGuard configuration"
+msgstr "Kích hoạt cấu hình WireGuard"
+
+#: ../templates/wireguard.php:97
+msgid "Activate this configuration? This will restart the wg-quick service."
+msgstr "Bạn có muốn kích hoạt cấu hình này không? Thao tác này sẽ khởi động lại dịch vụ wg-quick."
+
+#: ../templates/restapi.php:21
+msgid "Start RestAPI service"
+msgstr "Khởi động dịch vụ RestAPI"
+
+#: ../templates/restapi.php:25
+msgid "Stop RestAPI service"
+msgstr "Dừng dịch vụ RestAPI"
+
+#: ../templates/restapi.php:61
+msgid "Information provided by restapi.service"
+msgstr "Thông tin do restapi.service cung cấp"
+
+#: ../templates/admin/login.php:2
+msgid "Submit"
+msgstr "Gửi"
+
+#: ../templates/admin/login.php:11
+msgid "Admin login"
+msgstr "Đăng nhập quản trị"
+
+#: ../templates/admin/login.php:15 ../templates/admin/general.php:18
+#: ../templates/admin/general.php:37
+msgid "Please provide a valid username."
+msgstr "Vui lòng nhập tên người dùng hợp lệ."
+
+#: ../templates/admin/login.php:26
+msgid "Please enter your password."
+msgstr "Vui lòng nhập mật khẩu của bạn."
+
+#: ../templates/admin/avatar.php:3
+msgid "Reset avatar"
+msgstr "Đặt lại ảnh đại diện"
+
+#: ../templates/admin/avatar.php:15
+msgid "Click or tap to upload a new user avatar."
+msgstr "Nhấp chuột hoặc chạm vào để tải lên ảnh đại diện người dùng mới."
+
+#: ../templates/admin/avatar.php:16
+msgid "Image files of type <code>JPG, GIF or PNG</code> are accepted. Max file size: 2 MB."
+msgstr "Chấp nhận các tệp hình ảnh định dạng <code>JPG, GIF hoặc PNG</code>. Kích thước tệp tối đa: 2 MB."
+
+#: ../templates/admin/general.php:3
+msgid "Change password"
+msgstr "Đổi mật khẩu"
+
+#: ../templates/admin/general.php:28
+msgid "Enable limited privilege user"
+msgstr "Kích hoạt người dùng có quyền hạn chế"
+
+#: ../templates/admin/general.php:30
+msgid "This option enables a non-admin user who can access RaspAP's management interface, but has <strong>limited ability to modify the existing configuration</strong>. This user becomes active when the current admin user is logged-out."
+msgstr "Tùy chọn này cho phép người dùng không phải quản trị viên truy cập giao diện quản lý của RaspAP, nhưng chỉ có <strong>quyền hạn chế trong việc chỉnh sửa cấu hình hiện có</strong>. Tài khoản người dùng này sẽ được kích hoạt khi người dùng quản trị viên hiện tại đăng xuất."
+
+#: ../templates/admin/general.php:34
+msgid "Limited user login"
+msgstr "Giới hạn đăng nhập người dùng"
+
+#: ../templates/admin/general.php:43
+msgid "Limited user password"
+msgstr "Mật khẩu người dùng giới hạn"
+
+#: ../templates/admin/general.php:48
+msgid "Please enter a valid password."
+msgstr "Vui lòng nhập mật khẩu hợp lệ."
 
 #: ../templates/data_usage.php:7
 msgid "Data usage monitoring"
@@ -2524,18 +2593,6 @@ msgstr ""
 msgid "Unable to add %s to vnstat."
 msgstr ""
 
-#: ../templates/restapi.php:21
-msgid "Start RestAPI service"
-msgstr "Khởi động dịch vụ RestAPI"
-
-#: ../templates/restapi.php:25
-msgid "Stop RestAPI service"
-msgstr "Dừng dịch vụ RestAPI"
-
-#: ../templates/restapi.php:61
-msgid "Information provided by restapi.service"
-msgstr "Thông tin do restapi.service cung cấp"
-
 #: ../templates/dhcp/static_leases.php:5
 msgid "Static leases"
 msgstr "Hợp đồng thuê cố định"
@@ -2583,123 +2640,15 @@ msgstr "Hãy bật tùy chọn này nếu bạn muốn RaspAP <b>bỏ qua bất 
 msgid "This option adds <code>dhcp-ignore</code> to the dnsmasq configuration."
 msgstr "Tùy chọn này thêm ` <code>dhcp-ignore</code> ` vào cấu hình dnsmasq."
 
-#: ../templates/dhcp/summary.php:7
-msgid "Interface Configurations"
-msgstr "Cấu hình giao diện"
-
-#: ../templates/dhcp/summary.php:19
-msgid "Static IP"
-msgstr "Địa chỉ IP tĩnh"
-
-#: ../templates/dhcp/summary.php:20
-msgid "Subnet / Gateway"
-msgstr "Mạng con / Cổng mạng"
-
-#: ../templates/dhcp/summary.php:21
-msgid "Default Route"
-msgstr "Tuyến mặc định"
-
-#: ../templates/dhcp/summary.php:22
-msgid "Disable Hook"
-msgstr "Tắt Hook"
-
-#: ../templates/dhcp/summary.php:23
-msgid "DHCP Range (lease)"
-msgstr "Phạm vi DHCP (thời hạn thuê)"
-
-#: ../templates/dhcp/summary.php:24
-msgid "DNS Servers"
-msgstr "Máy chủ DNS"
-
-#: ../templates/dhcp/summary.php:25 ../templates/dhcp/settings.php:164
-msgid "Metric"
-msgstr "Hệ mét"
-
-#: ../templates/dhcp/summary.php:97
-msgid "No configuration found in dhcpcd.conf or dnsmasq.d for any interfaces."
-msgstr "Không tìm thấy cấu hình nào trong tệp dhcpcd.conf hoặc dnsmasq.d cho bất kỳ giao diện mạng nào."
-
-#: ../templates/dhcp/clients.php:8
-msgid "Active DHCP leases"
-msgstr "Các hợp đồng thuê DHCP đang hoạt động"
-
-#: ../templates/dhcp/clients.php:18
-msgid "Expire time"
-msgstr "Thời gian hết hạn"
-
-#: ../templates/dhcp/clients.php:19 ../templates/dashboard.php:56
-#: ../templates/dashboard.php:62
-msgid "MAC Address"
-msgstr "Địa chỉ MAC"
-
-#: ../templates/dhcp/clients.php:21
-msgid "Host name"
-msgstr "Tên máy chủ"
-
-#: ../templates/dhcp/clients.php:22
-msgid "Client ID"
-msgstr "Mã khách hàng"
-
-#: ../templates/dhcp/logging.php:4
-msgid "Enable these options to log <code>dhcpcd</code> and <code>dnsmasq</code> activity."
-msgstr "Bật các tùy chọn này để ghi lại hoạt động của <code>dhcpcd</code> và <code>dnsmasq</code>."
-
-#: ../templates/dhcp/logging.php:8
-msgid "Log DHCP requests"
-msgstr "Ghi lại các yêu cầu DHCP"
-
-#: ../templates/dhcp/logging.php:12
-msgid "Log DNS queries"
-msgstr "Ghi lại các truy vấn DNS"
-
-#: ../templates/dhcp/logging.php:17
-msgid "Include client IP address"
-msgstr ""
-
-#: ../templates/dhcp/logging.php:18
-msgid "Prefix each logged DNS query with the IP address of the requesting client."
-msgstr ""
-
-#: ../templates/dhcp/advanced.php:3
-msgid "Advanced Settings"
-msgstr "Cài đặt nâng cao"
-
-#: ../templates/dhcp/advanced.php:6
-msgid "Upstream DNS servers"
-msgstr "Máy chủ DNS ở phía trên"
-
-#: ../templates/dhcp/advanced.php:11
-msgid "Only ever query DNS servers configured below"
-msgstr "Chỉ truy vấn các máy chủ DNS được cấu hình bên dưới"
-
-#: ../templates/dhcp/advanced.php:14
-msgid "Enable this option if you want RaspAP to <b>send DNS queries to the servers configured below exclusively</b>. By default RaspAP also uses its upstream DHCP server's name servers."
-msgstr "Hãy bật tùy chọn này nếu bạn muốn RaspAP <b>chỉ gửi các yêu cầu DNS đến các máy chủ được cấu hình bên dưới</b>. Theo mặc định, RaspAP cũng sử dụng các máy chủ tên miền của máy chủ DHCP cấp trên."
-
-#: ../templates/dhcp/advanced.php:15
-msgid "This option adds <code>no-resolv</code> to the dnsmasq configuration."
-msgstr "Tùy chọn này thêm tùy chọn ` <code>no-resolv</code> ` vào cấu hình dnsmasq."
-
-#: ../templates/dhcp/advanced.php:29
-msgid "Add upstream DNS server"
-msgstr "Thêm máy chủ DNS nguồn"
-
-#: ../templates/dhcp/advanced.php:31
-#, php-format
-msgid "e.g. %s"
-msgstr "Ví dụ: %s"
-
-#: ../templates/dhcp/advanced.php:36
-msgid "Format: "
-msgstr "Định dạng: "
-
-#: ../templates/dhcp/advanced.php:41
-msgid "Choose a hosted server"
-msgstr "Chọn một máy chủ được lưu trữ"
-
 #: ../templates/dhcp/settings.php:2
 msgid "DHCP server settings"
 msgstr "Cài đặt máy chủ DHCP"
+
+#: ../templates/dhcp/settings.php:5 ../templates/dhcp/summary.php:18
+#: ../templates/configure_client.php:31 ../templates/networking/devices.php:17
+#: ../templates/networking/general.php:12 ../templates/hostapd/basic.php:5
+msgid "Interface"
+msgstr "Giao diện"
 
 #: ../templates/dhcp/settings.php:10
 msgid "Adapter IP Address Settings"
@@ -2826,171 +2775,162 @@ msgstr "Vui lòng nhập khoảng thời gian hợp lệ."
 msgid "DNS Server"
 msgstr "Máy chủ DNS"
 
-#: ../templates/provider/status.php:3
+#: ../templates/dhcp/settings.php:164 ../templates/dhcp/summary.php:25
+msgid "Metric"
+msgstr "Hệ mét"
+
+#: ../templates/dhcp/advanced.php:3
+msgid "Advanced Settings"
+msgstr "Cài đặt nâng cao"
+
+#: ../templates/dhcp/advanced.php:6
+msgid "DNS server"
+msgstr "Máy chủ DNS"
+
+#: ../templates/dhcp/advanced.php:10
+msgid "Disable DNS server (DHCP only)"
+msgstr "Tắt máy chủ DNS (chỉ DHCP)"
+
+#: ../templates/dhcp/advanced.php:13
+msgid "Enable this option to let <b>another DNS server on this device</b>, such as Pi-hole, use port 53. The DHCP server keeps running and gives clients the DNS servers set on the <b>Server settings</b> tab, or this interface's own address if none is set. Ad blocking and DNS query logging need the dnsmasq DNS server."
+msgstr "Bật tùy chọn này để cho phép <b>một máy chủ DNS khác trên thiết bị này</b>, chẳng hạn như Pi-hole, sử dụng cổng 53. Máy chủ DHCP vẫn tiếp tục chạy và cấp cho máy khách các máy chủ DNS được đặt trong thẻ <b>Cài đặt máy chủ</b>, hoặc chính địa chỉ của giao diện này nếu chưa đặt máy chủ nào. Tính năng chặn quảng cáo và ghi nhật ký truy vấn DNS cần máy chủ DNS của dnsmasq."
+
+#: ../templates/dhcp/advanced.php:14
+msgid "This option adds <code>port=0</code> to the dnsmasq configuration."
+msgstr "Tùy chọn này thêm <code>port=0</code> vào cấu hình dnsmasq."
+
+#: ../templates/dhcp/advanced.php:18
+msgid "Upstream DNS servers"
+msgstr "Máy chủ DNS ở phía trên"
+
+#: ../templates/dhcp/advanced.php:23
+msgid "Only ever query DNS servers configured below"
+msgstr "Chỉ truy vấn các máy chủ DNS được cấu hình bên dưới"
+
+#: ../templates/dhcp/advanced.php:26
+msgid "Enable this option if you want RaspAP to <b>send DNS queries to the servers configured below exclusively</b>. By default RaspAP also uses its upstream DHCP server's name servers."
+msgstr "Hãy bật tùy chọn này nếu bạn muốn RaspAP <b>chỉ gửi các yêu cầu DNS đến các máy chủ được cấu hình bên dưới</b>. Theo mặc định, RaspAP cũng sử dụng các máy chủ tên miền của máy chủ DHCP cấp trên."
+
+#: ../templates/dhcp/advanced.php:27
+msgid "This option adds <code>no-resolv</code> to the dnsmasq configuration."
+msgstr "Tùy chọn này thêm tùy chọn ` <code>no-resolv</code> ` vào cấu hình dnsmasq."
+
+#: ../templates/dhcp/advanced.php:41
+msgid "Add upstream DNS server"
+msgstr "Thêm máy chủ DNS nguồn"
+
+#: ../templates/dhcp/advanced.php:43
 #, php-format
-msgid "%s status"
-msgstr "%s trạng thái"
+msgid "e.g. %s"
+msgstr "Ví dụ: %s"
 
-#: ../templates/provider/status.php:5
-#, php-format
-msgid "Installed Linux CLI: <code>%s</code>"
-msgstr "Đã cài đặt giao diện dòng lệnh Linux: <code>%s</code>"
+#: ../templates/dhcp/advanced.php:48
+msgid "Format: "
+msgstr "Định dạng: "
 
-#: ../templates/provider/status.php:6
-#, php-format
-msgid "Current <code>%s</code> connection status is displayed below."
-msgstr "Trạng thái kết nối hiện tại <code>%s</code> trạng thái kết nối hiện tại được hiển thị bên dưới."
+#: ../templates/dhcp/advanced.php:53
+msgid "Choose a hosted server"
+msgstr "Chọn một máy chủ được lưu trữ"
 
-#: ../templates/provider/general.php:2
-#, php-format
-msgid "%s settings"
-msgstr "%s cài đặt"
+#: ../templates/dhcp/logging.php:4
+msgid "Enable these options to log <code>dhcpcd</code> and <code>dnsmasq</code> activity."
+msgstr "Bật các tùy chọn này để ghi lại hoạt động của <code>dhcpcd</code> và <code>dnsmasq</code>."
 
-#: ../templates/provider/general.php:24
-msgid "Account details"
-msgstr "Thông tin tài khoản"
+#: ../templates/dhcp/logging.php:8
+msgid "Log DHCP requests"
+msgstr "Ghi lại các yêu cầu DHCP"
 
-#: ../templates/provider/general.php:28
-msgid "My account"
-msgstr "Tài khoản của tôi"
+#: ../templates/dhcp/logging.php:12
+msgid "Log DNS queries"
+msgstr "Ghi lại các truy vấn DNS"
 
-#: ../templates/provider/general.php:36
-msgid "Server location"
-msgstr "Vị trí máy chủ"
+#: ../templates/dhcp/logging.php:17
+msgid "Include client IP address"
+msgstr ""
 
-#: ../templates/provider/general.php:38
-msgid "Choosing <strong>Save settings</strong> will connect to the selected country."
-msgstr "Khi chọn \" <strong>Lưu cài đặt</strong> \", hệ thống sẽ kết nối với quốc gia đã chọn."
+#: ../templates/dhcp/logging.php:18
+msgid "Prefix each logged DNS query with the IP address of the requesting client."
+msgstr ""
 
-#: ../templates/provider/general.php:41
-#, php-format
-msgid "Choosing <strong>Connect %s</strong> will connect to a recommended server."
-msgstr "Chọn <strong>Connect %s</strong> sẽ kết nối với máy chủ được đề xuất."
+#: ../templates/dhcp/clients.php:8
+msgid "Active DHCP leases"
+msgstr "Các hợp đồng thuê DHCP đang hoạt động"
 
-#: ../templates/provider/general.php:43
-msgid "Country"
-msgstr "Quốc gia"
+#: ../templates/dhcp/clients.php:18
+msgid "Expire time"
+msgstr "Thời gian hết hạn"
 
-#: ../templates/admin/login.php:2
-msgid "Submit"
-msgstr "Gửi"
+#: ../templates/dhcp/clients.php:21
+msgid "Host name"
+msgstr "Tên máy chủ"
 
-#: ../templates/admin/login.php:11
-msgid "Admin login"
-msgstr "Đăng nhập quản trị"
+#: ../templates/dhcp/clients.php:22
+msgid "Client ID"
+msgstr "Mã khách hàng"
 
-#: ../templates/admin/login.php:15 ../templates/admin/general.php:18
-#: ../templates/admin/general.php:37
-msgid "Please provide a valid username."
-msgstr "Vui lòng nhập tên người dùng hợp lệ."
+#: ../templates/dhcp/summary.php:7
+msgid "Interface Configurations"
+msgstr "Cấu hình giao diện"
 
-#: ../templates/admin/login.php:26
-msgid "Please enter your password."
-msgstr "Vui lòng nhập mật khẩu của bạn."
+#: ../templates/dhcp/summary.php:19
+msgid "Static IP"
+msgstr "Địa chỉ IP tĩnh"
 
-#: ../templates/admin/avatar.php:3
-msgid "Reset avatar"
-msgstr "Đặt lại ảnh đại diện"
+#: ../templates/dhcp/summary.php:20
+msgid "Subnet / Gateway"
+msgstr "Mạng con / Cổng mạng"
 
-#: ../templates/admin/avatar.php:15
-msgid "Click or tap to upload a new user avatar."
-msgstr "Nhấp chuột hoặc chạm vào để tải lên ảnh đại diện người dùng mới."
+#: ../templates/dhcp/summary.php:21
+msgid "Default Route"
+msgstr "Tuyến mặc định"
 
-#: ../templates/admin/avatar.php:16
-msgid "Image files of type <code>JPG, GIF or PNG</code> are accepted. Max file size: 2 MB."
-msgstr "Chấp nhận các tệp hình ảnh định dạng <code>JPG, GIF hoặc PNG</code>. Kích thước tệp tối đa: 2 MB."
+#: ../templates/dhcp/summary.php:22
+msgid "Disable Hook"
+msgstr "Tắt Hook"
 
-#: ../templates/admin/general.php:3
-msgid "Change password"
-msgstr "Đổi mật khẩu"
+#: ../templates/dhcp/summary.php:23
+msgid "DHCP Range (lease)"
+msgstr "Phạm vi DHCP (thời hạn thuê)"
 
-#: ../templates/admin/general.php:28
-msgid "Enable limited privilege user"
-msgstr "Kích hoạt người dùng có quyền hạn chế"
+#: ../templates/dhcp/summary.php:24
+msgid "DNS Servers"
+msgstr "Máy chủ DNS"
 
-#: ../templates/admin/general.php:30
-msgid "This option enables a non-admin user who can access RaspAP's management interface, but has <strong>limited ability to modify the existing configuration</strong>. This user becomes active when the current admin user is logged-out."
-msgstr "Tùy chọn này cho phép người dùng không phải quản trị viên truy cập giao diện quản lý của RaspAP, nhưng chỉ có <strong>quyền hạn chế trong việc chỉnh sửa cấu hình hiện có</strong>. Tài khoản người dùng này sẽ được kích hoạt khi người dùng quản trị viên hiện tại đăng xuất."
+#: ../templates/dhcp/summary.php:97
+msgid "No configuration found in dhcpcd.conf or dnsmasq.d for any interfaces."
+msgstr "Không tìm thấy cấu hình nào trong tệp dhcpcd.conf hoặc dnsmasq.d cho bất kỳ giao diện mạng nào."
 
-#: ../templates/admin/general.php:34
-msgid "Limited user login"
-msgstr "Giới hạn đăng nhập người dùng"
+#: ../templates/configure_client.php:12
+msgid "Disconnected"
+msgstr "Không kết nối"
 
-#: ../templates/admin/general.php:43
-msgid "Limited user password"
-msgstr "Mật khẩu người dùng giới hạn"
+#: ../templates/configure_client.php:24
+msgid "Rescan"
+msgstr "Quét lại"
 
-#: ../templates/admin/general.php:48
-msgid "Please enter a valid password."
-msgstr "Vui lòng nhập mật khẩu hợp lệ."
+#: ../templates/configure_client.php:34
+msgid "Set"
+msgstr "Bộ"
 
-#: ../templates/dashboard.php:24
-msgid "Ethernet"
-msgstr "Ethernet"
+#: ../templates/configure_client.php:43
+msgid "Reconnect when the uplink stops working"
+msgstr ""
 
-#: ../templates/dashboard.php:28 ../templates/dashboard.php:29
-msgid "WiFi Client"
-msgstr "Thiết bị kết nối WiFi"
+#: ../templates/configure_client.php:44
+msgid "Checks the gateway of the WiFi client uplink every 30 seconds. When the gateway does not answer 3 times in a series, the client connects to the network again. At most one reconnect in 10 minutes."
+msgstr ""
 
-#: ../templates/dashboard.php:28
-msgid "Repeater"
-msgstr "Bộ lặp"
+#: ../templates/configure_client.php:59
+msgid "<strong>Note:</strong> WEP access points appear as 'Open'. RaspAP does not currently support connecting to WEP"
+msgstr "<strong>Lưu ý:</strong> Các điểm truy cập WEP sẽ hiển thị là 'Mở'. Hiện tại, RaspAP chưa hỗ trợ kết nối với WEP"
 
-#: ../templates/dashboard.php:32 ../templates/dashboard.php:33
-msgid "Tethering"
-msgstr "Chia sẻ kết nối"
+#: ../templates/configure_client.php:69
+msgid "Configuring WiFi Client"
+msgstr "Cấu hình máy khách WiFi"
 
-#: ../templates/dashboard.php:36 ../templates/dashboard.php:37
-msgid "Cellular"
-msgstr "Di động"
-
-#: ../templates/dashboard.php:48
-msgid "Public"
-msgstr "Công khai"
-
-#: ../templates/dashboard.php:49
-msgid "Local"
-msgstr "Địa phương"
-
-#: ../templates/dashboard.php:55 ../templates/dashboard.php:61
-msgid "Netmask"
-msgstr "Mặt nạ mạng"
-
-#: ../templates/dashboard.php:75
-msgid "AP"
-msgstr "AP"
-
-#: ../templates/dashboard.php:83
-msgid "Bridged"
-msgstr "Kết nối"
-
-#: ../templates/dashboard.php:91
-msgid "Adblock"
-msgstr "Chặn quảng cáo"
-
-#: ../templates/dashboard.php:108
-msgid "Firewall"
-msgstr "Tường lửa"
-
-#: ../templates/dashboard.php:114
-msgid "5G"
-msgstr "5G"
-
-#: ../templates/dashboard.php:115
-msgid "2.4G"
-msgstr "2,4 GHz"
-
-#: ../templates/adblock.php:20
-msgid "Restart Ad Blocking"
-msgstr "Khởi động lại tính năng chặn quảng cáo"
-
-#: ../templates/adblock.php:24
-msgid "Start Ad Blocking"
-msgstr "Bắt đầu chặn quảng cáo"
-
-#: ../templates/adblock.php:63
-msgid "Information provided by adblock"
-msgstr "Thông tin do Adblock cung cấp"
+#: ../templates/configure_client.php:72
+msgid "Configuring Wifi Client Interface..."
+msgstr "Đang cấu hình giao diện máy khách Wi-Fi..."
 
 #: ../templates/networking/devices.php:3
 msgid "Network devices"
@@ -3007,6 +2947,51 @@ msgstr "USB vid/pid"
 #: ../templates/networking/devices.php:21
 msgid "Device type"
 msgstr "Loại thiết bị"
+
+#: ../templates/networking/devices.php:55
+#: ../templates/wifi_stations/network.php:105
+msgid "Update"
+msgstr "Cập nhật"
+
+#: ../templates/networking/wlanrouting.php:5
+msgid "Restart WLAN routing"
+msgstr "Khởi động lại bộ định tuyến WLAN"
+
+#: ../templates/networking/wlanrouting.php:6
+msgid "Stop WLAN routing"
+msgstr "Tắt chức năng định tuyến WLAN"
+
+#: ../templates/networking/wlanrouting.php:8
+msgid "Start WLAN routing"
+msgstr "Bắt đầu định tuyến WLAN"
+
+#: ../templates/networking/wlanrouting.php:17
+msgid "Wireless LAN routing"
+msgstr "Định tuyến mạng LAN không dây"
+
+#: ../templates/networking/wlanrouting.php:22
+msgid "routing"
+msgstr "định tuyến"
+
+#: ../templates/networking/wlanrouting.php:27
+msgid "This option configures RaspAP to <b>route network traffic from your wireless client (STA) interface</b> to another available interface."
+msgstr "Tùy chọn này cho phép cấu hình RaspAP để <b>định tuyến lưu lượng mạng từ giao diện máy khách không dây (STA) của bạn</b> sang một giao diện khả dụng khác."
+
+#: ../templates/networking/wlanrouting.php:29
+msgid "When an output interface is selected, <code>iptables</code> rules are added to route packets using network address translation (NAT). This is often done to share internet connectivity from a WLAN with devices on an <code>eth0</code>, <code>usb0</code> or predictable <code>enx</code> interface."
+msgstr "Khi một giao diện đầu ra được chọn, các quy tắc <code>iptables</code> sẽ được thêm vào để định tuyến các gói tin bằng cách sử dụng dịch địa chỉ mạng (NAT). Việc này thường được thực hiện để chia sẻ kết nối Internet từ mạng WLAN với các thiết bị trên giao diện <code>eth0</code>, <code>usb0</code> hoặc <code>enx</code> có thể dự đoán được."
+
+#: ../templates/networking/wlanrouting.php:34
+msgid "Wireless client interface"
+msgstr "Giao diện khách hàng không dây"
+
+#: ../templates/networking/wlanrouting.php:42
+msgid "Output interface"
+msgstr "Giao diện đầu ra"
+
+#: ../templates/networking/wlanrouting.php:47
+msgid "Configure a static IP address and DHCP for output interface"
+msgstr "Cấu hình địa chỉ IP tĩnh và DHCP cho giao diện đầu ra"
 
 #: ../templates/networking/mobile.php:4
 msgid "Mobile data settings"
@@ -3058,46 +3043,6 @@ msgstr "Độ dao động"
 msgid "Mbps"
 msgstr "Mbps"
 
-#: ../templates/networking/wlanrouting.php:5
-msgid "Restart WLAN routing"
-msgstr "Khởi động lại bộ định tuyến WLAN"
-
-#: ../templates/networking/wlanrouting.php:6
-msgid "Stop WLAN routing"
-msgstr "Tắt chức năng định tuyến WLAN"
-
-#: ../templates/networking/wlanrouting.php:8
-msgid "Start WLAN routing"
-msgstr "Bắt đầu định tuyến WLAN"
-
-#: ../templates/networking/wlanrouting.php:17
-msgid "Wireless LAN routing"
-msgstr "Định tuyến mạng LAN không dây"
-
-#: ../templates/networking/wlanrouting.php:22
-msgid "routing"
-msgstr "định tuyến"
-
-#: ../templates/networking/wlanrouting.php:27
-msgid "This option configures RaspAP to <b>route network traffic from your wireless client (STA) interface</b> to another available interface."
-msgstr "Tùy chọn này cho phép cấu hình RaspAP để <b>định tuyến lưu lượng mạng từ giao diện máy khách không dây (STA) của bạn</b> sang một giao diện khả dụng khác."
-
-#: ../templates/networking/wlanrouting.php:29
-msgid "When an output interface is selected, <code>iptables</code> rules are added to route packets using network address translation (NAT). This is often done to share internet connectivity from a WLAN with devices on an <code>eth0</code>, <code>usb0</code> or predictable <code>enx</code> interface."
-msgstr "Khi một giao diện đầu ra được chọn, các quy tắc <code>iptables</code> sẽ được thêm vào để định tuyến các gói tin bằng cách sử dụng dịch địa chỉ mạng (NAT). Việc này thường được thực hiện để chia sẻ kết nối Internet từ mạng WLAN với các thiết bị trên giao diện <code>eth0</code>, <code>usb0</code> hoặc <code>enx</code> có thể dự đoán được."
-
-#: ../templates/networking/wlanrouting.php:34
-msgid "Wireless client interface"
-msgstr "Giao diện khách hàng không dây"
-
-#: ../templates/networking/wlanrouting.php:42
-msgid "Output interface"
-msgstr "Giao diện đầu ra"
-
-#: ../templates/networking/wlanrouting.php:47
-msgid "Configure a static IP address and DHCP for output interface"
-msgstr "Cấu hình địa chỉ IP tĩnh và DHCP cho giao diện đầu ra"
-
 #: ../templates/networking/general.php:3
 msgid "Internet connection"
 msgstr "Kết nối Internet"
@@ -3131,206 +3076,67 @@ msgstr "kết quả thô"
 msgid "Current settings"
 msgstr "Cài đặt hiện tại"
 
-#: ../templates/restapi/status.php:3
-msgid "RestAPI status"
-msgstr "Trạng thái RestAPI"
+#: ../templates/hostapd/security.php:2
+msgid "Security settings"
+msgstr "Cài đặt bảo mật"
 
-#: ../templates/restapi/status.php:4
-msgid "Current <code>restapi.service</code> status is displayed below."
-msgstr "Tình trạng hiện tại của <code>restapi.service</code> được hiển thị bên dưới."
+#: ../templates/hostapd/security.php:6
+msgid "Security type"
+msgstr "Loại bảo mật"
 
-#: ../templates/restapi/general.php:12
-msgid "API Key"
-msgstr "Khóa API"
+#: ../templates/hostapd/security.php:10
+msgid "Encryption Type"
+msgstr "Loại mã hóa"
 
-#: ../templates/restapi/general.php:17
-msgid "Please provide a valid API key."
-msgstr "Vui lòng cung cấp một khóa API hợp lệ."
+#: ../templates/hostapd/security.php:14
+msgid "802.11w"
+msgstr "802.11w"
 
-#: ../templates/system/language.php:3
-msgid "Language settings"
-msgstr "Cài đặt ngôn ngữ"
+#: ../templates/hostapd/security.php:15
+msgid "802.11w extends strong cryptographic protection to a select set of robust management frames, including Deauthentication, Disassociation and certain categories of Action Management frames. Collectively, this is known as Management Frame Protection (MFP)."
+msgstr "Tiêu chuẩn 802.11w mở rộng khả năng bảo mật mã hóa mạnh mẽ cho một tập hợp các khung quản lý ổn định, bao gồm các khung Hủy xác thực, Ngắt kết nối và một số loại khung Quản lý hành động. Tổng thể, tính năng này được gọi là Bảo vệ khung quản lý (MFP)."
 
-#: ../templates/system/language.php:6
-msgid "Select a language"
-msgstr "Chọn ngôn ngữ"
+#: ../templates/hostapd/security.php:19
+msgid "Pre-shared key (PSK)"
+msgstr "Khóa được chia sẻ trước (PSK)"
 
-#: ../templates/system/plugins.php:8
-msgid "The following user plugins are available to extend RaspAP's functionality."
-msgstr "Các plugin người dùng sau đây có sẵn để mở rộng chức năng của RaspAP."
+#: ../templates/hostapd/security.php:24
+msgid "Please provide a valid PSK."
+msgstr "Vui lòng cung cấp mã PSK hợp lệ."
 
-#: ../templates/system/plugins.php:12
-msgid "Choose <strong>Details</strong> for more information and to install a plugin."
-msgstr "Chọn \" <strong>Chi tiết</strong> \" để xem thêm thông tin và cài đặt tiện ích mở rộng."
-
-#: ../templates/system/theme.php:3
-msgid "Theme settings"
-msgstr "Cài đặt chủ đề"
-
-#: ../templates/system/theme.php:8
-msgid "Select a theme"
-msgstr "Chọn một chủ đề"
-
-#: ../templates/system/theme.php:12
-msgid "Color"
-msgstr "Màu sắc"
-
-#: ../templates/system/theme.php:18
-msgid "Dark Mode"
-msgstr "Chế độ tối"
-
-#: ../templates/system/theme.php:25
-msgid "Use the dark mode from the current theme"
-msgstr "Sử dụng chế độ tối từ chủ đề hiện tại"
-
-#: ../templates/system/theme.php:28
-msgid "System Theme"
-msgstr "Chủ đề hệ thống"
-
-#: ../templates/system/theme.php:35
-msgid "Uses the color mode of your system"
-msgstr "Sử dụng chế độ màu của hệ thống"
-
-#: ../templates/system/theme.php:40
-msgid "Alert messages"
-msgstr "Thông báo cảnh báo"
-
-#: ../templates/system/theme.php:44
-msgid "Automatically close alerts after a specified timeout"
-msgstr "Tự động đóng các thông báo sau khi hết thời gian chờ đã đặt"
-
-#: ../templates/system/theme.php:50
-msgid "Alert close timeout (milliseconds)"
-msgstr "Thời gian chờ đóng cảnh báo (miligiây)"
-
-#: ../templates/system/advanced.php:9
-msgid "Web server port"
-msgstr "Cổng máy chủ web"
-
-#: ../templates/system/advanced.php:15
-msgid "Web server bind address"
-msgstr "Địa chỉ kết nối của máy chủ web"
-
-#: ../templates/system/advanced.php:21
-msgid "Diagnostic log size limit (KB)"
-msgstr "Giới hạn kích thước nhật ký chẩn đoán (KB)"
-
-#: ../templates/system/advanced.php:28
-msgid "SSL Certificate (HTTPS)"
-msgstr "Chứng chỉ SSL (HTTPS)"
-
-#: ../templates/system/advanced.php:30
+#: ../templates/hostapd/security.php:32
 #, php-format
-msgid "An SSL Certificate has been created for this system. To download and install it on your system, use the button below and the <a href=\"%s\" target=\"_blank\">documentation</a> to install the certificate on your device."
-msgstr "Chứng chỉ SSL đã được tạo cho hệ thống này. Để tải xuống và cài đặt chứng chỉ này trên hệ thống của bạn, hãy nhấp vào nút bên dưới và tham khảo <a href=\"%s\" target=\"_blank\">tài liệu hướng dẫn</a> để cài đặt chứng chỉ trên thiết bị của bạn."
+msgid "Scan this QR code directly or %s %sprint a sign%s for your users."
+msgstr "Quét mã QR này trực tiếp hoặc truy cập %s %sđể in một bảng hướng dẫn tại%s dành cho người dùng của bạn."
 
-#: ../templates/system/advanced.php:31
-msgid "Download rootCA.pem"
-msgstr "Tải xuống tệp rootCA.pem"
+#: ../templates/hostapd/schedule.php:9
+msgid "Turn the hotspot off on a schedule"
+msgstr "Tắt điểm phát sóng theo lịch"
 
-#: ../templates/system/advanced.php:33
+#: ../templates/hostapd/schedule.php:12
 #, php-format
-msgid "To install an SSL Certificate and access the RaspAP Admin Panel via HTTPS, please refer to the <a href=\"%s\" target=\"_blank\">documentation</a>."
-msgstr "Để cài đặt Chứng chỉ SSL và truy cập Bảng điều khiển quản trị RaspAP qua HTTPS, vui lòng tham khảo <a href=\"%s\" target=\"_blank\">tài liệu hướng dẫn</a>."
+msgid "Device time: %s (%s)"
+msgstr "Giờ thiết bị: %s (%s)"
 
-#: ../templates/system/advanced.php:40
-msgid "Restart lighttpd"
-msgstr "Khởi động lại lighttpd"
+#: ../templates/hostapd/schedule.php:13
+msgid "The hotspot turns off at the off time on the selected days and turns on again at the on time. If the on time is earlier than the off time, the hotspot turns on the next day. The times are in the time zone of this device."
+msgstr "Điểm phát sóng tắt vào giờ tắt trong các ngày đã chọn và bật lại vào giờ bật. Nếu giờ bật sớm hơn giờ tắt, điểm phát sóng sẽ bật vào ngày hôm sau. Thời gian theo múi giờ của thiết bị này."
 
-#: ../templates/system/tools.php:3
-msgid "System tools"
-msgstr "Công cụ hệ thống"
+#: ../templates/hostapd/schedule.php:14
+msgid "The schedule applies when you save it: if the current time is in an off period, the hotspot turns off at once."
+msgstr "Lịch được áp dụng khi bạn lưu: nếu thời điểm hiện tại nằm trong khoảng thời gian tắt, điểm phát sóng sẽ tắt ngay lập tức."
 
-#: ../templates/system/tools.php:10
-#, php-format
-msgid "To generate a system <a href=\"%s\" target=\"_blank\">debug log</a>, click or tap the button below."
-msgstr "Để tạo <a href=\"%s\" target=\"_blank\">nhật ký gỡ lỗi</a> hệ thống, hãy nhấp hoặc nhấn vào nút bên dưới."
+#: ../templates/hostapd/schedule.php:20
+msgid "Off at"
+msgstr "Tắt lúc"
 
-#: ../templates/system/tools.php:13
-msgid "Debug log information contains the RaspAP version, current state and configuration of AP related services, installed system packages, Linux kernel version and networking details. No passwords or other sensitive data are included."
-msgstr "Thông tin nhật ký gỡ lỗi bao gồm phiên bản RaspAP, trạng thái hiện tại và cấu hình của các dịch vụ liên quan đến điểm truy cập (AP), các gói phần mềm hệ thống đã cài đặt, phiên bản nhân Linux và các chi tiết về mạng. Không có mật khẩu hay dữ liệu nhạy cảm nào được bao gồm trong đó."
+#: ../templates/hostapd/schedule.php:24
+msgid "On at"
+msgstr "Bật lúc"
 
-#: ../templates/system/tools.php:24
-#, php-format
-msgid "To <a href=\"%s\" target=\"_blank\">inspect adapters</a> attached to this device, click or tap the button below."
-msgstr "Để <a href=\"%s\" target=\"_blank\">kiểm tra các bộ chuyển đổi</a> được kết nối với thiết bị này, hãy nhấp hoặc nhấn vào nút bên dưới."
-
-#: ../templates/system/tools.php:27
-msgid "The adapter inspection tool returns details about external WLAN devices including drivers, supported modes and so on."
-msgstr "Công cụ kiểm tra bộ điều hợp sẽ hiển thị thông tin chi tiết về các thiết bị WLAN bên ngoài, bao gồm trình điều khiển, các chế độ được hỗ trợ, v.v."
-
-#: ../templates/system/tools.php:38
-#, php-format
-msgid "To reset RaspAP to its <a href=\"%s\" target=\"_blank\">initial configuration</a>, click or tap the button below."
-msgstr "Để khôi phục <a href=\"%s\" target=\"_blank\">cài đặt ban đầu</a> cho RaspAP, hãy nhấp hoặc chạm vào nút bên dưới."
-
-#: ../templates/system/tools.php:40
-msgid "Restores all access point (AP) service settings to their default values. This applies to hostapd, dhcpcd and dnsmasq."
-msgstr "Khôi phục tất cả cài đặt dịch vụ của điểm truy cập (AP) về giá trị mặc định. Tính năng này áp dụng cho hostapd, dhcpcd và dnsmasq."
-
-#: ../templates/system/tools.php:42
-msgid "Custom files for optional components such as Ad Blocking, WireGuard or OpenVPN will remain on the system."
-msgstr "Các tệp tùy chỉnh dành cho các thành phần tùy chọn như Chặn quảng cáo, WireGuard hoặc OpenVPN sẽ vẫn được lưu giữ trên hệ thống."
-
-#: ../templates/system/tools.php:47
-msgid "Perform reset"
-msgstr "Thực hiện khôi phục cài đặt gốc"
-
-#: ../templates/system/basic.php:10
-msgid "System Information"
-msgstr "Thông tin hệ thống"
-
-#: ../templates/system/basic.php:36
-msgid "Hostname"
-msgstr "Tên máy chủ"
-
-#: ../templates/system/basic.php:40
-msgid "Pi Revision"
-msgstr "Phiên bản Pi"
-
-#: ../templates/system/basic.php:44
-msgid "OS"
-msgstr "Hệ điều hành"
-
-#: ../templates/system/basic.php:48
-msgid "Kernel"
-msgstr "Hạt nhân"
-
-#: ../templates/system/basic.php:52
-msgid "Uptime"
-msgstr "Thời gian hoạt động"
-
-#: ../templates/system/basic.php:56
-msgid "System Time"
-msgstr "Thời gian hệ thống"
-
-#: ../templates/system/basic.php:65
-msgid "Memory Used"
-msgstr "Dung lượng bộ nhớ đã sử dụng"
-
-#: ../templates/system/basic.php:77
-msgid "Storage Used"
-msgstr "Dung lượng đã sử dụng"
-
-#: ../templates/system/basic.php:89
-msgid "CPU Load"
-msgstr "Tải CPU"
-
-#: ../templates/system/basic.php:101
-msgid "CPU Temp"
-msgstr "Nhiệt độ CPU"
-
-#: ../templates/hostapd/logging.php:4
-msgid "Enable this option to log <code>hostapd</code> activity."
-msgstr "Bật tùy chọn này để ghi nhật ký hoạt động <code>của hostapd</code>."
-
-#: ../templates/hostapd/logging.php:15
-msgid "Log level"
-msgstr "Mức độ ghi nhật ký"
-
-#: ../templates/hostapd/logging.php:16
-msgid "Higher levels reduce log verbosity. Informational is recommended."
-msgstr "Các mức cao hơn sẽ giảm mức độ chi tiết của nhật ký. Nên sử dụng mức \"Informational\"."
+#: ../templates/hostapd/schedule.php:30
+msgid "Days"
+msgstr "Ngày"
 
 #: ../templates/hostapd/advanced.php:9
 msgid "Bridged AP mode"
@@ -3437,6 +3243,22 @@ msgstr "Cấu hình tùy chọn <code>`max_num_sta</code> ` của hostapd. Giá 
 msgid "Country Code"
 msgstr "Mã quốc gia"
 
+#: ../templates/hostapd/logging.php:4
+msgid "Enable this option to log <code>hostapd</code> activity."
+msgstr "Bật tùy chọn này để ghi nhật ký hoạt động <code>của hostapd</code>."
+
+#: ../templates/hostapd/logging.php:9 ../templates/wg/logging.php:9
+msgid "Logfile output"
+msgstr "Nội dung tệp nhật ký"
+
+#: ../templates/hostapd/logging.php:15
+msgid "Log level"
+msgstr "Mức độ ghi nhật ký"
+
+#: ../templates/hostapd/logging.php:16
+msgid "Higher levels reduce log verbosity. Informational is recommended."
+msgstr "Các mức cao hơn sẽ giảm mức độ chi tiết của nhật ký. Nên sử dụng mức \"Informational\"."
+
 #: ../templates/hostapd/basic.php:14
 msgid "Please provide a valid SSID."
 msgstr "Vui lòng nhập SSID hợp lệ."
@@ -3454,78 +3276,463 @@ msgstr "Các tiêu chuẩn không dây không tương thích với bộ điều 
 msgid "Based on the selected interface, 802.11%s is suggested."
 msgstr "Dựa trên giao diện đã chọn, đề xuất sử dụng 802.11%s."
 
-#: ../templates/hostapd/security.php:2
-msgid "Security settings"
-msgstr "Cài đặt bảo mật"
+#: ../templates/hostapd/basic.php:30 ../templates/wifi_stations/network.php:61
+msgid "Channel"
+msgstr "Kênh"
 
-#: ../templates/hostapd/security.php:6
-msgid "Security type"
-msgstr "Loại bảo mật"
+#: ../templates/adblock/custom.php:10
+msgid "Enable custom blocklist"
+msgstr "Bật danh sách chặn tùy chỉnh"
 
-#: ../templates/hostapd/security.php:10
-msgid "Encryption Type"
-msgstr "Loại mã hóa"
+#: ../templates/adblock/custom.php:14
+msgid "Define custom hosts to be blocked by entering an IPv4 or IPv6 address followed by any whitespace (spaces or tabs) and the host name."
+msgstr "Định nghĩa các máy chủ tùy chỉnh cần chặn bằng cách nhập địa chỉ IPv4 hoặc IPv6, tiếp theo là một khoảng trắng (khoảng cách hoặc tab) và tên máy chủ."
 
-#: ../templates/hostapd/security.php:14
-msgid "802.11w"
-msgstr "802.11w"
+#: ../templates/adblock/custom.php:15
+msgid "<b>IPv4 example:</b> 0.0.0.0 badhost.com"
+msgstr "<b>Ví dụ về IPv4:</b> 0.0.0.0 badhost.com"
 
-#: ../templates/hostapd/security.php:15
-msgid "802.11w extends strong cryptographic protection to a select set of robust management frames, including Deauthentication, Disassociation and certain categories of Action Management frames. Collectively, this is known as Management Frame Protection (MFP)."
-msgstr "Tiêu chuẩn 802.11w mở rộng khả năng bảo mật mã hóa mạnh mẽ cho một tập hợp các khung quản lý ổn định, bao gồm các khung Hủy xác thực, Ngắt kết nối và một số loại khung Quản lý hành động. Tổng thể, tính năng này được gọi là Bảo vệ khung quản lý (MFP)."
+#: ../templates/adblock/custom.php:17
+msgid "This option adds an <code>addn-hosts</code> directive to the dnsmasq configuration."
+msgstr "Tùy chọn này thêm chỉ thị <code>addn-hosts</code> vào tệp cấu hình dnsmasq."
 
-#: ../templates/hostapd/security.php:19
-msgid "Pre-shared key (PSK)"
-msgstr "Khóa được chia sẻ trước (PSK)"
+#: ../templates/adblock/stats.php:3
+msgid "Statistics"
+msgstr "Thống kê"
 
-#: ../templates/hostapd/security.php:24
-msgid "Please provide a valid PSK."
-msgstr "Vui lòng cung cấp mã PSK hợp lệ."
+#: ../templates/adblock/general.php:10
+msgid "Enable blocklists"
+msgstr "Bật danh sách chặn"
 
-#: ../templates/hostapd/security.php:32
+#: ../templates/adblock/general.php:13
+msgid "Enable this option if you want RaspAP to <b>block DNS requests for ads, tracking and other virtual garbage</b>. Blocklists are gathered from multiple, actively maintained sources and automatically updated, cleaned, optimized and moderated on a daily basis."
+msgstr "Hãy bật tùy chọn này nếu bạn muốn RaspAP <b>chặn các yêu cầu DNS liên quan đến quảng cáo, theo dõi và các nội dung rác kỹ thuật số khác</b>. Danh sách chặn được thu thập từ nhiều nguồn khác nhau, được duy trì thường xuyên và được tự động cập nhật, lọc, tối ưu hóa và kiểm duyệt hàng ngày."
+
+#: ../templates/adblock/general.php:15
+msgid "This option adds <code>conf-file</code> and <code>addn-hosts</code> to the dnsmasq configuration."
+msgstr "Tùy chọn này sẽ thêm <code>tệp cấu hình</code> và <code>các máy chủ bổ sung</code> vào cấu hình dnsmasq."
+
+#: ../templates/adblock/general.php:22
+msgid "Hostnames blocklist last updated"
+msgstr "Danh sách chặn tên máy chủ được cập nhật lần cuối"
+
+#: ../templates/adblock/general.php:24
+msgid "Domains blocklist last updated"
+msgstr "Danh sách chặn tên miền được cập nhật lần cuối"
+
+#: ../templates/adblock/general.php:29
+msgid "Choose a blocklist provider"
+msgstr "Chọn nhà cung cấp danh sách chặn"
+
+#: ../templates/adblock/general.php:33
+msgid "Update now"
+msgstr "Cập nhật ngay"
+
+#: ../templates/wg/logging.php:6
+msgid "Enable this option to display an updated <code>wg-quick</code> debug log."
+msgstr "Bật tùy chọn này để hiển thị nhật ký gỡ lỗi <code>wg-quick</code> đã được cập nhật."
+
+#: ../templates/wg/peers.php:10
+msgid "Enable peer"
+msgstr "Bật chế độ ngang hàng"
+
+#: ../templates/wg/peers.php:13
+msgid "Enable this option to encrypt traffic by creating a tunnel between RaspAP and this peer."
+msgstr "Bật tùy chọn này để mã hóa lưu lượng truy cập bằng cách tạo một đường hầm giữa RaspAP và thiết bị đối tác này."
+
+#: ../templates/wg/peers.php:14
+msgid "This option adds <code>client.conf</code> to the WireGuard configuration."
+msgstr "Tùy chọn này sẽ thêm tệ <code>p client.conf</code> vào cấu hình WireGuard."
+
+#: ../templates/wg/peers.php:20
+msgid "Peer public key"
+msgstr "Khóa công khai của đối tác"
+
+#: ../templates/wg/peers.php:33
+msgid "Use a pre-shared key"
+msgstr "Sử dụng khóa được chia sẻ trước"
+
+#: ../templates/wg/peers.php:36
+msgid "Adds a 256-bit symmetric key to both sides of the tunnel for post-quantum resistance."
+msgstr "Thêm khóa đối xứng 256 bit cho cả hai đầu đường hầm để chống lại máy tính lượng tử."
+
+#: ../templates/wg/peers.php:37
+msgid "Transfer the peer configuration to your device over a trusted connection."
+msgstr "Chuyển cấu hình của thiết bị ngang hàng sang thiết bị của bạn qua kết nối đáng tin cậy."
+
+#: ../templates/wg/peers.php:41
+msgid "Generated on save"
+msgstr "Được tạo khi lưu"
+
+#: ../templates/wg/peers.php:42
+msgid "Generate a new pre-shared key"
+msgstr "Tạo khóa được chia sẻ trước mới"
+
+#: ../templates/wg/peers.php:49 ../templates/wg/general.php:123
+msgid "Local Port"
+msgstr "Cảng địa phương"
+
+#: ../templates/wg/peers.php:63
+msgid "Endpoint address"
+msgstr "Địa chỉ điểm cuối"
+
+#: ../templates/wg/peers.php:70
+msgid "Allowed IPs"
+msgstr "Các địa chỉ IP được phép"
+
+#: ../templates/wg/peers.php:77
+msgid "Persistent keepalive"
+msgstr "Giữ kết nối liên tục"
+
+#: ../templates/wg/peers.php:88
+msgid "Scan this QR code with your client to connect to this tunnel"
+msgstr "Hãy quét mã QR này bằng ứng dụng của bạn để kết nối với đường hầm này"
+
+#: ../templates/wg/peers.php:89
+msgid "or download the <code>client.conf</code> file to your device."
+msgstr "hoặc tải tệp <code>client.conf</code> về thiết bị của bạn."
+
+#: ../templates/wg/configs.php:6
+msgid "Currently available WireGuard file configurations are displayed below."
+msgstr "Dưới đây là các tệp cấu hình WireGuard hiện có."
+
+#: ../templates/wg/configs.php:7
+msgid "Activating a configuration will restart the <code>wg-quick</code> service."
+msgstr "Việc kích hoạt cấu hình sẽ khởi động lại dịch vụ <code>wg-quick</code>."
+
+#: ../templates/wg/general.php:5
+msgid "Tunnel settings"
+msgstr "Cài đặt đường hầm"
+
+#: ../templates/wg/general.php:12
+msgid "Configuration Method"
+msgstr "Phương pháp cấu hình"
+
+#: ../templates/wg/general.php:15
+msgid "Upload file"
+msgstr "Tải lên tệp"
+
+#: ../templates/wg/general.php:19
+msgid "Create manually"
+msgstr "Tạo thủ công"
+
+#: ../templates/wg/general.php:27
+msgid "Upload a WireGuard config"
+msgstr "Tải lên tệp cấu hình WireGuard"
+
+#: ../templates/wg/general.php:29
+msgid "This option uploads and installs an existing WireGuard <code>.conf</code> file on this device."
+msgstr "Tùy chọn này sẽ tải lên và cài đặt tệp <code>.conf</code> của WireGuard đã có sẵn trên thiết bị này."
+
+#: ../templates/wg/general.php:38
+msgid "Apply iptables rules to the selected interface"
+msgstr "Áp dụng các quy tắc iptables cho giao diện đã chọn"
+
+#: ../templates/wg/general.php:39
+msgid "Recommended if you wish to forward network traffic from the wg0 interface to clients connected on a desired interface. The active AP interface is the default."
+msgstr "Được khuyến nghị nếu bạn muốn chuyển tiếp lưu lượng mạng từ giao diện wg0 sang các thiết bị khách kết nối với giao diện mong muốn. Giao diện AP đang hoạt động là giao diện mặc định."
+
+#: ../templates/wg/general.php:41
+msgid "This option adds <strong>iptables</strong> <code>Postup</code> and <code>PostDown</code> rules for the interface selected below."
+msgstr "Tùy chọn này sẽ thêm các quy tắc <code>Postup</code> và <code>PostDown</code> <strong>của iptables</strong> cho giao diện được chọn bên dưới."
+
+#: ../templates/wg/general.php:50
+msgid "Enable kill switch"
+msgstr "Bật công tắc ngắt khẩn cấp"
+
+#: ../templates/wg/general.php:51
+msgid "Recommended if you wish to prevent the flow of unencrypted packets through non-WireGuard interfaces."
+msgstr "Được khuyến nghị nếu bạn muốn ngăn chặn việc truyền các gói tin không được mã hóa qua các giao diện không phải WireGuard."
+
+#: ../templates/wg/general.php:53
+msgid "This option adds <strong>iptables</strong> <code>PostUp</code> and <code>PreDown</code> rules for the configured interface."
+msgstr "Tùy chọn này sẽ thêm các quy tắc <code>PostUp</code> và <code>PreDown</code> <strong>của iptables</strong> cho giao diện đã được cấu hình."
+
+#: ../templates/wg/general.php:59
+msgid "Allow NTP outside the tunnel"
+msgstr ""
+
+#: ../templates/wg/general.php:60
+msgid "Lets the device set its clock while the tunnel is down. A WireGuard handshake fails when the clock is behind."
+msgstr ""
+
+#: ../templates/wg/general.php:65
+msgid "Allow DNS to the uplink DNS servers outside the tunnel"
+msgstr ""
+
+#: ../templates/wg/general.php:66
+msgid "Lets the device resolve names (for example NTP servers) while the tunnel is down. The DNS requests of this device go outside the tunnel. AP clients are not affected."
+msgstr ""
+
+#: ../templates/wg/general.php:71
+msgid "Allow captive portal login"
+msgstr ""
+
+#: ../templates/wg/general.php:72
+msgid "When the uplink network needs a login (for example in a hotel), AP clients can open the login page while the tunnel is down. The dashboard shows a button that allows the login for 5 minutes. During this time, the HTTP and DNS requests of AP clients go outside the tunnel. HTTPS stays blocked, so a login page that uses only HTTPS does not work."
+msgstr ""
+
+#: ../templates/wg/general.php:77
+msgid "Allow the login automatically"
+msgstr ""
+
+#: ../templates/wg/general.php:78
+msgid "Allows the login without a click when the device finds a captive portal, until the tunnel works again. A network that blocks the tunnel and shows a false login page can then see the HTTP and DNS requests of AP clients."
+msgstr ""
+
+#: ../templates/wg/general.php:88
+msgid "Select WireGuard configuration file (.conf)"
+msgstr "Chọn tệp cấu hình WireGuard (.conf)"
+
+#: ../templates/wg/general.php:98
+msgid "Create a local WireGuard config"
+msgstr "Tạo tệp cấu hình WireGuard cục bộ"
+
+#: ../templates/wg/general.php:102
+msgid "Enable server"
+msgstr "Bật máy chủ"
+
+#: ../templates/wg/general.php:106
+msgid "Enable this option to secure network traffic by creating an encrypted tunnel between RaspAP and configured peers."
+msgstr "Bật tùy chọn này để bảo mật lưu lượng mạng bằng cách tạo một đường hầm mã hóa giữa RaspAP và các thiết bị đối tác đã được cấu hình."
+
+#: ../templates/wg/general.php:107
+msgid "This setting generates a new WireGuard <code>.conf</code> file on this device."
+msgstr "Cài đặt này sẽ tạo một tệp <code>.conf</code> mới của WireGuard trên thiết bị này."
+
+#: ../templates/wg/general.php:114
+msgid "Local public key"
+msgstr "Khóa công khai cục bộ"
+
+#: ../templates/wifi_stations/network.php:57
+msgid "Not configured"
+msgstr "Chưa được cấu hình"
+
+#: ../templates/wifi_stations/network.php:70
+msgid "RSSI"
+msgstr "RSSI"
+
+#: ../templates/wifi_stations/network.php:92
+msgid "Passphrase"
+msgstr "Cụm mật khẩu"
+
+#: ../templates/wifi_stations/network.php:107
+msgid "Disconnect"
+msgstr "Ngắt kết nối"
+
+#: ../templates/wifi_stations/network.php:112
+msgid "Add"
+msgstr "Thêm"
+
+#: ../templates/about/general.php:8
+msgid "RaspAP"
+msgstr "RaspAP"
+
+#: ../templates/about/general.php:20
 #, php-format
-msgid "Scan this QR code directly or %s %sprint a sign%s for your users."
-msgstr "Quét mã QR này trực tiếp hoặc truy cập %s %sđể in một bảng hướng dẫn tại%s dành cho người dùng của bạn."
+msgid "RaspAP is a co-creation of %1$s and %2$s with the contributions of our %3$s and %4$s. Learn more about joining the project as a %5$s, %6$s or %7$s."
+msgstr ""
 
-#: ../ajax/networking/get_nl80211_band.php:37
+#: ../templates/about/general.php:23
+msgid "developer community"
+msgstr "cộng đồng nhà phát triển"
+
+#: ../templates/about/general.php:24
+msgid "language translators"
+msgstr "công cụ dịch ngôn ngữ"
+
+#: ../templates/about/general.php:25
+msgid "code contributor"
+msgstr "người đóng góp mã nguồn"
+
+#: ../templates/about/general.php:26
+msgid "translator"
+msgstr "người dịch"
+
+#: ../templates/about/general.php:27
+msgid "financial sponsor"
+msgstr "nhà tài trợ tài chính"
+
+#: ../templates/system/plugins.php:8
+msgid "The following user plugins are available to extend RaspAP's functionality."
+msgstr "Các plugin người dùng sau đây có sẵn để mở rộng chức năng của RaspAP."
+
+#: ../templates/system/plugins.php:12
+msgid "Choose <strong>Details</strong> for more information and to install a plugin."
+msgstr "Chọn \" <strong>Chi tiết</strong> \" để xem thêm thông tin và cài đặt tiện ích mở rộng."
+
+#: ../templates/system/theme.php:3
+msgid "Theme settings"
+msgstr "Cài đặt chủ đề"
+
+#: ../templates/system/theme.php:8
+msgid "Select a theme"
+msgstr "Chọn một chủ đề"
+
+#: ../templates/system/theme.php:12
+msgid "Color"
+msgstr "Màu sắc"
+
+#: ../templates/system/theme.php:18
+msgid "Dark Mode"
+msgstr "Chế độ tối"
+
+#: ../templates/system/theme.php:25
+msgid "Use the dark mode from the current theme"
+msgstr "Sử dụng chế độ tối từ chủ đề hiện tại"
+
+#: ../templates/system/theme.php:28
+msgid "System Theme"
+msgstr "Chủ đề hệ thống"
+
+#: ../templates/system/theme.php:35
+msgid "Uses the color mode of your system"
+msgstr "Sử dụng chế độ màu của hệ thống"
+
+#: ../templates/system/theme.php:40
+msgid "Alert messages"
+msgstr "Thông báo cảnh báo"
+
+#: ../templates/system/theme.php:44
+msgid "Automatically close alerts after a specified timeout"
+msgstr "Tự động đóng các thông báo sau khi hết thời gian chờ đã đặt"
+
+#: ../templates/system/theme.php:50
+msgid "Alert close timeout (milliseconds)"
+msgstr "Thời gian chờ đóng cảnh báo (miligiây)"
+
+#: ../templates/system/tools.php:3
+msgid "System tools"
+msgstr "Công cụ hệ thống"
+
+#: ../templates/system/tools.php:10
 #, php-format
-msgid "The selected interface (%s) has support for the 2.4 GHz wireless band only."
-msgstr "Giao diện đã chọn (%s) chỉ hỗ trợ băng tần không dây 2,4 GHz."
+msgid "To generate a system <a href=\"%s\" target=\"_blank\">debug log</a>, click or tap the button below."
+msgstr "Để tạo <a href=\"%s\" target=\"_blank\">nhật ký gỡ lỗi</a> hệ thống, hãy nhấp hoặc nhấn vào nút bên dưới."
 
-#: ../ajax/networking/get_nl80211_band.php:40
+#: ../templates/system/tools.php:13
+msgid "Debug log information contains the RaspAP version, current state and configuration of AP related services, installed system packages, Linux kernel version and networking details. No passwords or other sensitive data are included."
+msgstr "Thông tin nhật ký gỡ lỗi bao gồm phiên bản RaspAP, trạng thái hiện tại và cấu hình của các dịch vụ liên quan đến điểm truy cập (AP), các gói phần mềm hệ thống đã cài đặt, phiên bản nhân Linux và các chi tiết về mạng. Không có mật khẩu hay dữ liệu nhạy cảm nào được bao gồm trong đó."
+
+#: ../templates/system/tools.php:24
 #, php-format
-msgid "The selected interface (%s) has support for the 5 GHz wireless band only."
-msgstr "Giao diện đã chọn (%s) chỉ hỗ trợ băng tần không dây 5 GHz."
+msgid "To <a href=\"%s\" target=\"_blank\">inspect adapters</a> attached to this device, click or tap the button below."
+msgstr "Để <a href=\"%s\" target=\"_blank\">kiểm tra các bộ chuyển đổi</a> được kết nối với thiết bị này, hãy nhấp hoặc nhấn vào nút bên dưới."
 
-#: ../ajax/networking/get_nl80211_band.php:43
+#: ../templates/system/tools.php:27
+msgid "The adapter inspection tool returns details about external WLAN devices including drivers, supported modes and so on."
+msgstr "Công cụ kiểm tra bộ điều hợp sẽ hiển thị thông tin chi tiết về các thiết bị WLAN bên ngoài, bao gồm trình điều khiển, các chế độ được hỗ trợ, v.v."
+
+#: ../templates/system/tools.php:38
 #, php-format
-msgid "The selected interface (%s) has support for both the 2.4 and 5 GHz wireless bands."
-msgstr "Thiết bị được chọn (%s) hỗ trợ cả hai dải tần số không dây 2,4 GHz và 5 GHz."
+msgid "To reset RaspAP to its <a href=\"%s\" target=\"_blank\">initial configuration</a>, click or tap the button below."
+msgstr "Để khôi phục <a href=\"%s\" target=\"_blank\">cài đặt ban đầu</a> cho RaspAP, hãy nhấp hoặc chạm vào nút bên dưới."
 
-#: ../ajax/networking/get_nl80211_band.php:46
+#: ../templates/system/tools.php:40
+msgid "Restores all access point (AP) service settings to their default values. This applies to hostapd, dhcpcd and dnsmasq."
+msgstr "Khôi phục tất cả cài đặt dịch vụ của điểm truy cập (AP) về giá trị mặc định. Tính năng này áp dụng cho hostapd, dhcpcd và dnsmasq."
+
+#: ../templates/system/tools.php:42
+msgid "Custom files for optional components such as Ad Blocking, WireGuard or OpenVPN will remain on the system."
+msgstr "Các tệp tùy chỉnh dành cho các thành phần tùy chọn như Chặn quảng cáo, WireGuard hoặc OpenVPN sẽ vẫn được lưu giữ trên hệ thống."
+
+#: ../templates/system/tools.php:47
+msgid "Perform reset"
+msgstr "Thực hiện khôi phục cài đặt gốc"
+
+#: ../templates/system/advanced.php:9
+msgid "Web server port"
+msgstr "Cổng máy chủ web"
+
+#: ../templates/system/advanced.php:15
+msgid "Web server bind address"
+msgstr "Địa chỉ kết nối của máy chủ web"
+
+#: ../templates/system/advanced.php:21
+msgid "Allowed networks"
+msgstr "Mạng được phép"
+
+#: ../templates/system/advanced.php:23
+msgid "Allow access to the web interface only from these IP addresses or networks in CIDR notation, separated by commas. Other clients get a \"403 Forbidden\" response. Leave empty to allow access from all networks."
+msgstr "Chỉ cho phép truy cập giao diện web từ các địa chỉ IP hoặc mạng theo ký hiệu CIDR này, phân cách bằng dấu phẩy. Các máy khách khác sẽ nhận phản hồi \"403 Forbidden\". Để trống để cho phép truy cập từ mọi mạng."
+
+#: ../templates/system/advanced.php:28
+msgid "Diagnostic log size limit (KB)"
+msgstr "Giới hạn kích thước nhật ký chẩn đoán (KB)"
+
+#: ../templates/system/advanced.php:35
+msgid "SSL Certificate (HTTPS)"
+msgstr "Chứng chỉ SSL (HTTPS)"
+
+#: ../templates/system/advanced.php:37
 #, php-format
-msgid "The selected interface (%s) does not support wireless mode operation."
-msgstr "Giao diện đã chọn (%s) không hỗ trợ chế độ hoạt động không dây."
+msgid "An SSL Certificate has been created for this system. To download and install it on your system, use the button below and the <a href=\"%s\" target=\"_blank\">documentation</a> to install the certificate on your device."
+msgstr "Chứng chỉ SSL đã được tạo cho hệ thống này. Để tải xuống và cài đặt chứng chỉ này trên hệ thống của bạn, hãy nhấp vào nút bên dưới và tham khảo <a href=\"%s\" target=\"_blank\">tài liệu hướng dẫn</a> để cài đặt chứng chỉ trên thiết bị của bạn."
 
-#: ../app/lib/signprint.php:18
-msgid "Printable Wi-Fi sign"
-msgstr "Biển báo Wi-Fi có thể in"
+#: ../templates/system/advanced.php:38
+msgid "Download rootCA.pem"
+msgstr "Tải xuống tệp rootCA.pem"
 
-#: ../app/lib/signprint.php:35
-msgid "Wi-Fi Connect"
-msgstr "Kết nối Wi-Fi"
+#: ../templates/system/advanced.php:40
+#, php-format
+msgid "To install an SSL Certificate and access the RaspAP Admin Panel via HTTPS, please refer to the <a href=\"%s\" target=\"_blank\">documentation</a>."
+msgstr "Để cài đặt Chứng chỉ SSL và truy cập Bảng điều khiển quản trị RaspAP qua HTTPS, vui lòng tham khảo <a href=\"%s\" target=\"_blank\">tài liệu hướng dẫn</a>."
 
-#: ../app/lib/signprint.php:52
-msgid "To connect with your phone or tablet, scan the QR code above with your camera app."
-msgstr "Để kết nối với điện thoại hoặc máy tính bảng của bạn, hãy quét mã QR ở trên bằng ứng dụng máy ảnh."
+#: ../templates/system/advanced.php:47
+msgid "Restart lighttpd"
+msgstr "Khởi động lại lighttpd"
 
-#: ../app/lib/signprint.php:53
-msgid "For other devices, use the login credentials below."
-msgstr "Đối với các thiết bị khác, hãy sử dụng thông tin đăng nhập dưới đây."
+#: ../templates/system/basic.php:10
+msgid "System Information"
+msgstr "Thông tin hệ thống"
 
-#: ../app/lib/signprint.php:63
-msgid "Network"
-msgstr "Mạng"
+#: ../templates/system/basic.php:36
+msgid "Hostname"
+msgstr "Tên máy chủ"
+
+#: ../templates/system/basic.php:40
+msgid "Pi Revision"
+msgstr "Phiên bản Pi"
+
+#: ../templates/system/basic.php:44
+msgid "OS"
+msgstr "Hệ điều hành"
+
+#: ../templates/system/basic.php:48
+msgid "Kernel"
+msgstr "Hạt nhân"
+
+#: ../templates/system/basic.php:52
+msgid "Uptime"
+msgstr "Thời gian hoạt động"
+
+#: ../templates/system/basic.php:56
+msgid "System Time"
+msgstr "Thời gian hệ thống"
+
+#: ../templates/system/basic.php:65
+msgid "Memory Used"
+msgstr "Dung lượng bộ nhớ đã sử dụng"
+
+#: ../templates/system/basic.php:77
+msgid "Storage Used"
+msgstr "Dung lượng đã sử dụng"
+
+#: ../templates/system/basic.php:89
+msgid "CPU Load"
+msgstr "Tải CPU"
+
+#: ../templates/system/basic.php:101
+msgid "CPU Temp"
+msgstr "Nhiệt độ CPU"
+
+#: ../templates/system/language.php:3
+msgid "Language settings"
+msgstr "Cài đặt ngôn ngữ"
+
+#: ../templates/system/language.php:6
+msgid "Select a language"
+msgstr "Chọn ngôn ngữ"
 
 #~ msgid "This toggles the <code>gateway</code>/<code>nogateway</code> option for this interface in the DHCPCD configuration."
 #~ msgstr "Tùy chọn này cho phép bật/tắt tùy chọn<code>gateway/nogateway</code> cho giao diện này trong cấu hình DHCPCD."

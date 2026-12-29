@@ -87,6 +87,10 @@ mkdir -p /etc/dnsmasq.d
 cf() { printf '%b' "$2" | /usr/local/sbin/raspap-config-file.sh install dnsmasq "$1" 2>&1; }
 out=$(cf wlan0 '# RaspAP wlan0\ninterface=wlan0\ndomain-needed\ndhcp-range=10.3.141.50,10.3.141.254,255.255.255.0,12h\ndhcp-option=6,9.9.9.9,1.1.1.1\ndhcp-host=aa:bb:cc:dd:ee:ff,10.3.141.20\nserver=9.9.9.9\nno-resolv\nlog-dhcp\nlog-queries\n')
 c "the options of the web interface are accepted" '[ -f /etc/dnsmasq.d/090_wlan0.conf ] && grep -q dhcp-host /etc/dnsmasq.d/090_wlan0.conf'
+out=$(cf wlan5 'interface=wlan5\nport=0\n')
+c "port=0 (no DNS server) is accepted" 'grep -qx port=0 /etc/dnsmasq.d/090_wlan5.conf'
+out=$(cf wlan6 'interface=wlan6\nport=5353\n')
+c "another port is refused" '[ ! -e /etc/dnsmasq.d/090_wlan6.conf ]'
 out=$(cf uap0 'interface=lo,uap0               # comment\nbind-dynamic                    # comment\nserver=8.8.8.8                  # comment\nbogus-priv\n')
 c "the uap0 lines with comments are accepted" '[ -f /etc/dnsmasq.d/090_uap0.conf ]'
 out=$(cf raspap 'log-facility=/var/log/dnsmasq.log\nconf-dir=/etc/dnsmasq.d\n')

@@ -82,6 +82,7 @@ function DisplayDHCPConfig()
     $log_dhcp = (preg_grep('/log-dhcp/', $return));
     $log_queries = (preg_grep('/log-queries/', $return));
     $log_queries_extra = (preg_grep('/^\s*log-queries\s*=\s*extra\b/', $return));
+    $disable_dns = (preg_grep('/^\s*port\s*=\s*0\s*$/', $return));
     $conf = ParseConfig($return);
     exec('cat '. RASPI_DNSMASQ_PREFIX.$ap_iface.'.conf', $return);
     $conf = array_merge(ParseConfig($return));
@@ -104,6 +105,7 @@ function DisplayDHCPConfig()
     count($log_dhcp) > 0 ? $conf['log-dhcp'] = true : false ;
     count($log_queries) > 0 ? $conf['log-queries'] = true : false ;
     count($log_queries_extra) > 0 ? $conf['log-queries-extra'] = true : false ;
+    count($disable_dns) > 0 ? $conf['disable-dns'] = true : false ;
 
     // the log is not readable for other users, the helper reads it
     $limit = (int)($_SESSION['log_limit'] ?? RASPI_LOG_SIZE_LIMIT) * 1024;
@@ -136,7 +138,12 @@ function saveDHCPConfig($status)
 {
     $dhcpcd = new DhcpcdManager();
     $dnsmasq = new DnsmasqManager();
-    $iface = $_POST['interface'];
+    $iface = $_POST['interface'] ?? '';
+
+    if (!is_string($iface) || !preg_match('/^[a-zA-Z0-9_.-]{1,15}$/', $iface)) {
+        $status->addMessage(_('Invalid interface name.'), 'danger');
+        return false;
+    }
 
     // Always save dhcpcd static IP config
     $errors = $dhcpcd->validate($_POST);
@@ -159,9 +166,17 @@ function saveDHCPConfig($status)
         $errors = $dnsmasq->validate($_POST);
         if (empty($errors)) {
             $config = $dnsmasq->buildConfigEx($iface, $_POST);
-            $return = $dnsmasq->saveConfig($config, $iface);
+            try {
+                $dnsmasq->saveConfig($config, $iface);
+            } catch (\RuntimeException $e) {
+                $status->addMessage($e->getMessage(), 'danger');
+            }
             $config = $dnsmasq->buildDefault($_POST);
-            $return = $dnsmasq->saveConfigDefault($config);
+            try {
+                $dnsmasq->saveConfigDefault($config);
+            } catch (\RuntimeException $e) {
+                $status->addMessage($e->getMessage(), 'danger');
+            }
         } else {
             foreach ($errors as $error) {
                 $status->addMessage($error, 'danger');

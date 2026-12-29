@@ -7,12 +7,16 @@ require_once '../../includes/authenticate.php';
 
 $entity = $_POST['entity'] ?? '';
 
-if (in_array($entity, ['wg-server', 'wg-peer'], true)) {
-
+if ($entity === 'wg-psk') {
+    $wgdata['psk'] = trim((string)\RaspAP\Networking\VpnFile::run(['wireguard', 'genpsk']));
+} elseif (in_array($entity, ['wg-server', 'wg-peer'], true)) {
     // generate the public/private key pair of the entity in /etc/wireguard,
     // without a copy of the private key in /tmp
     $pubkey = \RaspAP\Networking\VpnFile::run(['wireguard', 'genkey', $entity]);
     $wgdata['pubkey'] = trim((string)$pubkey);
-
-    echo json_encode($wgdata);
+} else {
+    http_response_code(400);
+    exit;
 }
+
+echo json_encode($wgdata);

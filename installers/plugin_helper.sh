@@ -2,8 +2,8 @@
 #
 # RaspAP plugin helper (hardened fork)
 #
-# Description: Installs a plugin of the plugin list. www-data runs this
-# script with sudo and gives only the name of the plugin. Everything else
+# Description: Installs or uninstalls a plugin of the plugin list. www-data runs
+# this script with sudo and gives only the name of the plugin. Everything else
 # comes from root-owned copies that the installer makes:
 # - /etc/raspap/plugins/plugins.json, the plugin list of the release: the
 #   sudo rules, packages, configuration files, permissions and JavaScript;
@@ -16,9 +16,13 @@
 # You are not obligated to bundle the LICENSE file with your RaspAP projects as long
 # as you leave these references intact in the header comments of your source files.
 #
-# Usage: plugin_helper.sh install <name>   the name of the plugin list, for example "NTP Server"
+# An uninstall removes the sudo rules, the plugin and its JavaScript, and the
+# iptables rules of the Firewall plugin. Packages and configuration files stay.
 #
-# Exit status: 0 installed, 1 system error, 2 refused, 3 already installed
+# Usage: plugin_helper.sh install|uninstall <name>
+#        the name of the plugin list, for example "NTP Server"
+#
+# Exit status: 0 done, 1 system error, 2 refused, 3 already installed or not installed
 
 set -o errexit
 set -o nounset
@@ -56,7 +60,7 @@ die() {
 }
 
 usage() {
-    echo "Usage: $0 install <name>" >&2
+    echo "Usage: $0 install|uninstall <name>" >&2
     exit 2
 }
 
@@ -126,7 +130,8 @@ plugin_file() {
     [[ "$(realpath -- "$src/$rel")" == "$src_real"/* ]] || die 2 "refused plugin file (outside the plugin): $rel"
 }
 
-[ "$#" -eq 2 ] && [ "$1" = install ] || usage
+[ "$#" -eq 2 ] && [[ "$1" == install || "$1" == uninstall ]] || usage
+action="$1"
 name="$2"
 [ "$(id -u)" = 0 ] || die 1 "run this script as root"
 command -v jq > /dev/null || die 1 "jq is missing"
@@ -144,18 +149,39 @@ field() { jq -r "$1" <<< "$entry"; }
 IFS=$'\x1f' read -r reason install_path uri unsupported < <(jq -r '[(.unavailable // ""), (.install_path // ""),
     (.plugin_uri // ""), ([("keys", "dpkgs", "user_nonprivileged") as $k | select((.[$k] // []) | length > 0) | $k] | join(" "))]
     | join("\u001f")' <<< "$entry")
-[ -z "$reason" ] || die 2 "$name is not available in the hardened fork: $reason"
-[ "$install_path" = plugins-available ] || die 2 "$name: the hardened fork installs only bundled plugins"
-[ -z "$unsupported" ] || die 2 "$name: \"${unsupported%% *}\" is not supported in the hardened fork"
-
 dir=$(basename "$uri")
 [[ "$dir" =~ ^[A-Za-z0-9_-]{1,64}$ ]] || die 2 "$name: invalid plugin directory"
 plugin_name="${name// /}"
 [[ "$plugin_name" =~ ^[A-Za-z0-9_-]{1,64}$ ]] || die 2 "invalid plugin name: $name"
+target="$webroot_dir/plugins/$dir"
+
+if [ "$action" = uninstall ]; then
+    if [ ! -e "$target" ] && [ ! -L "$target" ]; then
+        echo "$name is not installed" >&2
+        exit 3
+    fi
+    if [ "$dir" = Firewall ] && [ -x /usr/local/sbin/raspap-firewall.sh ]; then
+        /usr/local/sbin/raspap-firewall.sh remove >&2 || die 1 "unable to remove the firewall rules"
+    fi
+    rm -f -- "/etc/sudoers.d/090_$plugin_name"
+    # www-data can change the web root, so root does not remove files there
+    mapfile -t scripts < <(field '.javascript.source? // empty')
+    for js in "${scripts[@]}"; do
+        [[ "$(basename "$js")" == *.js ]] || continue
+        runuser -u "$raspap_user" -- rm -f -- "$webroot_dir/app/js/plugins/$(basename "$js")"
+    done
+    runuser -u "$raspap_user" -- rm -rf -- "$target" || die 1 "unable to remove $target"
+    echo "OK"
+    exit 0
+fi
+
+[ -z "$reason" ] || die 2 "$name is not available in the hardened fork: $reason"
+[ "$install_path" = plugins-available ] || die 2 "$name: the hardened fork installs only bundled plugins"
+[ -z "$unsupported" ] || die 2 "$name: \"${unsupported%% *}\" is not supported in the hardened fork"
+
 src="$available/$dir"
 [ -d "$src" ] && [ ! -L "$src" ] && [ "$(stat -c %u "$src")" = 0 ] || die 1 "$src is missing or not owned by root"
 src_real=$(realpath -- "$src")
-target="$webroot_dir/plugins/$dir"
 if [ -e "$target" ] || [ -L "$target" ]; then
     echo "$name is already installed" >&2
     exit 3

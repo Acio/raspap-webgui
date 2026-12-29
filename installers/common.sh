@@ -1314,6 +1314,7 @@ function _default_configuration() {
         echo "Copying config/hostapd.conf to /etc/hostapd/hostapd.conf"
         # the WiFi password: root and the web interface (group www-data) only
         sudo install -o root -g www-data -m 640 $webroot_dir/config/hostapd.conf /etc/hostapd/hostapd.conf || _install_status 1 "Unable to move hostapd configuration file"
+        _set_hostapd_country /etc/hostapd/hostapd.conf
 
         echo "Copying config/090_raspap.conf to $raspap_default"
         sudo cp $webroot_dir/config/090_raspap.conf $raspap_default || _install_status 1 "Unable to move dnsmasq default configuration file"
@@ -1365,6 +1366,38 @@ function _default_configuration() {
     else
         _install_log "Copying defaults.json to $raspap_network"
         sudo cp $webroot_dir/config/defaults.json $raspap_network || _install_status 1 "Unable to move defaults.json settings"
+    fi
+}
+
+# Outputs the WiFi country configured for the system (e.g. with Raspberry Pi Imager
+# or raspi-config), read from the last cfg80211.ieee80211_regdom on the kernel command line
+# or else the global regulatory domain reported by iw
+function _get_wifi_country() {
+    local cmdline="${1:-/proc/cmdline}"
+    local country
+
+    country=$(grep -o 'cfg80211\.ieee80211_regdom=[^[:space:]]*' "$cmdline" 2>/dev/null | tail -n 1 | cut -d= -f2) || true
+    if [ -z "$country" ] && command -v iw > /dev/null; then
+        country=$(iw reg get 2>/dev/null | sed -n 's/^country \([^:]*\):.*/\1/p' | head -n 1) || true
+    fi
+    country=${country^^}
+    # 00 (world) and 99 (unset) are not countries
+    if [[ "$country" =~ ^[A-Z]{2}$ ]]; then
+        echo "$country"
+    fi
+}
+
+# Sets the hostapd country_code to the WiFi country configured for the system
+function _set_hostapd_country() {
+    local hostapd_conf="$1"
+    local country
+
+    country=$(_get_wifi_country)
+    if [ -n "$country" ]; then
+        echo "Setting hostapd country_code to $country"
+        sudo sed -i "s/^country_code=.*/country_code=$country/" "$hostapd_conf" || _install_status 1 "Unable to set country_code in $hostapd_conf"
+    else
+        echo "WiFi country not set for this system, keeping default hostapd country_code"
     fi
 }
 
@@ -1579,7 +1612,13 @@ function _patch_system_files() {
     sudo install -o root -g root -m 755 "$webroot_dir/installers/settime.sh" /usr/local/sbin/raspap-settime.sh || _install_status 1 "Unable to install set time script"
 
     _install_vpn_file_helper
+
+    # www-data runs this script with sudo, so it must be in a directory that
+    # only root can change
+    _install_log "Copying RaspAP web interface access script to /usr/local/sbin"
+    sudo install -o root -g root -m 755 "$webroot_dir/installers/webaccess.sh" /usr/local/sbin/raspap-webaccess.sh || _install_status 1 "Unable to install web interface access script"
     _install_uplink_watchdog
+    _install_hotspot_schedule
     _install_vnstat_helper
     _install_config_file_helper
 
@@ -1672,6 +1711,18 @@ function _install_uplink_watchdog() {
     sudo install -o root -g root -m 755 "$webroot_dir/installers/uplink-watchdog.sh" /usr/local/sbin/raspap-uplink-watchdog.sh || _install_status 1 "Unable to install uplink watchdog script"
     sudo install -o root -g root -m 644 "$webroot_dir/installers/raspap-uplink-watchdog.service" /etc/systemd/system/raspap-uplink-watchdog.service || _install_status 1 "Unable to install raspap-uplink-watchdog.service"
     sudo install -o root -g root -m 644 "$webroot_dir/installers/raspap-uplink-watchdog.timer" /etc/systemd/system/raspap-uplink-watchdog.timer || _install_status 1 "Unable to install raspap-uplink-watchdog.timer"
+    sudo systemctl daemon-reload
+}
+
+# Install the hotspot schedule. The timer runs as root and www-data can run
+# the script with sudo, so the script must be in a directory that only root
+# can change. The timer is off until a schedule is saved on the Hotspot page,
+# and an update keeps its state and times.
+function _install_hotspot_schedule() {
+    _install_log "Copying RaspAP hotspot schedule to /usr/local/sbin"
+    sudo install -o root -g root -m 755 "$webroot_dir/installers/hotspot-schedule.sh" /usr/local/sbin/raspap-hotspot-schedule.sh || _install_status 1 "Unable to install hotspot schedule script"
+    sudo install -o root -g root -m 644 "$webroot_dir/installers/raspap-hotspot-schedule.service" /etc/systemd/system/raspap-hotspot-schedule.service || _install_status 1 "Unable to install raspap-hotspot-schedule.service"
+    sudo install -o root -g root -m 644 "$webroot_dir/installers/raspap-hotspot-schedule.timer" /etc/systemd/system/raspap-hotspot-schedule.timer || _install_status 1 "Unable to install raspap-hotspot-schedule.timer"
     sudo systemctl daemon-reload
 }
 

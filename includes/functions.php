@@ -908,6 +908,18 @@ function loadFooterScripts($extraFooterScripts)
 }
 
 /**
+ * Checks that a network interface name is safe to use in paths and commands.
+ * It does not check that the interface exists, see validateInterface().
+ *
+ * @param mixed $interface
+ * @return bool
+ */
+function isValidInterfaceName($interface): bool
+{
+    return is_string($interface) && preg_match('/^[a-zA-Z0-9_.-]{1,15}$/D', $interface) === 1;
+}
+
+/**
  * Validate whether the given network interface exists on the system.
  * This function retrieves all currently available network interfaces using the `ip link show` command
  * and checks if the provided interface name is in the list.
@@ -958,7 +970,7 @@ function getCountryCodes($locale = 'en', $flag = true) {
     if ($flag && $compat) {
         $opt = '--flag';
     }
-    exec("isoquery $opt --locale $locale | awk -F'\t' '{print $5 \"\t\" $0}' | sort | cut -f2-", $output);
+    exec("isoquery $opt --locale " . escapeshellarg($locale) . " | awk -F'\t' '{print $5 \"\t\" $0}' | sort | cut -f2-", $output);
 
     $countryData = [];
     foreach ($output as $line) {
@@ -1179,7 +1191,7 @@ function getUserAvatar()
 function isPredictableIfaceName($interface)
 {
     $pattern = '/^(eth|en|wlan|wlp|eno)[0-9]+$/';
-    $enx_pattern = '/^enx|^wlx[0-9a-fA-F]{12}$/';
+    $enx_pattern = '/^(enx|wlx)[0-9a-fA-F]{12}$/';
     if (preg_match($pattern, $interface) ||
         preg_match($enx_pattern, $interface)) {
         return true;
@@ -1241,13 +1253,13 @@ function renderStatus($hostapd_led, $hostapd_status, $memused_led, $memused, $cp
       <div class="col ml-2">
         <div class="ml-1 sb-status"><?php echo _("Status"); ?></div>
         <div class="info-item-xs"><span class="icon">
-          <i class="fas fa-circle hostapd-led <?php echo ($hostapd_led); ?>"></i></span> <?php echo _("Hotspot").' '. _($hostapd_status); ?>
+          <i class="fas fa-fw fa-circle hostapd-led <?php echo ($hostapd_led); ?>"></i></span> <?php echo _("Hotspot").' '. _($hostapd_status); ?>
         </div>
         <div class="info-item-xs"><span class="icon">
-          <i class="fas fa-circle <?php echo ($memused_led); ?>"></i></span> <?php echo _("Mem Use").': '. htmlspecialchars(strval($memused), ENT_QUOTES); ?>%
+          <i class="fas fa-fw fa-memory <?php echo ($memused_led); ?>"></i></span> <?php echo _("Mem Use").': '. htmlspecialchars(strval($memused), ENT_QUOTES); ?>%
         </div>
         <div class="info-item-xs"><span class="icon">
-          <i class="fas fa-circle <?php echo ($cputemp_led); ?>"></i></span> <?php echo _("CPU").': '. htmlspecialchars($cputemp, ENT_QUOTES); ?>°C
+          <i class="fas fa-fw fa-microchip <?php echo ($cputemp_led); ?>"></i></span> <?php echo _("CPU").': '. htmlspecialchars($cputemp, ENT_QUOTES); ?>°C
         </div>
       </div>
     </div>
@@ -1336,21 +1348,31 @@ function addCaptivePortalMessage($status): void
 }
 
 /**
- * Formats a time in the time zone of the system. PHP uses UTC when
- * date.timezone is not set, but the user expects the time of the device.
+ * Returns the time zone of the system. PHP uses UTC when date.timezone is
+ * not set, but the user expects the time zone of the device.
  *
- * @param int $timestamp
- * @return string time as HH:MM
+ * @return DateTimeZone
  */
-function formatSystemTime(int $timestamp): string
+function getSystemTimeZone(): DateTimeZone
 {
     $zone = trim((string)@file_get_contents('/etc/timezone'));
     if ($zone === '' && is_link('/etc/localtime')) {
         $zone = preg_replace('#^.*/zoneinfo/#', '', (string)readlink('/etc/localtime'));
     }
     try {
-        return (new DateTime('@' . $timestamp))->setTimezone(new DateTimeZone($zone ?: date_default_timezone_get()))->format('H:i');
+        return new DateTimeZone($zone ?: date_default_timezone_get());
     } catch (Exception $e) {
-        return date('H:i', $timestamp);
+        return new DateTimeZone(date_default_timezone_get());
     }
+}
+
+/**
+ * Formats a time in the time zone of the system
+ *
+ * @param int $timestamp
+ * @return string time as HH:MM
+ */
+function formatSystemTime(int $timestamp): string
+{
+    return (new DateTime('@' . $timestamp))->setTimezone(getSystemTimeZone())->format('H:i');
 }

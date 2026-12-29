@@ -143,10 +143,33 @@ class PluginInstaller
      */
     public function installPluginByName(string $name): bool
     {
+        return $this->runHelper('install', $name);
+    }
+
+    /**
+     * Uninstalls a plugin of the plugin list
+     *
+     * @param string $namespace the namespace of the plugin list
+     * @return bool
+     * @throws \Exception with the message of the helper
+     */
+    public function uninstallPlugin(string $namespace): bool
+    {
+        $manifest = json_decode((string)file_get_contents($this->rootPath . $this->pluginsManifest), true);
+        foreach ($manifest['plugins'] ?? [] as $plugin) {
+            if (($plugin['namespace'] ?? null) === $namespace) {
+                return $this->runHelper('uninstall', $plugin['name']);
+            }
+        }
+        throw new \Exception("Plugin '$namespace' not found in the plugin list");
+    }
+
+    private function runHelper(string $action, string $name): bool
+    {
         // the helper finds the plugin in its root-owned copy of the list, and
         // refuses a plugin that is not in the list or not available
         $proc = proc_open(
-            ['sudo', $this->helperScriptPath, 'install', $name],
+            ['sudo', $this->helperScriptPath, $action, $name],
             [0 => ['file', '/dev/null', 'r'], 1 => ['file', '/dev/null', 'w'], 2 => ['pipe', 'w']],
             $pipes
         );
@@ -157,7 +180,7 @@ class PluginInstaller
         fclose($pipes[2]);
         $rc = proc_close($proc);
         if ($rc !== 0) {
-            error_log('Plugin installation failed: ' . $error);
+            error_log("Plugin $action failed: " . $error);
             throw new \Exception($error !== '' ? $error : 'The plugin helper failed (exit status ' . $rc . ').');
         }
         return true;

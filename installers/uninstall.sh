@@ -275,11 +275,19 @@ function _remove_sudoers() {
     # the set time script that the sudoers file allowed
     sudo rm -f /usr/local/sbin/raspap-settime.sh || _install_error "Unable to remove raspap-settime.sh"
     sudo rm -f /usr/local/sbin/raspap-vpn-file.sh || _install_error "Unable to remove raspap-vpn-file.sh"
+    # the web interface access script that the sudoers file allowed
+    sudo rm -f /usr/local/sbin/raspap-webaccess.sh || _install_error "Unable to remove raspap-webaccess.sh"
     # the uplink watchdog that the sudoers file allowed
     sudo systemctl disable --now raspap-uplink-watchdog.timer 2> /dev/null || true
     sudo rm -f /etc/systemd/system/raspap-uplink-watchdog.service /etc/systemd/system/raspap-uplink-watchdog.timer \
         /usr/local/sbin/raspap-uplink-watchdog.sh /run/raspap/uplink-watchdog /run/raspap/uplink-watchdog.lock ||
         _install_error "Unable to remove the uplink watchdog"
+    # the hotspot schedule that the sudoers file allowed
+    sudo systemctl disable --now raspap-hotspot-schedule.timer 2> /dev/null || true
+    sudo rm -rf /etc/systemd/system/raspap-hotspot-schedule.service /etc/systemd/system/raspap-hotspot-schedule.timer \
+        /etc/systemd/system/raspap-hotspot-schedule.timer.d /usr/local/sbin/raspap-hotspot-schedule.sh \
+        /run/raspap/hotspot-schedule /run/raspap/hotspot-schedule.lock ||
+        _install_error "Unable to remove the hotspot schedule"
     sudo rm -f /usr/local/sbin/raspap-vnstat.sh || _install_error "Unable to remove raspap-vnstat.sh"
     sudo systemctl disable --now restapi.service 2> /dev/null || true
     sudo rm -rf /lib/systemd/system/restapi.service /etc/systemd/system/restapi.service.d ||
@@ -296,6 +304,8 @@ function _remove_lighttpd_config() {
     sudo unlink "/etc/lighttpd/conf-enabled/50-raspap-router.conf" || _install_error "Unable to unlink lighttpd config"
     echo "Removing 50-raspap-router.conf from /etc/lighttpd/conf-available/"
     sudo rm "/etc/lighttpd/conf-available/50-raspap-router.conf" || _install_error "Unable to remove lighttpd config"
+    echo "Removing 51-raspap-access.conf from /etc/lighttpd/"
+    sudo rm -f "/etc/lighttpd/conf-enabled/51-raspap-access.conf" "/etc/lighttpd/conf-available/51-raspap-access.conf" || _install_error "Unable to remove lighttpd config"
     sudo systemctl restart lighttpd.service || _install_status 1 "Unable to restart lighttpd"
     echo "Done."
 }

@@ -41,7 +41,7 @@ die() {
 }
 
 usage() {
-    die 2 "usage: $0 wireguard install|read|list|active|activate|remove|genkey|remove-keys ..., or openvpn install|read|activate|remove ..."
+    die 2 "usage: $0 wireguard install|read|list|active|activate|remove|genkey|remove-keys|genpsk|remove-psk ..., or openvpn install|read|activate|remove ..."
 }
 
 # The name of a WireGuard config, as the web interface makes it
@@ -167,7 +167,7 @@ wireguard() {
             install_file "$target" wireguard
             ;;
         "read 2")
-            [[ "$name" =~ ^[A-Za-z0-9_-]{1,100}\.conf$ || "$name" =~ ^wg-(server|peer)-(public|private)\.key$ ]] || usage
+            [[ "$name" =~ ^[A-Za-z0-9_-]{1,100}\.conf$ || "$name" =~ ^wg-(server|peer)-(public|private)\.key$ || "$name" = "wg-psk.key" ]] || usage
             # a missing file gives no output, as for openvpn read
             [ -e "$wg_dir/$name" ] || exit 0
             inside "$wg_dir" "$wg_dir/$name" || die 1 "invalid file $name"
@@ -197,6 +197,15 @@ wireguard() {
             printf '%s\n' "$key" | install_file "$priv" key || exit 1
             printf '%s\n' "$key" | wg pubkey | install_file "$pub" key || exit 1
             cat -- "$pub"
+            ;;
+        "genpsk 1")
+            local psk
+            psk="$(umask 077; wg genpsk)" || die 1 "wg genpsk failed"
+            printf '%s\n' "$psk" | install_file "$wg_dir/wg-psk.key" key || exit 1
+            printf '%s\n' "$psk"
+            ;;
+        "remove-psk 1")
+            rm -f -- "$wg_dir/wg-psk.key"
             ;;
         "remove-keys 2")
             valid_wg_entity "$name" || usage

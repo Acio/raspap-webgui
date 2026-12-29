@@ -32,6 +32,20 @@ out=$(cd "$W" && sudo -u www-data php -r 'require "includes/config.php"; require
     try { $d->set("OTHER", "x"); echo "no exception"; } catch (Exception $e) { echo "refused"; }' 2>&1)
 c "DotEnv::set saves the key through the helper, other keys refused" '[ "$out" = refused ] && grep -qx RASPAP_API_KEY=fromPHP_12345678 $E'
 
+echo "== WireGuard pre-shared key (raspap-vpn-file.sh)"
+install -o root -g root -m 755 "$S/installers/vpn-file.sh" /usr/local/sbin/raspap-vpn-file.sh
+install -d -m 700 /etc/wireguard
+# the test image has no wireguard-tools: a stub makes a random key
+printf '#!/bin/sh\n[ "$1" = genpsk ] && head -c 32 /dev/urandom | base64\n' > /usr/local/bin/wg; chmod 755 /usr/local/bin/wg
+psk() { (cd "$W" && sudo -u www-data php -r 'namespace X; require "includes/config.php"; require "includes/autoload.php"; require "includes/functions.php"; require "includes/wireguard.php"; echo \getWireGuardPsk();' 2>/dev/null); }
+k1=$(psk)
+c "getWireGuardPsk makes a key: root, mode 600, no copy in /tmp" '[ "${#k1}" = 44 ] && [ "$(cat /etc/wireguard/wg-psk.key)" = "$k1" ] && [ "$(stat -c %U:%a /etc/wireguard/wg-psk.key)" = root:600 ] && ! ls /tmp/wg* > /dev/null 2>&1'
+c "a second call gives the same key" '[ "$(psk)" = "$k1" ]'
+sudo -u www-data sudo -n /usr/local/sbin/raspap-vpn-file.sh wireguard remove-psk
+c "remove-psk removes the key" '[ ! -e /etc/wireguard/wg-psk.key ]'
+c "genpsk and remove-psk take no other argument" '! sudo -u www-data sudo -n /usr/local/sbin/raspap-vpn-file.sh wireguard genpsk x > /dev/null 2>&1 && ! /usr/local/sbin/raspap-vpn-file.sh wireguard remove-psk x > /dev/null 2>&1'
+c "wireguard.php and get_wgkey.php: no sudo cat, mv or rm, and no files in /tmp" '! grep -nE "sudo (cat|mv|rm)|/tmp/" "$S/includes/wireguard.php" "$S/ajax/networking/get_wgkey.php"'
+
 echo "== hostapd configuration"
 mkdir -p /etc/hostapd
 install -o root -g root -m 755 "$S/installers/config-file.sh" /usr/local/sbin/raspap-config-file.sh
