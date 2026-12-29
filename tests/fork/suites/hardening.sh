@@ -103,6 +103,17 @@ sess act2 1300 admin; get act2 fork_page.php
 c "a session below RASPI_SESSION_TIMEOUT stays" 'grep -qx "page ok" /tmp/b.txt'
 curl -s -D /tmp/h.txt -o /dev/null -b "PHPSESSID=chosenbyanother0000000000000001" "http://127.0.0.1:8099/fork_page.php"
 c "strict mode: an unknown session id is not used, PHP makes a new one" 'grep -qi "^Set-Cookie: PHPSESSID=" /tmp/h.txt && ! grep -qi "^Set-Cookie: PHPSESSID=chosenbyanother" /tmp/h.txt && [ ! -e $SD/sess_chosenbyanother0000000000000001 ]'
+# nologin <path>: a request without a session
+nologin() { curl -s -D /tmp/h.txt -o /tmp/b.txt "http://127.0.0.1:8099/$1"; }
+for p in fork_page.php/login fork_page.php/x/login "fork_page.php?x=/login" ajax/bandwidth/get_bandwidth.php/login ajax/networking/get_all_interfaces.php/login index.php/x/login; do
+    nologin "$p"
+    c "no login: $p goes to the login page" 'grep -q "^HTTP/1.1 302" /tmp/h.txt && hdr "Location: /login" && [ ! -s /tmp/b.txt ]'
+done
+for p in login index.php/login; do
+    # the first request only sets the session cookie with the CSRF token
+    code=$(curl -s -L --max-redirs 3 -c /tmp/jar -b /tmp/jar -o /tmp/b.txt -w '%{http_code}' "http://127.0.0.1:8099/$p")
+    c "no login: /$p shows the login page" '[ "$code" = 200 ] && grep -q "type=.password." /tmp/b.txt'
+done
 # old <id> <login age> <idle seconds>: a session with a login time
 old() { printf 'user_id|s:5:"admin";user_role|s:5:"admin";loginTime|i:%d;lastActivity|i:%d;' $(($(date +%s) - $2)) $(($(date +%s) - $3)) > $SD/sess_$1; chown www-data $SD/sess_$1; chmod 600 $SD/sess_$1; }
 old age1 30000 10; get age1 fork_page.php
