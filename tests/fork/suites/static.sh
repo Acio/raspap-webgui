@@ -49,7 +49,7 @@ chmod 440 /etc/sudoers.d/090_Firewall
 grep -rhoE "(exec|shell_exec|system|passthru)\((\"|')sudo [^\"'\$]*(\"|')" --include=*.php . |
     grep -v -E '^\./(dist|vendor)/' |
     sed -E "s/^[a-z_]+\(.sudo //; s/.$//; s/ *$//" | sort -u |
-    grep -v -x -E '|/bin/systemctl (start|stop)|rm|touch|systemctl|systemctl stop|mv /tmp/.env|/usr/local/sbin/raspap-net.sh link|/usr/local/sbin/raspap-vnstat.sh add' > /tmp/cmds.txt
+    grep -v -x -E '|/bin/systemctl (start|stop)|touch|systemctl|systemctl stop|mv /tmp/.env|/usr/local/sbin/raspap-net.sh link|/usr/local/sbin/raspap-vnstat.sh add' > /tmp/cmds.txt
 printf '%s\n' '/bin/systemctl stop raspap-network-activity@*.service' '/usr/local/sbin/raspap-api-key.sh set' \
     '/usr/local/sbin/raspap-net.sh link wlan0 up' '/usr/local/sbin/raspap-vnstat.sh add wlan0' \
     'systemctl reload dnsmasq.service' 'systemctl restart dnsmasq.service' \

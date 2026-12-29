@@ -350,8 +350,7 @@ function removeDnsmasqConfig($outputInterface, $status)
     if (!file_exists($file)) {
         return;
     }
-    exec('sudo rm '.escapeshellarg($file), $out, $ret);
-    if ($ret === 0) {
+    if (\RaspAP\System\ConfigFile::remove('dnsmasq', $outputInterface)) {
         $status->addMessage(sprintf(_('Dnsmasq configuration for %s removed'), $outputInterface), 'success');
     } else {
         $status->addMessage(sprintf(_('Failed to remove dnsmasq configuration for %s'), $outputInterface), 'danger');
