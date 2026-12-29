@@ -24,4 +24,17 @@ printf 'interface=wlan0\ndhcp-range=10.3.141.50,10.3.141.254,255.255.255.0,12h\n
 cf install dnsmasq ok > /dev/null 2>&1
 c "a normal dnsmasq file still installs" '[ -f /etc/dnsmasq.d/090_ok.conf ]'
 
+echo "== hostapd: an option that names a file is refused"
+rm -f /etc/hostapd/hostapd.conf
+printf 'interface=wlan0\nssid=test\naccept_mac_file=/etc/shadow\n' > /tmp/h
+cf install hostapd < /tmp/h > /dev/null 2>&1; rc=$?
+c "accept_mac_file is refused, no file written" '[ "$rc" != 0 ] && [ ! -e /etc/hostapd/hostapd.conf ]'
+printf 'interface=wlan0\nssid=test\nwpa=2\nwpa_psk_file=etc/shadow\n' > /tmp/h
+cf install hostapd < /tmp/h > /dev/null 2>&1
+c "wpa_psk_file (relative path) is refused" '[ ! -e /etc/hostapd/hostapd.conf ]'
+# a normal hostapd file, with an SSID and passphrase that contain a slash, installs
+printf 'interface=wlan0\nssid=my/net\nwpa=2\nwpa_passphrase=pass/word123\nchannel=1\n' > /tmp/h
+cf install hostapd < /tmp/h > /dev/null 2>&1
+c "a normal hostapd file with a slash in the SSID installs" '[ -f /etc/hostapd/hostapd.conf ] && grep -q "ssid=my/net" /etc/hostapd/hostapd.conf'
+
 finish

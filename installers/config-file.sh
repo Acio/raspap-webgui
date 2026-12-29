@@ -49,6 +49,10 @@ check_hostapd() {
             value = line; sub(/^[^=]*=/, "", value)
             if (key == "dump_file") { print key; exit 1 }
             if (key == "ctrl_interface" && value != "/var/run/hostapd" && value !~ /^DIR=\/var\/run\/hostapd( |$)/) { print key; exit 1 }
+            # an option that names a file (accept_mac_file, wpa_psk_file, ca_cert,
+            # private_key ...) makes hostapd read or write that file as root. Only
+            # the free-text fields and ctrl_interface may hold a path.
+            if (key != "ctrl_interface" && key != "ssid" && key != "ssid2" && key != "wpa_passphrase" && value ~ /\//) { print key; exit 1 }
         }' "$1"
 }
 
