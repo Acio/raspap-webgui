@@ -162,7 +162,7 @@ function sanitizeOpenVPNConfig($contents, &$removed = [])
     $denied = [
         // programs
         'up', 'down', 'route-up', 'route-pre-down', 'ipchange', 'tls-verify',
-        'auth-user-pass-verify', 'client-connect', 'client-disconnect',
+        'auth-user-pass-verify', 'tls-crypt-v2-verify', 'client-connect', 'client-disconnect',
         'client-crresponse', 'learn-address', 'iproute', 'script-security',
         // code
         'plugin', 'engine', 'providers', 'pkcs11-providers',

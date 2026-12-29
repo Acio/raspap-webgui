@@ -48,6 +48,21 @@ printf 'client\ndev tun\nplugin /tmp/evil.so\n' > /tmp/o
 vf openvpn install plain client < /tmp/o > /dev/null 2>&1
 c "a plain plugin line is still refused" '[ ! -e /etc/openvpn/client/plain_client.conf ]'
 
+printf 'client\ndev tun\ntls-crypt-v2-verify /tmp/evil.sh\n' > /tmp/o
+vf openvpn install v2 client < /tmp/o > /dev/null 2>&1
+c "tls-crypt-v2-verify is refused" '[ ! -e /etc/openvpn/client/v2_client.conf ]'
+printf 'client\ndev tun\n<ca>\nDATA\n' > /tmp/o
+vf openvpn install noend client < /tmp/o > /dev/null 2>&1
+c "a block without an end is refused" '[ ! -e /etc/openvpn/client/noend_client.conf ]'
+
+echo "== OpenVPN: two independent checks"
+eval "$(sed -n '/^check_openvpn()/,/^}/p; /^check_openvpn_blocks()/,/^}/p' "$S/installers/vpn-file.sh")"
+printf '<ca>\nDATA\nplugin /tmp/evil.so\n</ca>\n' > /tmp/in
+printf '<ca>\nx</ca>\n<cert>\nDATA\n</ca>\nplugin /tmp/evil.so\n<cert>\nDATA\n</cert>\n' > /tmp/re
+c "the option check alone finds plugin in a block and in a reopened block" '[ "$(check_openvpn /tmp/in)" = plugin ] && [ "$(check_openvpn /tmp/re)" = plugin ]'
+c "the block check alone refuses a reopened block" '! check_openvpn_blocks /tmp/re > /dev/null'
+c "the block check alone accepts a denied option (it only knows blocks)" 'check_openvpn_blocks /tmp/in > /dev/null'
+
 echo "== OpenVPN: a normal config with inline blocks still installs"
 cat > /tmp/o <<'OVPN'
 client
@@ -55,7 +70,7 @@ dev tun
 proto udp
 remote vpn.example.com 1194
 cipher AES-256-GCM
-# an inline comment
+# an inline comment, <not a tag>
 <ca>
 MIIBogIBADANBgkqhkiG9w0BAQEFAASCA:/+data+/base64==
 MIIBogIBADANBgkqhkiG9w0BAQEFAASCA
