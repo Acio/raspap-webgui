@@ -108,6 +108,10 @@ install_file() {
     head -c $((max_size + 1)) > "$tmp" || die 1 "can not write $tmp"
     [ "$(stat -c %s "$tmp")" -le "$max_size" ] || die 2 "the file is too large"
     [ "$(tr -d '\000' < "$tmp" | wc -c)" = "$(stat -c %s "$tmp")" ] || die 2 "the file has a NUL byte"
+    # A service with a fixed read buffer splits a line that is longer than the
+    # buffer into two lines, so the second part becomes a directive that the
+    # checks below did not see (dnsmasq splits at 1024 bytes). Refuse long lines.
+    LC_ALL=C awk 'length > 1024 { exit 1 }' "$tmp" || die 2 "a line is too long"
     case "$kind" in
         hostapd|dhcpcd|dnsmasq)
             if ! option="$(check_"$kind" "$tmp")"; then
