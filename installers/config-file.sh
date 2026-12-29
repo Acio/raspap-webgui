@@ -62,7 +62,7 @@ check_dhcpcd() {
         {
             line = $0; sub(/^[[:space:]]+/, "", line)
             key = line; sub(/[[:space:]].*/, "", key)
-            if (key == "script" || key == "env") { print key; exit 1 }
+            if (key == "script" || key == "env" || key == "logfile") { print key; exit 1 }
         }' "$1"
 }
 

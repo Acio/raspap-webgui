@@ -37,4 +37,14 @@ printf 'interface=wlan0\nssid=my/net\nwpa=2\nwpa_passphrase=pass/word123\nchanne
 cf install hostapd < /tmp/h > /dev/null 2>&1
 c "a normal hostapd file with a slash in the SSID installs" '[ -f /etc/hostapd/hostapd.conf ] && grep -q "ssid=my/net" /etc/hostapd/hostapd.conf'
 
+echo "== dhcpcd: logfile is refused"
+rm -f /etc/dhcpcd.conf
+printf 'logfile /etc/cron.d/pwn\n' > /tmp/c
+cf install dhcpcd < /tmp/c > /dev/null 2>&1; rc=$?
+c "logfile is refused, no file written" '[ "$rc" != 0 ] && [ ! -e /etc/dhcpcd.conf ]'
+# a normal dhcpcd file with a static address (a slash in the value) installs
+printf 'interface wlan0\nstatic ip_address=10.3.141.1/24\nnohook wpa_supplicant\n' > /tmp/c
+cf install dhcpcd < /tmp/c > /dev/null 2>&1
+c "a normal dhcpcd file with a static address installs" '[ -f /etc/dhcpcd.conf ] && grep -q "10.3.141.1/24" /etc/dhcpcd.conf'
+
 finish
