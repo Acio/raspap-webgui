@@ -49,6 +49,10 @@ check_hostapd() {
             value = line; sub(/^[^=]*=/, "", value)
             if (key == "dump_file") { print key; exit 1 }
             if (key == "ctrl_interface" && value != "/var/run/hostapd" && value !~ /^DIR=\/var\/run\/hostapd( |$)/) { print key; exit 1 }
+            # an option that names a file (accept_mac_file, wpa_psk_file, ca_cert,
+            # private_key ...) makes hostapd read or write that file as root. Only
+            # the free-text fields and ctrl_interface may hold a path.
+            if (key != "ctrl_interface" && key != "ssid" && key != "ssid2" && key != "wpa_passphrase" && value ~ /\//) { print key; exit 1 }
         }' "$1"
 }
 
@@ -58,7 +62,7 @@ check_dhcpcd() {
         {
             line = $0; sub(/^[[:space:]]+/, "", line)
             key = line; sub(/[[:space:]].*/, "", key)
-            if (key == "script" || key == "env") { print key; exit 1 }
+            if (key == "script" || key == "env" || key == "logfile") { print key; exit 1 }
         }' "$1"
 }
 
@@ -108,6 +112,10 @@ install_file() {
     head -c $((max_size + 1)) > "$tmp" || die 1 "can not write $tmp"
     [ "$(stat -c %s "$tmp")" -le "$max_size" ] || die 2 "the file is too large"
     [ "$(tr -d '\000' < "$tmp" | wc -c)" = "$(stat -c %s "$tmp")" ] || die 2 "the file has a NUL byte"
+    # A service with a fixed read buffer splits a line that is longer than the
+    # buffer into two lines, so the second part becomes a directive that the
+    # checks below did not see (dnsmasq splits at 1024 bytes). Refuse long lines.
+    LC_ALL=C awk 'length > 1024 { exit 1 }' "$tmp" || die 2 "a line is too long"
     case "$kind" in
         hostapd|dhcpcd|dnsmasq)
             if ! option="$(check_"$kind" "$tmp")"; then

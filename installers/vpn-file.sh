@@ -90,29 +90,68 @@ check_wireguard() {
 # check removes quotes and backslashes before it splits a line, so a quoted
 # option name is found too. A line that the web interface adds to the upload
 # (auth-user-pass login.conf) is allowed.
+# OpenVPN reads an inline block <name> ... </name>. It ends the block only at a
+# line that starts with the close tag, and it ignores the rest of that line. A
+# line with text before the tag (for example "x</ca>") stays block content. So
+# the filter ends a block only at a line that is exactly the close tag, and it
+# refuses every other line in a block that holds a "<" or ">". Without this, the
+# filter and OpenVPN disagree where a block ends, and a later block hides a
+# directive such as plugin, which OpenVPN runs as root.
 check_openvpn() {
     awk '
-        BEGIN {
-            n = split("up down route-up route-pre-down ipchange tls-verify auth-user-pass-verify client-connect client-disconnect client-crresponse learn-address iproute script-security plugin engine providers pkcs11-providers config cd chroot tmp-dir log log-append status writepid replay-persist tls-export-cert ifconfig-pool-persist management management-client-user management-client-group", list, " ")
-            for (i = 1; i <= n; i++) denied[list[i]] = 1
-        }
-        /^[[:space:]]*([#;]|$)/ { next }
-        {
-            raw = $0
-            line = raw; gsub(/["\047\\]/, "", line); sub(/^[[:space:]]+/, "", line)
-            n = split(tolower(line), t, /[[:space:]]+/)
-            if (t[n] == "") n--
+        function trim(s) { sub(/^[[:space:]]+/, "", s); sub(/[[:space:]]+$/, "", s); return s }
+        function directive(code,   raw, line, tok, m, first, name, args) {
+            raw = code
+            line = code; gsub(/["\047\\]/, "", line); sub(/^[[:space:]]+/, "", line)
+            m = split(tolower(line), tok, /[[:space:]]+/)
+            if (tok[m] == "") m--
             first = 1
-            while (n - first + 1 > 2 && t[first] ~ /^(--)?setenv$/ && t[first + 1] ~ /^(--)?opt$/) first += 2
-            name = t[first]; sub(/^--/, "", name)
-            args = n - first
-            if (name == "") next
+            while (m - first + 1 > 2 && tok[first] ~ /^(--)?setenv$/ && tok[first + 1] ~ /^(--)?opt$/) first += 2
+            name = tok[first]; sub(/^--/, "", name)
+            args = m - first
+            if (name == "") return
             if ((name in denied) || name ~ /^management-/) { print name; exit 1 }
             if (name == "auth-user-pass" && args > 0 && raw !~ /^[[:space:]]*auth-user-pass[[:space:]]+login\.conf[[:space:]]*$/) { print name; exit 1 }
             if ((name == "http-proxy" || name == "socks-proxy") && raw ~ /["\047\\]/) { print name; exit 1 }
-            if (name == "http-proxy" && args > 2 && t[first + 3] != "auto" && t[first + 3] != "auto-nct") { print name; exit 1 }
+            if (name == "http-proxy" && args > 2 && tok[first + 3] != "auto" && tok[first + 3] != "auto-nct") { print name; exit 1 }
             if (name == "socks-proxy" && args > 2) { print name; exit 1 }
-        }' "$1"
+        }
+        BEGIN {
+            n = split("up down route-up route-pre-down ipchange tls-verify auth-user-pass-verify client-connect client-disconnect client-crresponse learn-address iproute script-security plugin engine providers pkcs11-providers config cd chroot tmp-dir log log-append status writepid replay-persist tls-export-cert ifconfig-pool-persist management management-client-user management-client-group", list, " ")
+            for (i = 1; i <= n; i++) denied[list[i]] = 1
+            block = ""; conn = 0
+        }
+        {
+            # a data block (<ca>, <cert>, ...) holds data, not directives. End it
+            # only at a line that is exactly the close tag, without stripping a
+            # comment (a "#" is data here). Refuse any other line with a tag, so
+            # the filter can not end the block where OpenVPN does not.
+            if (block != "") {
+                if (trim($0) == "</" block ">") { block = ""; next }
+                if ($0 ~ /[<>]/) { print "inline"; exit 1 }
+                next
+            }
+            code = $0
+            # a comment starts at "#" or ";" at the start of a token
+            sub(/(^|[[:space:]])[#;].*/, "", code)
+            t = trim(code)
+            if (t == "") next
+            # a <connection> block holds directives. End it only at an exact
+            # </connection>, and refuse a nested tag, so a data block in it can
+            # not hide the </connection> and the directives after it.
+            if (conn) {
+                if (t == "</connection>") { conn = 0; next }
+                if (code ~ /[<>]/) { print "inline"; exit 1 }
+                directive(code)
+                next
+            }
+            if (t == "<connection>") { conn = 1; next }
+            if (t ~ /^<[A-Za-z0-9_-]+>$/) { name = t; sub(/^</, "", name); sub(/>$/, "", name); block = name; next }
+            if (t ~ /^<\/[A-Za-z0-9_-]+>$/) next
+            if (code ~ /[<>]/) { print "inline"; exit 1 }
+            directive(code)
+        }
+        END { if (block != "" || conn) { print "inline"; exit 1 } }' "$1"
 }
 
 # Writes stdin to the target as root with mode 600. The temporary file is in
