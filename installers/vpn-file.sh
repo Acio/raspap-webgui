@@ -90,16 +90,45 @@ check_wireguard() {
 # check removes quotes and backslashes before it splits a line, so a quoted
 # option name is found too. A line that the web interface adds to the upload
 # (auth-user-pass login.conf) is allowed.
+# OpenVPN parses an inline block <name> ... </name> specially, and the text
+# after </name> on the same line stays a directive. The checks are per line, so
+# a line "x</ca> plugin ..." would hide "plugin" from them. The inline tags must
+# therefore stand alone on their line; the content of a data block is skipped,
+# and any other tag character is refused.
 check_openvpn() {
     awk '
+        function trim(s) { sub(/^[[:space:]]+/, "", s); sub(/[[:space:]]+$/, "", s); return s }
         BEGIN {
             n = split("up down route-up route-pre-down ipchange tls-verify auth-user-pass-verify client-connect client-disconnect client-crresponse learn-address iproute script-security plugin engine providers pkcs11-providers config cd chroot tmp-dir log log-append status writepid replay-persist tls-export-cert ifconfig-pool-persist management management-client-user management-client-group", list, " ")
             for (i = 1; i <= n; i++) denied[list[i]] = 1
+            block = ""
         }
-        /^[[:space:]]*([#;]|$)/ { next }
         {
-            raw = $0
-            line = raw; gsub(/["\047\\]/, "", line); sub(/^[[:space:]]+/, "", line)
+            code = $0
+            # a comment starts at "#" or ";" at the start of a token
+            sub(/(^|[[:space:]])[#;].*/, "", code)
+            if (block != "") {
+                endtag = "</" block ">"
+                idx = index(code, endtag)
+                if (idx == 0) next
+                code = substr(code, idx + length(endtag))
+                block = ""
+            }
+            tl = trim(code)
+            if (tl == "") next
+            if (tl ~ /^<[A-Za-z0-9_-]+>/) {
+                if (tl ~ /^<[A-Za-z0-9_-]+>$/) {
+                    name = tl; sub(/^</, "", name); sub(/>$/, "", name)
+                    # a <connection> block holds directives, so keep checking them
+                    if (name != "connection") block = name
+                    next
+                }
+                print "inline"; exit 1
+            }
+            if (tl ~ /^<\/[A-Za-z0-9_-]+>$/) next
+            if (code ~ /[<>]/) { print "inline"; exit 1 }
+            raw = code
+            line = code; gsub(/["\047\\]/, "", line); sub(/^[[:space:]]+/, "", line)
             n = split(tolower(line), t, /[[:space:]]+/)
             if (t[n] == "") n--
             first = 1
@@ -112,7 +141,8 @@ check_openvpn() {
             if ((name == "http-proxy" || name == "socks-proxy") && raw ~ /["\047\\]/) { print name; exit 1 }
             if (name == "http-proxy" && args > 2 && t[first + 3] != "auto" && t[first + 3] != "auto-nct") { print name; exit 1 }
             if (name == "socks-proxy" && args > 2) { print name; exit 1 }
-        }' "$1"
+        }
+        END { if (block != "") { print "inline"; exit 1 } }' "$1"
 }
 
 # Writes stdin to the target as root with mode 600. The temporary file is in
