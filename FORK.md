@@ -20,6 +20,8 @@ After each upstream merge, run `tests/fork/run.sh`. A failed test shows a lost c
 | Sudo rules | No sudo rule for `visudo -cf`: visudo prints the first wrong line of any file. The stop rule of the network monitor takes only the literal pattern `raspap-network-activity@*.service`. | `7c37f968` | smallbugs |
 | Plugin data | The bundled plugins keep their data in the private cache directory. | `bd08f907` | none |
 | Config files | `raspap-config-file.sh` installs the hostapd, dhcpcd and dnsmasq files from stdin, with an option filter. dnsmasq files get only the options of the web interface (an allowlist), and `custom.txt` only hosts lines. hostapd files are root:www-data 640. | `cf0d7c68`, `0d51f2db`, `5cc26041`, `c8368dc3`, `f915b26d` | smallbugs, hardening, adblock, static |
+| Config file filters | `install_file` refuses a line longer than 1024 bytes, so a long comment can not hide a directive in the tail that a service reads after it splits the line. `check_hostapd` refuses an option that names a file (for example `accept_mac_file` or `wpa_psk_file`). `check_dhcpcd` refuses `logfile`. Without these, hostapd, dhcpcd or dnsmasq reads or writes a file, or runs a program, as root. | `1d91a808`, `8de2c1f9`, `0c5517cb` | config_file |
+| OpenVPN inline blocks | `check_openvpn` skips the content of an inline data block (`<ca>` ...) and refuses a directive that is hidden after the close tag on the same line. OpenVPN runs the `plugin` and script directives as root. | `26055a8c` | vpn_file |
 | Ad blocking | `update_blocklist.sh` takes only a list name. The URL and the target file come from the root-owned `/etc/raspap/adblock/blocklists.json`. The script keeps only blocking lines, because dnsmasq reads `domains.txt` as its configuration. An update filters the installed lists again (`update_blocklist.sh clean`). | `5cc26041` | adblock |
 | HaGeZi blocklists | The 5 HaGeZi lists use the dnsmasq files of hagezi/dns-blocklists and replace `domains.txt`. The hosts files of that repository give 404. | `d59b1880` | adblock |
 | VPN files | `raspap-vpn-file.sh` installs, reads and removes the WireGuard and OpenVPN files. It also makes the WireGuard pre-shared key of RaspAP 3.6 (`genpsk`, `remove-psk`). | `0d402c3b`, `c8368dc3` | static (sudo commands), hardening |
@@ -60,7 +62,7 @@ Since RaspAP 3.5.10, an admin with the default password must change it after 3 l
 These changes have no own test yet. Examine them by hand after an upstream merge:
 
 - The plugin data in the private cache directory (`bd08f907`).
-- The option filters of `raspap-config-file.sh` for hostapd and dhcpcd, and the checks of `raspap-vpn-file.sh`, `raspap-wifi.sh`, `raspap-net.sh` and `raspap-logs.sh`.
+- The WireGuard check of `raspap-vpn-file.sh`, and the checks of `raspap-wifi.sh`, `raspap-net.sh` and `raspap-logs.sh`. (The hostapd, dhcpcd and dnsmasq filters of `raspap-config-file.sh` now have the config_file suite, and the OpenVPN check the vpn_file suite.)
 - The systemd options of `restapi.service` and `raspap-network-activity@.service`. The test container has no systemd, so test them on a device. The Pi passed a test by hand on 2026-11-08. The RestAPI runs as `raspap-api` without capabilities and with `NoNewPrivileges`. It can not write to its venv, and it answers 403 without the key.
 
 ## Settings that are not in git
